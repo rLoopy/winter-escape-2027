@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rome — Winter Escape · Jan 22–27, 2027</title>
+  <link rel="stylesheet" href="../assets/deck.css" />
+  <style>
+    :root {
+      --bg: #FBF7F2;
+      --surface: #FFFFFF;
+      --surface-alt: #F3ECE2;
+      --accent: #A53F2B;
+      --accent-2: #C98A3C;
+      --accent-soft: rgba(165, 63, 43, 0.10);
+      --accent-soft-2: rgba(165, 63, 43, 0.20);
+    }
+
+    /* Compact city-scoped layout refinements */
+    .transfer-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .transfer-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+    }
+
+    .transfer-row--best {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-soft-2);
+    }
+
+    .transfer-row__title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .transfer-row__sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+
+    .transfer-row__price {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    .hood-card {
+      background: var(--surface-alt);
+      border-radius: var(--radius-sm);
+      padding: 13px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .hood-card__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .hood-card__name {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .hood-card__desc {
+      font-size: 12.8px;
+      line-height: 1.4;
+      color: var(--ink-soft);
+    }
+
+    .mini-budget-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      background: var(--surface-alt);
+    }
+
+    .mini-budget-bar__item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .mini-budget-bar__lbl {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .mini-budget-bar__val {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .mini-budget-bar__sub {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+
+    .verdict-pill {
+      margin-top: auto;
+      padding: 13px 16px;
+      border-radius: 12px;
+      background: #1D1B19;
+      color: #FAF7F2;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .verdict-pill__score {
+      font-family: var(--font-serif);
+      font-size: 30px;
+      font-weight: 600;
+      line-height: 1;
+      color: var(--accent-2);
+      white-space: nowrap;
+    }
+
+    .verdict-pill__text {
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: rgba(250, 247, 242, 0.88);
+    }
+
+    .svg-box {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+  </style>
+</head>
+<body data-city="Rome">
+  <div class="deck-viewport">
+    <main class="deck-stage">
+
+      <!-- ================================================================
+           SLIDE 1: COVER
+           ================================================================ -->
+      <section class="slide slide--cover is-active" aria-label="Slide 1: Cover">
+        <img class="cover-media" src="../assets/images/rome-cover.png" alt="Golden winter light over Rome rooftops, domes and cobblestone alleys" />
+        <div class="cover-scrim"></div>
+        <div class="cover-content">
+          <div class="cover-top">
+            <div class="cover-kicker">
+              <span class="dot"></span>
+              WINTER ESCAPE &middot; JAN 22&ndash;27, 2027 &middot; DIRECT FROM FRA
+            </div>
+            <div class="cover-kicker">
+              COUPLE EDITION &middot; 5 NIGHTS / 6 DAYS
+            </div>
+          </div>
+
+          <div class="cover-bottom">
+            <div class="cover-title-group">
+              <div class="cover-region">LAZIO &middot; ITALY</div>
+              <h1 class="cover-title">Rome</h1>
+              <p class="cover-hook">
+                Ochre alleys, steaming plates of carbonara and freshly restored monuments without peak-year queues &mdash; the Eternal City exhaling in crisp winter sun.
+              </p>
+            </div>
+
+            <div class="cover-pills">
+              <div class="cover-pill">
+                <span class="cover-pill__label">Dates &amp; Nights</span>
+                <span class="cover-pill__value">Jan 22&ndash;27, 2027</span>
+                <span class="cover-pill__sub">Fri&ndash;Wed &middot; 5 nights / 6 days</span>
+              </div>
+              <div class="cover-pill">
+                <span class="cover-pill__label">Late-Jan Weather</span>
+                <span class="cover-pill__value">12&ndash;13&deg;C / 3&ndash;7&deg;C</span>
+                <span class="cover-pill__sub">~9h 44m daylight &middot; crisp &amp; bright</span>
+              </div>
+              <div class="cover-pill">
+                <span class="cover-pill__label">Direct Flight (FRA)</span>
+                <span class="cover-pill__value">1h 50m to FCO</span>
+                <span class="cover-pill__sub">From &euro;82 R/T (easyJet, LH, ITA)</span>
+              </div>
+              <div class="cover-pill">
+                <span class="cover-pill__label">Est. Budget pp</span>
+                <span class="cover-pill__value">&euro;688 &ndash; &euro;992.50</span>
+                <span class="cover-pill__sub">Budget vs Comfort (incl. city tax)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 2: THE VIBE IN LATE JANUARY
+           ================================================================ -->
+      <section class="slide" aria-label="Slide 2: The Vibe in Late January">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">02 &middot; Late-January Atmosphere</span>
+            <h2 class="slide-title">The Vibe in Late January</h2>
+            <p class="slide-lead">A rare post-Jubilee breather: scrubbed travertine landmarks, winter sales and Roman comfort food that makes sense in a wool coat.</p>
+          </div>
+          <span class="header-badge">12&ndash;13&deg;C highs &middot; 9h 44m daylight</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-55-45 flex-1">
+            <div class="col">
+              <div class="card">
+                <span class="card-kicker">Three Genuine Late-Jan Wins</span>
+                <ul class="feature-list">
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--good">+</span>
+                    <div><strong>Post-Jubilee calm:</strong> Enjoy the freshly restored Trevi Fountain and newly pedestrianised Piazza Pia without peak-year shoulder-to-shoulder crowds.</div>
+                  </li>
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--good">+</span>
+                    <div><strong>Lazio <em>Saldi Invernali</em>:</strong> Winter sales run Jan 5&ndash;Mar 1, 2027 across indie Monti boutiques and classic Via dei Condotti fashion houses.</div>
+                  </li>
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--good">+</span>
+                    <div><strong>Peak Roman winter cooking:</strong> Crispy <em>carciofi alla giudia</em> artichokes, rich <em>carbonara</em> and slow-braised <em>coda alla vaccinara</em> belong to 12&deg;C days.</div>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card card--alt flex-1">
+                <span class="card-kicker">Honest Caveats &amp; Calendar Traps</span>
+                <ul class="feature-list">
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--warn">!</span>
+                    <div><strong>Chilly nights &amp; 17:15 dusk:</strong> 3&ndash;7&deg;C evenings end outdoor terrace lingering early &mdash; swap piazzas for wood-panelled enotecas and warm trattorias.</div>
+                  </li>
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--warn">!</span>
+                    <div><strong>Sun/Mon closures &amp; 2026 fees:</strong> Sun Jan 24 closes Vatican Museums, Testaccio Market, Da Enzo, Armando, Da Danilo &amp; Il Goccetto; Mon Jan 25 closes Galleria Borghese. Pantheon is now &euro;7; Trevi lower basin &euro;2 (upper square free).</div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="grid-2">
+                <div class="stat-card">
+                  <span class="stat-card__label">Daytime High</span>
+                  <span class="stat-card__val">12&ndash;13&deg;C</span>
+                  <span class="stat-card__note">Crisp coat weather for walking</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-card__label">Night Low</span>
+                  <span class="stat-card__val">3&ndash;7&deg;C</span>
+                  <span class="stat-card__note">Scarf &amp; gloves after dusk</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-card__label">Daylight</span>
+                  <span class="stat-card__val">9h 44m</span>
+                  <span class="stat-card__note">07:28&ndash;07:32 &rarr; 17:12&ndash;17:18</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-card__label">Rain Chance</span>
+                  <span class="stat-card__val">20&ndash;22%</span>
+                  <span class="stat-card__note">~45&ndash;50 mm/mo &middot; passing showers</span>
+                </div>
+              </div>
+
+              <div class="card flex-1" style="justify-content: space-between;">
+                <div class="row-between">
+                  <span class="card-kicker">Late-January Daylight &amp; Temp Rhythm</span>
+                  <span class="tag tag--accent">Golden hour ~16:30&ndash;17:15</span>
+                </div>
+
+                <svg class="svg-box" viewBox="0 0 580 222" role="img" aria-label="Rome late January 24-hour daylight ribbon and temperature curve">
+                  <defs>
+                    <linearGradient id="dayGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#D99B4E" />
+                      <stop offset="50%" stop-color="#EAC178" />
+                      <stop offset="100%" stop-color="#A53F2B" />
+                    </linearGradient>
+                    <linearGradient id="tempFill" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#A53F2B" stop-opacity="0.24" />
+                      <stop offset="100%" stop-color="#A53F2B" stop-opacity="0.02" />
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Daylight 24h bar -->
+                  <text x="36" y="18" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#78716C">DAYLIGHT WINDOW (24H)</text>
+                  <rect x="36" y="28" width="508" height="24" rx="12" fill="#2A2522" />
+                  <rect x="195" y="28" width="206" height="24" rx="4" fill="url(#dayGrad)" />
+                  <text x="298" y="44" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#1B1917">07:30 &mdash; 9h 44m SUN &mdash; 17:15</text>
+
+                  <!-- Temperature Grid -->
+                  <line x1="36" y1="84" x2="544" y2="84" stroke="rgba(27,25,23,0.08)" stroke-dasharray="3 4" />
+                  <line x1="36" y1="120" x2="544" y2="120" stroke="rgba(27,25,23,0.08)" stroke-dasharray="3 4" />
+                  <line x1="36" y1="156" x2="544" y2="156" stroke="rgba(27,25,23,0.08)" stroke-dasharray="3 4" />
+                  <line x1="36" y1="192" x2="544" y2="192" stroke="rgba(27,25,23,0.14)" />
+
+                  <text x="28" y="88" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#78716C">15&deg;</text>
+                  <text x="28" y="124" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#78716C">10&deg;</text>
+                  <text x="28" y="160" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#78716C">5&deg;</text>
+                  <text x="28" y="196" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" fill="#78716C">0&deg;</text>
+
+                  <!-- Sunrise & Sunset vertical guides -->
+                  <line x1="195" y1="54" x2="195" y2="192" stroke="#C98A3C" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.8" />
+                  <line x1="401" y1="54" x2="401" y2="192" stroke="#A53F2B" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.8" />
+
+                  <!-- Area + Temperature Curve (approx 4°C at 06:00 -> 13°C at 14:00 -> 6°C at 22:00) -->
+                  <path d="M 36 164 C 95 166, 150 168, 195 162 C 245 144, 290 98, 336 98 C 378 98, 396 120, 424 140 C 462 154, 505 160, 544 164 L 544 192 L 36 192 Z" fill="url(#tempFill)" />
+                  <path d="M 36 164 C 95 166, 150 168, 195 162 C 245 144, 290 98, 336 98 C 378 98, 396 120, 424 140 C 462 154, 505 160, 544 164" fill="none" stroke="#A53F2B" stroke-width="3" stroke-linecap="round" />
+
+                  <!-- Key Data Points -->
+                  <circle cx="195" cy="162" r="4.5" fill="#FFFFFF" stroke="#C98A3C" stroke-width="2.5" />
+                  <text x="188" y="152" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#78716C">~4&deg;C dawn</text>
+
+                  <circle cx="336" cy="98" r="5" fill="#A53F2B" stroke="#FFFFFF" stroke-width="2" />
+                  <text x="336" y="86" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#A53F2B">12&ndash;13&deg;C peak</text>
+
+                  <circle cx="401" cy="124" r="4.5" fill="#FFFFFF" stroke="#A53F2B" stroke-width="2.5" />
+                  <text x="410" y="121" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#A53F2B">Sunset ~17:15</text>
+
+                  <!-- X-Axis Labels -->
+                  <text x="36" y="210" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#78716C">00:00</text>
+                  <text x="195" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#1B1917">07:30</text>
+                  <text x="298" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#78716C">12:25</text>
+                  <text x="401" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#A53F2B">17:15</text>
+                  <text x="544" y="210" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#78716C">24:00</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 3: GETTING THERE & GETTING AROUND
+           ================================================================ -->
+      <section class="slide" aria-label="Slide 3: Getting There and Getting Around">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">03 &middot; Logistics &amp; Transit</span>
+            <h2 class="slide-title">Getting There &amp; Getting Around</h2>
+            <p class="slide-lead">A short 1h 50m hop from Frankfurt straight to Fiumicino &mdash; and a historic centre made for wandering on foot.</p>
+          </div>
+          <span class="header-badge">FRA &harr; FCO &middot; 1h 50m direct</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Col 1: Flights -->
+            <div class="card">
+              <span class="card-kicker">Direct Flights &middot; FRA &harr; FCO</span>
+              <h3 class="card-title">Fast, Frequent &amp; Cheap</h3>
+              <ul class="feature-list" style="margin-top: 4px;">
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--accent">&rarr;</span>
+                  <div><strong>Carriers:</strong> Direct service on <strong>easyJet</strong>, <strong>Lufthansa</strong> and <strong>ITA Airways</strong> into Fiumicino (FCO).</div>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--accent">&rarr;</span>
+                  <div><strong>Flight time:</strong> Just <strong>~1h 50m</strong> &mdash; easy to handle right after moving house without burning a full travel day.</div>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--good">&euro;</span>
+                  <div><strong>Baseline fare:</strong> easyJet R/T from <strong>&euro;82 pp</strong> including one free under-seat personal bag (45&times;36&times;20 cm).</div>
+                </li>
+              </ul>
+
+              <div class="card card--accent" style="margin-top: auto; padding: 14px 16px; gap: 6px;">
+                <span class="card-kicker">Bag Reality Check</span>
+                <p class="small-text">
+                  Winter coats eat space. Adding an overhead cabin trolley online costs <strong>~&euro;45 R/T</strong> (factored into Comfort). Never gamble at boarding &mdash; the gate penalty is <strong>&euro;70</strong>.
+                </p>
+              </div>
+            </div>
+
+            <!-- Col 2: Airport Transfers -->
+            <div class="card">
+              <span class="card-kicker">FCO Airport &rarr; Central Rome</span>
+              <h3 class="card-title">4 Clean Ways Into Town</h3>
+              <div class="transfer-list" style="margin-top: 4px; flex: 1;">
+                <div class="transfer-row transfer-row--best">
+                  <div>
+                    <div class="transfer-row__title">Official White Taxi (Fixed Rate)</div>
+                    <div class="transfer-row__sub">Flat municipal rate inside Aurelian Walls &middot; door-to-door post-move bliss</div>
+                  </div>
+                  <div class="transfer-row__price">&euro;55 total<br /><span style="font-size:11px; color:var(--ink-muted);">&euro;27.50 pp</span></div>
+                </div>
+
+                <div class="transfer-row">
+                  <div>
+                    <div class="transfer-row__title">FL1 Regional Train</div>
+                    <div class="transfer-row__sub">Direct to <em>Roma Trastevere</em> &middot; ideal link for Hotel Santa Maria</div>
+                  </div>
+                  <div class="transfer-row__price">&euro;8 pp</div>
+                </div>
+
+                <div class="transfer-row">
+                  <div>
+                    <div class="transfer-row__title">Leonardo Express</div>
+                    <div class="transfer-row__sub">32 min nonstop to <em>Roma Termini</em> &middot; easy walk down to Rione Monti</div>
+                  </div>
+                  <div class="transfer-row__price">&euro;14 pp</div>
+                </div>
+
+                <div class="transfer-row">
+                  <div>
+                    <div class="transfer-row__title">Terravision / SIT Coach</div>
+                    <div class="transfer-row__sub">~60 min to <em>Termini</em> &middot; cheapest Budget option (&euro;14 R/T)</div>
+                  </div>
+                  <div class="transfer-row__price">&euro;7&ndash;8 pp</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Col 3: Local Transit -->
+            <div class="card">
+              <span class="card-kicker">Getting Around Locally</span>
+              <h3 class="card-title">Walk First, Tap Second</h3>
+              <ul class="feature-list" style="margin-top: 4px;">
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--good">&#10003;</span>
+                  <div><strong>Super walkable core:</strong> Monti, Forum, Pantheon, Jewish Ghetto and Trastevere all link in 15&ndash;30 min walks.</div>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--warn">&times;</span>
+                  <div><strong>Skip ATAC passes:</strong> Don't waste money on the <strong>&euro;22 (72h)</strong> or <strong>&euro;29 (weekly)</strong> pass &mdash; you'll walk far more than you ride.</div>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--accent">&euro;</span>
+                  <div><strong>Pay-as-you-go:</strong> Tap your contactless card (<strong>Tap &amp; Go</strong>) or buy <strong>&euro;1.50 BIT</strong> single tickets (100 min). Expect ~6 rides = <strong>&euro;9 pp</strong> total.</div>
+                </li>
+              </ul>
+
+              <div class="card card--alt" style="margin-top: auto; padding: 14px 16px; gap: 6px;">
+                <span class="card-kicker">Footwear Note</span>
+                <p class="small-text">
+                  Rome's volcanic <em>sampietrini</em> cobbles get slick after rain. Grippy waterproof boots beat flat trainers every time.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 4: BEST NEIGHBOURHOODS & WHERE TO STAY
+           ================================================================ -->
+      <section class="slide" aria-label="Slide 4: Best Neighbourhoods and Where to Stay">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">04 &middot; Bases &amp; Accommodation</span>
+            <h2 class="slide-title">Best Neighbourhoods &amp; Where to Stay</h2>
+            <p class="slide-lead">Stay within walking distance of dinner so chilly nights end effortlessly. All totals include Rome's mandatory 3&starf; city tax (&euro;6/pp/night = &euro;30 pp).</p>
+          </div>
+          <span class="header-badge">5 nights &middot; Jan 22&ndash;27</span>
+        </header>
+
+        <div class="slide-body">
+          <!-- Top Band: 3 Neighbourhoods -->
+          <div class="grid-3">
+            <div class="hood-card">
+              <div class="hood-card__head">
+                <span class="hood-card__name">Rione Monti</span>
+                <span class="tag tag--neutral">Village Vibe</span>
+              </div>
+              <p class="hood-card__desc">Cobblestone lanes, indie boutiques and wine bars wedged between Termini and the Colosseum &mdash; effortless airport train arrival.</p>
+            </div>
+
+            <div class="hood-card" style="background: var(--accent-soft); border: 1px solid var(--accent-soft-2);">
+              <div class="hood-card__head">
+                <span class="hood-card__name">Trastevere</span>
+                <span class="tag tag--accent">Couple Favourite</span>
+              </div>
+              <p class="hood-card__desc">Lantern-lit ochre alleys, the city's warmest evening romance and a direct FL1 airport train into Roma Trastevere.</p>
+            </div>
+
+            <div class="hood-card">
+              <div class="hood-card__head">
+                <span class="hood-card__name">Centro Storico</span>
+                <span class="tag tag--neutral">Zero Transit</span>
+              </div>
+              <p class="hood-card__desc">Regola &amp; Pantheon quarter: walk out the front door straight onto Piazza Navona, Via Giulia and riverside twilight loops.</p>
+            </div>
+          </div>
+
+          <!-- Bottom Band: 3 Real Hotels -->
+          <div class="grid-3 flex-1">
+            <!-- Budget -->
+            <div class="hotel-card">
+              <div>
+                <div class="row-between">
+                  <span class="tag tag--good">Budget Pick</span>
+                  <span class="mono small-text muted">3&starf; &middot; ~8.8 / 10</span>
+                </div>
+                <h3 class="hotel-card__name">Hotel Grifo</h3>
+                <div class="hotel-card__meta">Rione Monti &middot; Quiet village lane</div>
+              </div>
+              <p class="hotel-card__why">
+                Warm, reliable neighbourhood classic with a rooftop terrace, five minutes from the Colosseum and an easy downhill walk from Termini's airport links.
+              </p>
+              <div class="hotel-card__price">
+                <div>
+                  <div class="hotel-price-pp">&euro;280 <span style="font-size:14px;font-weight:500;color:var(--ink-muted);">pp</span></div>
+                  <div class="hotel-price-total">&euro;250 room + &euro;30 tax pp</div>
+                </div>
+                <div class="hotel-price-total" style="text-align:right;">&euro;500 room<br />+&euro;60 tax (for 2)</div>
+              </div>
+            </div>
+
+            <!-- Sweet Spot -->
+            <div class="hotel-card hotel-card--sweet">
+              <div>
+                <div class="row-between">
+                  <span class="tag tag--solid">Sweet Spot &starf;</span>
+                  <span class="mono small-text muted">3&starf; Boutique &middot; Top-rated</span>
+                </div>
+                <h3 class="hotel-card__name">Hotel Santa Maria</h3>
+                <div class="hotel-card__meta">Trastevere &middot; 16th-century former convent</div>
+              </div>
+              <p class="hotel-card__why">
+                Every room opens onto a hushed cloister courtyard filled with orange trees. Step outside into Trastevere's finest dining &mdash; pure post-move sanctuary.
+              </p>
+              <div class="hotel-card__price">
+                <div>
+                  <div class="hotel-price-pp" style="color:var(--accent);">&euro;367.50 <span style="font-size:14px;font-weight:500;color:var(--ink-muted);">pp</span></div>
+                  <div class="hotel-price-total">&euro;337.50 room + &euro;30 tax pp</div>
+                </div>
+                <div class="hotel-price-total" style="text-align:right;">&euro;675 room<br />+&euro;60 tax (for 2)</div>
+              </div>
+            </div>
+
+            <!-- Upgrade -->
+            <div class="hotel-card">
+              <div>
+                <div class="row-between">
+                  <span class="tag tag--neutral">Upgrade</span>
+                  <span class="mono small-text muted">3&starf;/4&starf; Boutique Feel</span>
+                </div>
+                <h3 class="hotel-card__name">Nerva Boutique Hotel</h3>
+                <div class="hotel-card__meta">Rione Monti &middot; Steps from Roman Forum</div>
+              </div>
+              <p class="hotel-card__why">
+                Intimate family-run art boutique with tailored rooms and thoughtful service, literally around the corner from the ruins of the Forum.
+              </p>
+              <div class="hotel-card__price">
+                <div>
+                  <div class="hotel-price-pp">&euro;517.50 <span style="font-size:14px;font-weight:500;color:var(--ink-muted);">pp</span></div>
+                  <div class="hotel-price-total">&euro;487.50 room + &euro;30 tax pp</div>
+                </div>
+                <div class="hotel-price-total" style="text-align:right;">&euro;975 room<br />+&euro;60 tax (for 2)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 5: FOOD, COFFEE & NIGHTLIFE
+           ================================================================ -->
+      <section class="slide" aria-label="Slide 5: Food, Coffee and Nightlife">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">05 &middot; Roman Winter Table</span>
+            <h2 class="slide-title">Food, Coffee &amp; Nightlife</h2>
+            <p class="slide-lead">Winter is Rome's prime eating season: crisp fried artichokes, glossy cacio e pepe, molten suppl&igrave; and candlelit wine bars.</p>
+          </div>
+          <span class="header-badge">&euro;42/d Budget &middot; &euro;62/d Comfort</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-42-58 flex-1">
+            <!-- Left Photo + Daily Budget -->
+            <div class="col">
+              <div class="photo-frame flex-1">
+                <img src="../assets/images/rome-food.png" alt="Traditional Roman winter table with cacio e pepe, fried artichokes and red wine" />
+                <div class="photo-caption">
+                  <strong>Winter Roman essentials:</strong> <em>cacio e pepe</em>, <em>carbonara</em>, <em>carciofi alla giudia</em>, hot <em>suppl&igrave;</em> &amp; <em>maritozzo con la panna</em>.
+                </div>
+              </div>
+
+              <div class="mini-budget-bar">
+                <div class="mini-budget-bar__item">
+                  <span class="mini-budget-bar__lbl">Budget Daily Food</span>
+                  <span class="mini-budget-bar__val">&euro;42 / day</span>
+                  <span class="mini-budget-bar__sub">&euro;231 pp over 5.5 days</span>
+                </div>
+                <div class="mini-budget-bar__item">
+                  <span class="mini-budget-bar__lbl">Comfort Daily Food</span>
+                  <span class="mini-budget-bar__val" style="color:var(--accent);">&euro;62 / day</span>
+                  <span class="mini-budget-bar__sub">&euro;341 pp incl. wine bars &amp; Armando</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right 6 Verified Venues -->
+            <div class="spot-list" style="justify-content: space-between;">
+              <div class="spot-row">
+                <span class="spot-row__type">Breakfast</span>
+                <div>
+                  <div class="spot-row__name">Pasticceria Regoli <span class="muted" style="font-weight:400;">&middot; Esquilino / Monti</span></div>
+                  <div class="spot-row__desc">Since 1916; pillowy <em>maritozzo con la panna</em> (&euro;3.50) + counter espresso (&euro;1.50). <em>Closed Tue.</em></div>
+                </div>
+                <span class="spot-row__price">&euro;5 pp</span>
+              </div>
+
+              <div class="spot-row">
+                <span class="spot-row__type">Lunch</span>
+                <div>
+                  <div class="spot-row__name">Supplizio <span class="muted" style="font-weight:400;">&middot; Centro Storico</span></div>
+                  <div class="spot-row__desc">Gourmet <em>suppl&igrave; telefono</em> &amp; <em>cacio e pepe</em> rice croquettes; swap/pair with Testaccio Market (Mon&ndash;Sat).</div>
+                </div>
+                <span class="spot-row__price">&euro;9&ndash;12 pp</span>
+              </div>
+
+              <div class="spot-row">
+                <span class="spot-row__type">Dinner I</span>
+                <div>
+                  <div class="spot-row__name">Da Enzo al 29 <span class="muted" style="font-weight:400;">&middot; Trastevere</span></div>
+                  <div class="spot-row__desc">Tiny cult trattoria for <em>carciofi alla giudia</em> &amp; <em>carbonara</em>. No bookings &mdash; arrive 19:10. <em>Closed Sun.</em></div>
+                </div>
+                <span class="spot-row__price">&euro;25&ndash;40 pp</span>
+              </div>
+
+              <div class="spot-row">
+                <span class="spot-row__type">Dinner II</span>
+                <div>
+                  <div class="spot-row__name">Armando al Pantheon <span class="muted" style="font-weight:400;">&middot; Centro Storico</span></div>
+                  <div class="spot-row__desc">Family-run since 1961; textbook <em>gricia</em> &amp; <em>saltimbocca</em>. Book weeks ahead. <em>Closed Sat eve &amp; Sun.</em></div>
+                </div>
+                <span class="spot-row__price">&euro;35&ndash;55 pp</span>
+              </div>
+
+              <div class="spot-row">
+                <span class="spot-row__type">Wine Bar</span>
+                <div>
+                  <div class="spot-row__name">Il Goccetto <span class="muted" style="font-weight:400;">&middot; Centro Storico</span></div>
+                  <div class="spot-row__desc">Centuries-old wood-panelled enoteca (800+ wines); Lazio glasses &euro;5&ndash;10 + salumi board. <em>Closed Sun.</em></div>
+                </div>
+                <span class="spot-row__price">&euro;12&ndash;18 pp</span>
+              </div>
+
+              <div class="spot-row">
+                <span class="spot-row__type">Gelato</span>
+                <div>
+                  <div class="spot-row__name">Otaleg <span class="muted" style="font-weight:400;">&middot; Trastevere</span></div>
+                  <div class="spot-row__desc">Artisan gelato lab; dark <em>fondente</em>, roasted pistachio or Marsala <em>zabaione</em>. Open daily till midnight.</div>
+                </div>
+                <span class="spot-row__price">&euro;3&ndash;5 pp</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 6: MUST-DO & COUPLE EXPERIENCES
+           ================================================================ -->
+      <section class="slide" aria-label="Slide 6: Must-Do and Couple Experiences">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">06 &middot; Curated Highlights</span>
+            <h2 class="slide-title">Must-Do &amp; Couple Experiences</h2>
+            <p class="slide-lead">Big-ticket icons paired with unhurried hilltop sunsets &mdash; all timed around late-January closures and 17:15 golden hour.</p>
+          </div>
+          <span class="header-badge">&euro;72 Budget &middot; &euro;93 Comfort</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-40-60 flex-1">
+            <div class="photo-frame">
+              <img src="../assets/images/rome-highlight.png" alt="Golden-hour Tiber reflection at Ponte Sant'Angelo and St. Peter's Dome" />
+              <div class="photo-caption">
+                <strong>Golden-hour Tiber reflection</strong> at Ponte Sant'Angelo and St. Peter's Dome.
+              </div>
+            </div>
+
+            <div class="exp-grid flex-1">
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <div class="exp-card__title">Colosseum, Forum &amp; Palatine</div>
+                    <span class="exp-card__cost">&euro;20 / &euro;24</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top:5px;">3&ndash;3.5h exploring ancient Rome's civic heart in crisp air instead of summer heat (&euro;24 adds Arena floor).</p>
+                </div>
+                <div class="exp-card__tip"><strong>Tip:</strong> Nominal ID-tied timed entry on <em>ticketing.colosseo.it</em>; carry physical ID.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <div class="exp-card__title">Vatican Museums &amp; St. Peter's</div>
+                    <span class="exp-card__cost">&euro;25 (+&euro;17)</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top:5px;">3&ndash;4h for Sistine Chapel, free Basilica, optional &euro;17 Dome climb and newly pedestrianised Piazza Pia.</p>
+                </div>
+                <div class="exp-card__tip"><strong>Tip:</strong> Closed Sun Jan 24 &mdash; book the earliest Mon Jan 25 (08:30) slot online.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <div class="exp-card__title">Galleria Borghese</div>
+                    <span class="exp-card__cost">&euro;18</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top:5px;">Strict 2h timed slot for Bernini sculptures and Caravaggios in an intimate, capped-capacity villa.</p>
+                </div>
+                <div class="exp-card__tip"><strong>Tip:</strong> Closed Mon Jan 25; zero walk-ins &mdash; lock in Sun Jan 24 weeks early.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <div class="exp-card__title">The Pantheon</div>
+                    <span class="exp-card__cost">&euro;7</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top:5px;">45 min beneath the 2,000-year-old oculus &mdash; genuinely atmospheric if a winter shower falls straight through.</p>
+                </div>
+                <div class="exp-card__tip"><strong>Tip:</strong> Updated 2026 &euro;7 fee; pre-book a timed slot to skip the square queue.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <div class="exp-card__title">Aventine Keyhole &amp; Orange Garden</div>
+                    <span class="exp-card__cost">Free</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top:5px;">1&ndash;1.5h leafy hillside climb for panoramic dome views and the Knights of Malta keyhole peek.</p>
+                </div>
+                <div class="exp-card__tip"><strong>Tip:</strong> Winter hours 07:00&ndash;18:00; arrive at 16:30 for sunset over St. Peter's.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <div class="exp-card__title">Trastevere &amp; Gianicolo Walk</div>
+                    <span class="exp-card__cost">Free (+&euro;2)</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top:5px;">1.5&ndash;2h romantic ridge-to-alley loop: 17:15 sunset from Terrazza del Gianicolo, then downhill to dinner.</p>
+                </div>
+                <div class="exp-card__tip"><strong>Tip:</strong> Trevi upper piazza is free; &euro;2 applies only if stepping down to the basin.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 7: ITINERARY PART 1 (FRI JAN 22 -> SUN JAN 24)
+           ================================================================ -->
+      <section class="slide" aria-label="Slide 7: Itinerary Part 1">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">07 &middot; Day-by-Day Plan &middot; Part 1</span>
+            <h2 class="slide-title">Fri Jan 22 &rarr; Sun Jan 24</h2>
+            <p class="slide-lead">A soft post-move arrival on Friday, Rome's ancient core on Saturday and a closure-proof Sunday built around Galleria Borghese.</p>
+          </div>
+          <span class="header-badge">Days 1&ndash;3 &middot; Closure-Verified</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Day 1 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 1 &middot; Fri Jan 22</span>
+                <h3 class="day-col__title">Soft Landing &amp; First Pasta</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Arrival</span>
+                  <p class="day-slot__text">Quick 1h 50m direct hop <strong>FRA &rarr; FCO</strong>. Easy taxi (&euro;55 total) or FL1/Leonardo Express straight to your base.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Late Afternoon</span>
+                  <p class="day-slot__text"><strong>Zero timed tickets.</strong> Unpack slowly, hot shower, then take a gentle twilight pass by the freshly restored <strong>Trevi Fountain</strong>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Unfussy first Roman dinner steps from the hotel, a carafe of house red and an early night to shake off moving fatigue.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Ultra-gentle</span>
+                <span class="mono">Monti / Trastevere</span>
+              </div>
+            </article>
+
+            <!-- Day 2 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 2 &middot; Sat Jan 23</span>
+                <h3 class="day-col__title">Ancient Rome &amp; Trastevere</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Mid-morning nominal entry to the <strong>Colosseum, Roman Forum &amp; Palatine Hill</strong> (3&ndash;3.5h). Pack physical ID/passport.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Casual lunch at <strong>Testaccio Market</strong> (open Sat till 15:30), then climb Aventine Hill by 16:30 for the <strong>Orange Garden &amp; Keyhole</strong> sunset.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Cross the river to <strong>Da Enzo al 29</strong> (arrive 19:10 &mdash; closed Sun!) for artichokes &amp; carbonara, followed by <strong>Otaleg</strong> gelato.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Classic full day</span>
+                <span class="mono">Ancient &rarr; Trastevere</span>
+              </div>
+            </article>
+
+            <!-- Day 3 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 3 &middot; Sun Jan 24</span>
+                <h3 class="day-col__title">Bernini, Saldi &amp; Gianicolo</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Lie-in + <strong>Pasticceria Regoli</strong> <em>maritozzo</em> (open Sun!), then your booked <strong>10:00 or 11:00 Galleria Borghese</strong> slot (closed Mon!).</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Downhill <em>saldi</em> stroll via the <strong>Spanish Steps</strong> to the <strong>Pantheon (&euro;7)</strong> and Piazza Navona with a warm espresso stop.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">17:15 golden hour at <strong>Terrazza del Gianicolo</strong>, strolling down for a confirmed Sunday-open trattoria (Vatican, Enzo &amp; Goccetto shut Sun).</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Leisurely art &amp; views</span>
+                <span class="mono">Borghese &rarr; Centro</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 8: ITINERARY PART 2 (MON JAN 25 -> WED JAN 27)
+           ================================================================ -->
+      <section class="slide" aria-label="Slide 8: Itinerary Part 2">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">08 &middot; Day-by-Day Plan &middot; Part 2</span>
+            <h2 class="slide-title">Mon Jan 25 &rarr; Wed Jan 27</h2>
+            <p class="slide-lead">Beat the Vatican crowds on Monday morning, save Tuesday for unhurried wandering and fly back to Frankfurt with time to spare.</p>
+          </div>
+          <span class="header-badge">Days 4&ndash;6 &middot; Signature Finish</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Day 4 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 4 &middot; Mon Jan 25</span>
+                <h3 class="day-col__title">Vatican Dawn &amp; Armando</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Earliest <strong>08:30 Vatican Museums</strong> slot (&euro;25), Sistine Chapel, free <strong>St. Peter's Basilica</strong> (+&euro;17 Dome stairs optional) &amp; pedestrian <strong>Piazza Pia</strong>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Cross Ponte Sant'Angelo for late-lunch fried <em>suppl&igrave;</em> at <strong>Supplizio</strong> (&euro;9&ndash;12), then decompress with a slow coffee or nap.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Wine &amp; salumi aperitivo at <strong>Il Goccetto</strong> (open Mon!), leading into a celebratory booked dinner at <strong>Armando al Pantheon</strong>.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Signature highlight</span>
+                <span class="mono">Vatican &rarr; Centro</span>
+              </div>
+            </article>
+
+            <!-- Day 5 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 5 &middot; Tue Jan 26</span>
+                <h3 class="day-col__title">Slow Ghetto, Monti &amp; Farewell</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Unplanned lie-in, then wander the <strong>Jewish Ghetto</strong> by Portico d'Ottavia for crispy <em>carciofi alla giudia</em> in bright winter sun.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Browse <strong>Rione Monti</strong> indie boutiques, vintage rails &amp; <em>saldi</em> &mdash; or take a quiet walk along the <strong>Appian Way</strong> if energised.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Farewell Roman feast at <strong>Trattoria Da Danilo</strong>, capped with a slow moonlit loop past the illuminated <strong>Colosseum</strong>.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Slow favourite day</span>
+                <span class="mono">Ghetto &rarr; Monti</span>
+              </div>
+            </article>
+
+            <!-- Day 6 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 6 &middot; Wed Jan 27</span>
+                <h3 class="day-col__title">Final Maritozzo &amp; Flight Home</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">One last whipped-cream <em>maritozzo</em> and espresso at <strong>Pasticceria Regoli</strong> (open Wed; closed Tue) plus gourmet pantry souvenirs.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Midday</span>
+                  <p class="day-slot__text">Unhurried hotel bag pickup and clean transfer back to <strong>FCO</strong> via fixed taxi (&euro;55 total) or FL1/Leonardo Express.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Direct <strong>1h 50m hop back to FRA</strong> &mdash; back in your new home rested, well-fed and without post-holiday burnout.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Zero-rush exit</span>
+                <span class="mono">Central &rarr; FCO &rarr; FRA</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 9: FULL BUDGET BREAKDOWN — PER PERSON
+           ================================================================ -->
+      <section class="slide" aria-label="Slide 9: Full Budget Breakdown">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">09 &middot; Financial Reality</span>
+            <h2 class="slide-title">Full Budget Breakdown &mdash; Per Person</h2>
+            <p class="slide-lead">Exact 5-night / 6-day numbers per person, including Rome's &euro;30 pp city tax and updated 2026 Pantheon &amp; Trevi fees.</p>
+          </div>
+          <span class="header-badge">&euro;688 Budget &middot; &euro;992.50 Comfort</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-55-45 flex-1">
+            <!-- Left: Exact Table -->
+            <div class="card" style="justify-content: space-between;">
+              <table class="budget-table">
+                <thead>
+                  <tr>
+                    <th>Category (Per Person)</th>
+                    <th class="num-col">Budget</th>
+                    <th class="num-col">Comfort</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <strong>Direct Flight (FRA &harr; FCO)</strong>
+                      <span class="budget-note">easyJet under-seat bag &middot; Comfort adds &euro;45 cabin trolley</span>
+                    </td>
+                    <td class="num-col">&euro;82.00</td>
+                    <td class="num-col">&euro;127.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Hotel (5 nights &divide; 2 + &euro;30 tax)</strong>
+                      <span class="budget-note">Hotel Grifo (&euro;250+&euro;30) vs Hotel Santa Maria (&euro;337.50+&euro;30)</span>
+                    </td>
+                    <td class="num-col">&euro;280.00</td>
+                    <td class="num-col">&euro;367.50</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Food &amp; Drinks (5.5 days)</strong>
+                      <span class="budget-note">&euro;42/day casual trattorias vs &euro;62/day + wine bars &amp; Armando</span>
+                    </td>
+                    <td class="num-col">&euro;231.00</td>
+                    <td class="num-col">&euro;341.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Transfers &amp; Local Transit</strong>
+                      <span class="budget-note">Bus R/T &euro;14 + 6 BIT &euro;9 vs Fixed taxi R/T &divide;2 &euro;55 + 6 BIT &euro;9</span>
+                    </td>
+                    <td class="num-col">&euro;23.00</td>
+                    <td class="num-col">&euro;64.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Activities &amp; Museum Tickets</strong>
+                      <span class="budget-note">Colosseum &euro;20, Vatican &euro;25, Borghese &euro;18, Pantheon &euro;7, Trevi &euro;2 (+Arena/Dome)</span>
+                    </td>
+                    <td class="num-col">&euro;72.00</td>
+                    <td class="num-col">&euro;93.00</td>
+                  </tr>
+                  <tr class="total-row">
+                    <td>Total Per Person</td>
+                    <td class="num-col">&euro;688.00</td>
+                    <td class="num-col accent-val">&euro;992.50</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="small-text muted" style="padding-top: 8px; border-top: 1px dashed var(--border);">
+                Couple total (&times;2): <strong>&euro;1,376.00</strong> Budget &middot; <strong>&euro;1,985.00</strong> Comfort &middot; Upgrading to Nerva Boutique Hotel adds +&euro;150 pp over Comfort.
+              </div>
+            </div>
+
+            <!-- Right: Stacked Bar Chart SVG + Verdict -->
+            <div class="col">
+              <div class="card flex-1" style="justify-content: space-between;">
+                <div class="row-between">
+                  <span class="card-kicker">Budget vs Comfort Against Targets</span>
+                  <span class="tag tag--good">Both under cap</span>
+                </div>
+
+                <svg class="svg-box" viewBox="0 0 560 258" role="img" aria-label="Stacked horizontal bar chart comparing Budget 688 euros and Comfort 992.50 euros against 700 euro target and 1000 euro stretch lines">
+                  <!-- Reference Lines: x=20 is €0, scale = 500/1100 = 0.454545 px/€ -->
+                  <!-- €700 = 338.2, €1000 = 474.5 -->
+                  <line x1="20" y1="26" x2="20" y2="196" stroke="rgba(27,25,23,0.18)" stroke-width="1" />
+                  <line x1="338.2" y1="22" x2="338.2" y2="198" stroke="#216E4E" stroke-width="1.6" stroke-dasharray="4 4" />
+                  <line x1="474.5" y1="22" x2="474.5" y2="198" stroke="#A53F2B" stroke-width="1.6" stroke-dasharray="4 4" />
+
+                  <!-- Reference Labels -->
+                  <text x="338.2" y="14" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#216E4E">&euro;700 TARGET</text>
+                  <text x="474.5" y="14" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#A53F2B">&euro;1,000 STRETCH</text>
+
+                  <!-- BUDGET BAR (€688.00 -> total 312.7px) -->
+                  <text x="20" y="47" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#1B1917">BUDGET TIER</text>
+                  <text x="332.7" y="47" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#216E4E">&euro;688.00 pp</text>
+
+                  <g transform="translate(20, 56)">
+                    <rect x="0" y="0" width="37.3" height="36" rx="4" fill="#4A433E" />
+                    <rect x="38.3" y="0" width="126.3" height="36" fill="#A53F2B" />
+                    <rect x="165.6" y="0" width="104.0" height="36" fill="#C98A3C" />
+                    <rect x="270.6" y="0" width="9.5" height="36" fill="#6F826E" />
+                    <rect x="281.1" y="0" width="31.7" height="36" rx="4" fill="#B6A08A" />
+                    <!-- Inner labels where space permits -->
+                    <text x="101.5" y="22" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#FFFFFF">&euro;280</text>
+                    <text x="217.6" y="22" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#FFFFFF">&euro;231</text>
+                  </g>
+
+                  <!-- COMFORT BAR (€992.50 -> total 451.1px) -->
+                  <text x="20" y="128" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#1B1917">COMFORT TIER</text>
+                  <text x="471.1" y="128" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700" fill="#A53F2B">&euro;992.50 pp</text>
+
+                  <g transform="translate(20, 137)">
+                    <rect x="0" y="0" width="57.7" height="36" rx="4" fill="#4A433E" />
+                    <rect x="58.7" y="0" width="166.0" height="36" fill="#A53F2B" />
+                    <rect x="225.7" y="0" width="154.0" height="36" fill="#C98A3C" />
+                    <rect x="380.7" y="0" width="28.1" height="36" fill="#6F826E" />
+                    <rect x="409.8" y="0" width="41.3" height="36" rx="4" fill="#B6A08A" />
+                    <!-- Inner labels -->
+                    <text x="28.8" y="22" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#FFFFFF">&euro;127</text>
+                    <text x="141.7" y="22" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#FFFFFF">&euro;367.5</text>
+                    <text x="302.7" y="22" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#FFFFFF">&euro;341</text>
+                    <text x="430.5" y="22" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1B1917">&euro;93</text>
+                  </g>
+
+                  <!-- Axis ticks -->
+                  <text x="20" y="210" font-family="JetBrains Mono, monospace" font-size="10" fill="#78716C">&euro;0</text>
+                  <text x="247.3" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#78716C">&euro;500</text>
+                  <text x="338.2" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#216E4E">&euro;700</text>
+                  <text x="474.5" y="210" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#A53F2B">&euro;1,000</text>
+
+                  <!-- Legend -->
+                  <g transform="translate(20, 232)" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" fill="#44403C">
+                    <rect x="0" y="-9" width="10" height="10" rx="2" fill="#4A433E" />
+                    <text x="15" y="0">Flight</text>
+
+                    <rect x="66" y="-9" width="10" height="10" rx="2" fill="#A53F2B" />
+                    <text x="81" y="0">Hotel + Tax</text>
+
+                    <rect x="164" y="-9" width="10" height="10" rx="2" fill="#C98A3C" />
+                    <text x="179" y="0">Food &amp; Drinks</text>
+
+                    <rect x="278" y="-9" width="10" height="10" rx="2" fill="#6F826E" />
+                    <text x="293" y="0">Transfers</text>
+
+                    <rect x="366" y="-9" width="10" height="10" rx="2" fill="#B6A08A" />
+                    <text x="381" y="0">Tickets</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="card card--accent" style="gap: 6px;">
+                <span class="card-kicker">Honest Money Verdict</span>
+                <p class="body-text">
+                  <strong>Budget (&euro;688)</strong> slips &euro;12 beneath the &euro;700 goal without dropping a single major monument. <strong>Comfort (&euro;992.50)</strong> stays just inside &euro;1,000 while unlocking Santa Maria's orange-tree cloister, effortless fixed taxis and Armando al Pantheon.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 10: CHEAT SHEET & SCOREBOARD
+           ================================================================ -->
+      <section class="slide" aria-label="Slide 10: Cheat Sheet and Scoreboard">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">10 &middot; Final Scorecard &amp; Prep</span>
+            <h2 class="slide-title">Cheat Sheet &amp; Scoreboard</h2>
+            <p class="slide-lead">Lock in five essential bookings early, pack smart for brisk stone alleys and let winter Rome do the heavy lifting.</p>
+          </div>
+          <span class="header-badge">Overall Average: 8.6 / 10</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Col 1: Book Early -->
+            <div class="card">
+              <span class="card-kicker">1 &middot; Book Early Checklist</span>
+              <h3 class="card-title">Lock In Weeks Ahead</h3>
+              <ul class="check-list" style="margin-top: 6px;">
+                <li><strong>Galleria Borghese (Sun Jan 24):</strong> Zero walk-ins; reserve the 10:00 or 11:00 slot early (&euro;18).</li>
+                <li><strong>Colosseum &amp; Forum (Sat Jan 23):</strong> Nominal ID-tied timed entry on <em>ticketing.colosseo.it</em> (&euro;20 / &euro;24).</li>
+                <li><strong>Vatican Museums (Mon Jan 25):</strong> Grab the earliest 08:30 online slot (&euro;25 incl. fee; closed Sun).</li>
+                <li><strong>Armando al Pantheon (Mon Jan 25):</strong> Reserve weeks ahead for your celebratory Roman dinner.</li>
+                <li><strong>Pantheon &amp; Cabin Bag:</strong> Pre-book &euro;7 timed entry and add &euro;45 online trolley to avoid &euro;70 gate sting.</li>
+              </ul>
+            </div>
+
+            <!-- Col 2: Packing -->
+            <div class="card">
+              <span class="card-kicker">2 &middot; Late-January Packing</span>
+              <h3 class="card-title">Built for 3&ndash;13&deg;C Stone</h3>
+              <ul class="check-list" style="margin-top: 6px;">
+                <li><strong>Warm wool coat, scarf &amp; gloves:</strong> Essential once sunset hits at 17:15 and temperatures dip to 3&ndash;7&deg;C.</li>
+                <li><strong>Grippy waterproof boots:</strong> <em>Sampietrini</em> cobblestones get slick fast during passing winter showers.</li>
+                <li><strong>Compact umbrella:</strong> Covers the ~20% rain chance &mdash; and makes a Pantheon visit magical.</li>
+                <li><strong>Merino base layers:</strong> Unheated stone churches and marble galleries feel colder than the pavement.</li>
+                <li><strong>Physical ID &amp; contactless card:</strong> Mandatory passport/ID for Colosseum entry plus Tap &amp; Go transit.</li>
+              </ul>
+            </div>
+
+            <!-- Col 3: Scoreboard -->
+            <div class="card">
+              <span class="card-kicker">3 &middot; Couple Scoreboard</span>
+              <h3 class="card-title">How Rome Stacks Up</h3>
+
+              <div class="score-list" style="margin-top: 6px;">
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Weather</span>
+                    <span class="score-row__val">6.5 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 65%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Food</span>
+                    <span class="score-row__val">9.5 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 95%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Romance</span>
+                    <span class="score-row__val">9.5 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 95%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Uniqueness</span>
+                    <span class="score-row__val">9.0 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 90%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Value</span>
+                    <span class="score-row__val">8.5 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 85%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Post-Move Chill</span>
+                    <span class="score-row__val">8.5 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 85%;"></div></div>
+                </div>
+              </div>
+
+              <div class="verdict-pill">
+                <span class="verdict-pill__score">8.6</span>
+                <p class="verdict-pill__text">
+                  <strong>Bottom line:</strong> Unbeatable romance and winter eating under &euro;700 &mdash; or pure boutique magic at &euro;992.50 &mdash; if you're happy in a wool coat.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="../assets/deck.js"></script>
+</body>
+</html>

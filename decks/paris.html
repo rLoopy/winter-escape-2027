@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paris · Winter Escape · Jan 22–27, 2027</title>
+  <link rel="stylesheet" href="../assets/deck.css" />
+  <style>
+    :root {
+      --bg: #F8F7F5;
+      --surface: #FFFFFF;
+      --surface-alt: #EFECE8;
+      --accent: #2B3F5E;
+      --accent-2: #9E4352;
+      --accent-soft: rgba(43, 63, 94, 0.10);
+      --accent-soft-2: rgba(43, 63, 94, 0.20);
+    }
+
+    /* Scoped helpers for editorial polish & zero overflow */
+    .rose-badge {
+      background: rgba(158, 67, 82, 0.12);
+      color: #8E3645;
+    }
+
+    .callout-strip {
+      padding: 12px 15px;
+      border-radius: 12px;
+      font-size: 13px;
+      line-height: 1.42;
+      color: var(--ink-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .callout-strip--accent {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-soft-2);
+    }
+
+    .callout-strip--warn {
+      background: rgba(158, 67, 82, 0.09);
+      border: 1px solid rgba(158, 67, 82, 0.24);
+    }
+
+    .callout-strip strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .hood-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .hood-card__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .hood-card__name {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .hood-card__desc {
+      font-size: 12.8px;
+      line-height: 1.4;
+      color: var(--ink-soft);
+    }
+
+    .tax-footnote {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      text-align: center;
+      padding: 6px 14px;
+      background: var(--surface-alt);
+      border-radius: 999px;
+      align-self: center;
+    }
+
+    .food-budget-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .food-budget-pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .food-budget-pill__label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .food-budget-pill__val {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .food-budget-pill__sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .transport-item {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .transport-item__head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .transport-item__title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .transport-item__price {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .transport-item__desc {
+      font-size: 13px;
+      line-height: 1.42;
+      color: var(--ink-soft);
+    }
+
+    .svg-wrap {
+      width: 100%;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 0;
+    }
+
+    .svg-wrap svg {
+      width: 100%;
+      height: auto;
+      max-height: 100%;
+      display: block;
+    }
+
+    .verdict-box {
+      padding: 13px 15px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border-left: 3.5px solid var(--accent-2);
+      font-size: 13px;
+      line-height: 1.44;
+      color: var(--ink-soft);
+      margin-top: auto;
+    }
+
+    .verdict-box strong {
+      color: var(--ink);
+    }
+  </style>
+</head>
+<body data-city="Paris">
+  <div class="deck-viewport">
+    <main class="deck-stage">
+
+      <!-- ===================================================================
+           SLIDE 1: COVER
+           =================================================================== -->
+      <section class="slide slide--cover is-active" id="slide-1">
+        <img class="cover-media" src="../assets/images/paris-cover.png" alt="Haussmann boulevards and warm bistro lights in winter Paris" />
+        <div class="cover-scrim"></div>
+        <div class="cover-content">
+          <div class="cover-top">
+            <div class="cover-kicker">
+              <span class="dot"></span>
+              WINTER ESCAPE &middot; JAN 22&ndash;27, 2027 &middot; DIRECT FROM FRA
+            </div>
+            <div class="cover-kicker">
+              PARIS FASHION WEEK + SOLDES D&rsquo;HIVER
+            </div>
+          </div>
+
+          <div class="cover-bottom">
+            <div class="cover-title-group">
+              <div class="cover-region">&Icirc;LE-DE-FRANCE &middot; FRANCE</div>
+              <h1 class="cover-title">Paris</h1>
+              <p class="cover-hook">
+                Candlelit bistros, velvety hot chocolate, and Fashion Week street style &mdash; a restorative five-night winter escape just an hour from Frankfurt.
+              </p>
+            </div>
+
+            <div class="cover-pills">
+              <div class="cover-pill">
+                <span class="cover-pill__label">Dates &amp; Nights</span>
+                <span class="cover-pill__value">Jan 22 &ndash; 27, 2027</span>
+                <span class="cover-pill__sub">5 nights / 6 days &middot; Fri&ndash;Wed</span>
+              </div>
+              <div class="cover-pill">
+                <span class="cover-pill__label">Late-Jan Weather</span>
+                <span class="cover-pill__value">7&ndash;8&deg;C / 3&deg;C</span>
+                <span class="cover-pill__sub">Damp chill &middot; ~9h 10m daylight</span>
+              </div>
+              <div class="cover-pill">
+                <span class="cover-pill__label">Direct from FRA</span>
+                <span class="cover-pill__value">~1h 20m</span>
+                <span class="cover-pill__sub">FRA &rarr; CDG &middot; or 3h 42m ICE/TGV</span>
+              </div>
+              <div class="cover-pill">
+                <span class="cover-pill__label">Est. Budget pp</span>
+                <span class="cover-pill__value">&euro;789 &ndash; &euro;1,217</span>
+                <span class="cover-pill__sub">PFW surge &middot; ~&euro;950 smart mid</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SLIDE 2: THE VIBE IN LATE JANUARY
+           =================================================================== -->
+      <section class="slide" id="slide-2">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">02 &middot; Seasonal Pulse &amp; Calendar Check</span>
+            <h2 class="slide-title">The Vibe in Late January</h2>
+            <p class="slide-lead">Crisp museum mornings, glowing brasseries, winter sales &mdash; and a rare double Fashion Week overlap to navigate smartly.</p>
+          </div>
+          <span class="header-badge rose-badge">100% PFW OVERLAP ALERT</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-55-45 flex-1">
+            <div class="col">
+              <div class="card flex-1">
+                <span class="card-kicker">Why Late January Shines</span>
+                <ul class="feature-list">
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--good">+</span>
+                    <div><strong>Extended <em>Soldes d&rsquo;hiver</em> (Jan 6 &ndash; Feb 9):</strong> Five full weeks of genuine markdowns across Le Bon March&eacute; and independent Marais boutiques.</div>
+                  </li>
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--good">+</span>
+                    <div><strong>Fashion Week Street-Style Buzz:</strong> Editorial energy humming around the Tuileries, Palais-Royal, and Haut-Marais without needing a single runway invite.</div>
+                  </li>
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--good">+</span>
+                    <div><strong>Peak Cosy Season:</strong> Candlelit brasseries, bubbling <em>soupe &agrave; l&rsquo;oignon</em>, thick hot chocolate, and noticeably calmer queues inside major galleries.</div>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card card--alt">
+                <span class="card-kicker" style="color: var(--accent-2);">Two Honest Caveats</span>
+                <ul class="feature-list">
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--warn">!</span>
+                    <div><strong>Double Fashion Week Surge:</strong> Menswear FW27&ndash;28 (Jan 19&ndash;24) + Haute Couture SS27 (Jan 25&ndash;28) push central hotels to <strong>1.5&ndash;2.5&times;</strong> normal Jan prices and fill Marais/Saint-Germain dinners. Dodge it in <strong>Batignolles (17th)</strong> or <strong>Gobelins (13th)</strong>.</div>
+                  </li>
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--warn">!</span>
+                    <div><strong>Damp Seine Chill:</strong> 3&ndash;8&deg;C feels like 0&ndash;4&deg;C by the river with 14&ndash;15 light drizzle days/month &mdash; waterproof boots and warm caf&eacute; breaks are non-negotiable.</div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="grid-3">
+                <div class="stat-card">
+                  <span class="stat-card__label">Day High</span>
+                  <span class="stat-card__val">7&ndash;8&deg;C</span>
+                  <span class="stat-card__note">Feels 0&ndash;4&deg;C by Seine</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-card__label">Night Low</span>
+                  <span class="stat-card__val">~3&deg;C</span>
+                  <span class="stat-card__note">14&ndash;15 drizzle days/mo</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-card__label">Daylight</span>
+                  <span class="stat-card__val">9h 10m</span>
+                  <span class="stat-card__note">08:28&ndash;17:49 window</span>
+                </div>
+              </div>
+
+              <div class="card flex-1">
+                <div class="row-between">
+                  <span class="card-kicker">Daylight Curve &amp; Jan 22&ndash;27 Event Overlap</span>
+                  <span class="tag tag--accent">Jan 2027</span>
+                </div>
+                <div class="svg-wrap">
+                  <svg viewBox="0 0 580 318" role="img" aria-label="Late January Paris daylight curve and Fashion Week calendar overlap">
+                    <defs>
+                      <linearGradient id="parisDayGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#2B3F5E" stop-opacity="0.22" />
+                        <stop offset="100%" stop-color="#2B3F5E" stop-opacity="0.02" />
+                      </linearGradient>
+                    </defs>
+
+                    <!-- Daylight Arc Section -->
+                    <text x="16" y="16" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#78716C" letter-spacing="0.08em">LATE-JANUARY SUN ARC &amp; BLUE HOUR</text>
+                    <path d="M 46 130 Q 290 -24 534 130 L 534 130 L 46 130 Z" fill="url(#parisDayGrad)" />
+                    <path d="M 46 130 Q 290 -24 534 130" fill="none" stroke="#2B3F5E" stroke-width="2.8" stroke-linecap="round" />
+                    <line x1="20" y1="130" x2="560" y2="130" stroke="rgba(27,25,23,0.16)" stroke-width="1.2" stroke-dasharray="4 4" />
+
+                    <!-- Sunrise -->
+                    <circle cx="46" cy="130" r="5" fill="#2B3F5E" />
+                    <text x="46" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#1B1917">08:28&ndash;08:34</text>
+                    <text x="46" y="161" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#78716C">Sunrise</text>
+
+                    <!-- Midday Peak -->
+                    <circle cx="290" cy="53" r="5.5" fill="#2B3F5E" />
+                    <rect x="226" y="20" width="128" height="24" rx="12" fill="rgba(43,63,94,0.10)" />
+                    <text x="290" y="36" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#2B3F5E">7&ndash;8&deg;C &middot; 9h 10m</text>
+
+                    <!-- Blue Hour / Seine Cruise -->
+                    <circle cx="485" cy="102" r="5.5" fill="#9E4352" />
+                    <line x1="485" y1="96" x2="485" y2="62" stroke="#9E4352" stroke-width="1.3" stroke-dasharray="2 2" />
+                    <rect x="418" y="38" width="134" height="22" rx="11" fill="#F8ECEE" stroke="rgba(158,67,82,0.25)" stroke-width="1" />
+                    <text x="485" y="53" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#8E3645">17:00 Seine Cruise</text>
+
+                    <!-- Sunset -->
+                    <circle cx="534" cy="130" r="5" fill="#9E4352" />
+                    <text x="534" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600" fill="#1B1917">17:30&ndash;17:49</text>
+                    <text x="534" y="161" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" fill="#78716C">Sunset</text>
+
+                    <!-- Divider -->
+                    <line x1="16" y1="176" x2="564" y2="176" stroke="rgba(27,25,23,0.10)" stroke-width="1" />
+
+                    <!-- Calendar Overlap Section -->
+                    <text x="16" y="196" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#78716C" letter-spacing="0.08em">JAN 19&ndash;28 CALENDAR: 100% OVERLAP WITH BOTH FASHION WEEKS</text>
+
+                    <!-- Trip highlight band (Jan 22 to Jan 27 = cols 3..8 of 0..9) -->
+                    <!-- Grid: x=24 to x=554 (530px / 10 days = 53px per day) -->
+                    <!-- Jan 22 starts at 24 + 3*53 = 183; Jan 27 ends at 24 + 9*53 = 501 (width 318) -->
+                    <rect x="183" y="205" width="318" height="106" rx="8" fill="rgba(158,67,82,0.08)" stroke="#9E4352" stroke-width="1.4" stroke-dasharray="4 3" />
+                    <rect x="263" y="199" width="158" height="17" rx="8.5" fill="#9E4352" />
+                    <text x="342" y="211" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600" fill="#FFFFFF">OUR TRIP: JAN 22&ndash;27</text>
+
+                    <!-- Row 1: Soldes d'hiver -->
+                    <rect x="24" y="224" width="530" height="20" rx="6" fill="rgba(33,110,78,0.16)" />
+                    <text x="34" y="238" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600" fill="#1B5A40">&larr; Soldes d&rsquo;hiver Winter Sales (Jan 6 &ndash; Feb 9, 2027) &rarr;</text>
+
+                    <!-- Row 2: Menswear PFW Jan 19–24 (6 days: x=24 to 342) -->
+                    <rect x="24" y="250" width="318" height="20" rx="6" fill="#2B3F5E" />
+                    <text x="183" y="264" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Menswear PFW FW27&ndash;28 (Jan 19&ndash;24)</text>
+
+                    <!-- Row 3: Haute Couture Jan 25–28 (4 days: x=342 to 554) -->
+                    <rect x="342" y="276" width="212" height="20" rx="6" fill="#9E4352" />
+                    <text x="448" y="290" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">Haute Couture SS27 (Jan 25&ndash;28)</text>
+
+                    <!-- Day numbers -->
+                    <g font-family="JetBrains Mono, monospace" font-size="10.5" text-anchor="middle">
+                      <text x="50.5" y="311" fill="#78716C">19</text>
+                      <text x="103.5" y="311" fill="#78716C">20</text>
+                      <text x="156.5" y="311" fill="#78716C">21</text>
+                      <text x="209.5" y="311" font-weight="700" fill="#9E4352">22</text>
+                      <text x="262.5" y="311" font-weight="700" fill="#9E4352">23</text>
+                      <text x="315.5" y="311" font-weight="700" fill="#9E4352">24</text>
+                      <text x="368.5" y="311" font-weight="700" fill="#9E4352">25</text>
+                      <text x="421.5" y="311" font-weight="700" fill="#9E4352">26</text>
+                      <text x="474.5" y="311" font-weight="700" fill="#9E4352">27</text>
+                      <text x="527.5" y="311" fill="#78716C">28</text>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SLIDE 3: GETTING THERE & GETTING AROUND
+           =================================================================== -->
+      <section class="slide" id="slide-3">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">03 &middot; Logistics &amp; Transit</span>
+            <h2 class="slide-title">Getting There &amp; Getting Around</h2>
+            <p class="slide-lead">A short 80-minute hop from Frankfurt, plus newly updated 2027 Paris rail fares and one retired airport bus to know upfront.</p>
+          </div>
+          <span class="header-badge">2027 FARES VERIFIED</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Col 1: Flights -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">Direct FRA &harr; CDG</span>
+                <span class="tag tag--accent">~1h 15&ndash;20m</span>
+              </div>
+              <h3 class="card-title">Fast Hop (or Direct Train)</h3>
+
+              <div class="transport-item">
+                <div class="transport-item__head">
+                  <span class="transport-item__title">Condor Direct Baseline</span>
+                  <span class="transport-item__price">&euro;126 R/T pp</span>
+                </div>
+                <p class="transport-item__desc">Eco Light covers a strict <strong>40&times;30&times;15 cm</strong> personal item only. Upgrading to Classic adds <strong>~&euro;60 R/T</strong> (&euro;186 total) for cabin + checked luggage.</p>
+              </div>
+
+              <div class="transport-item">
+                <div class="transport-item__head">
+                  <span class="transport-item__title">Lufthansa &amp; Air France</span>
+                  <span class="transport-item__price">Multiple daily</span>
+                </div>
+                <p class="transport-item__desc">Frequent direct FRA&ndash;CDG departures all day for flexible morning-out / afternoon-back timings.</p>
+              </div>
+
+              <div class="callout-strip callout-strip--accent" style="margin-top: auto;">
+                <strong>Post-Move Chill Alternative: Direct ICE / TGV</strong>
+                <span>Frankfurt Hbf &rarr; Paris Gare de l&rsquo;Est runs <strong>3h 42m</strong> city-centre to city-centre from <strong>~&euro;40&ndash;47/way</strong> booked early &mdash; zero airport security or bag sizers.</span>
+              </div>
+            </div>
+
+            <!-- Col 2: CDG Transfers -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">CDG &rarr; Central Paris</span>
+                <span class="tag tag--neutral">30&ndash;55 min</span>
+              </div>
+              <h3 class="card-title">2027 Airport Transfers</h3>
+
+              <div class="transport-item">
+                <div class="transport-item__head">
+                  <span class="transport-item__title">RER B Airport Rail</span>
+                  <span class="transport-item__price">&euro;14.90 / way</span>
+                </div>
+                <p class="transport-item__desc">Updated Jan 1, 2027 flat fare (&euro;29.80 R/T pp). Direct <strong>30&ndash;40 min</strong> ride into Gare du Nord, Ch&acirc;telet, and Saint-Michel.</p>
+              </div>
+
+              <div class="transport-item">
+                <div class="transport-item__head">
+                  <span class="transport-item__title">Official Fixed-Rate Taxi</span>
+                  <span class="transport-item__price">&euro;56 / &euro;65 flat</span>
+                </div>
+                <p class="transport-item__desc">Flat per car from official rank: <strong>&euro;56 Right Bank</strong> (&euro;28 pp) or <strong>&euro;65 Left Bank</strong> (&euro;32.50 pp). Great value for two with winter coats &amp; bags.</p>
+              </div>
+
+              <div class="callout-strip callout-strip--warn" style="margin-top: auto;">
+                <strong>2027 Transit Heads-Up</strong>
+                <span><strong>RoissyBus permanently closed in March 2026.</strong> The new CDG Express opens March 28, 2027 &mdash; two months after our trip &mdash; so stick to RER B or official taxi.</span>
+              </div>
+            </div>
+
+            <!-- Col 3: Local Transport -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">Inside Paris</span>
+                <span class="tag tag--good">Very Walkable</span>
+              </div>
+              <h3 class="card-title">M&eacute;tro, App &amp; Strolling</h3>
+
+              <div class="transport-item">
+                <div class="transport-item__head">
+                  <span class="transport-item__title">2027 Single Fares</span>
+                  <span class="transport-item__price">&euro;2.60 / &euro;2.10</span>
+                </div>
+                <p class="transport-item__desc">Flat <strong>&euro;2.60</strong> for Metro/RER and <strong>&euro;2.10</strong> for Bus/Tram anywhere in central Paris. ~10 rides over 6 days = <strong>&euro;26 pp</strong>.</p>
+              </div>
+
+              <div class="transport-item">
+                <div class="transport-item__head">
+                  <span class="transport-item__title">Bonjour RATP App</span>
+                  <span class="transport-item__price">Saves &euro;2 card</span>
+                </div>
+                <p class="transport-item__desc">Buy &amp; tap Metro and RER B tickets straight on your phone via Apple/Google Wallet &mdash; zero ticket-machine queues.</p>
+              </div>
+
+              <div class="callout-strip callout-strip--accent" style="margin-top: auto;">
+                <strong>Skip the Weekly Pass (&euro;33.40)</strong>
+                <span><em>Navigo Semaine</em> runs strictly <strong>Monday&ndash;Sunday</strong>, making it poor value for a Fri&ndash;Wed trip. Pay-as-you-go singles win easily.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SLIDE 4: BEST NEIGHBOURHOODS & WHERE TO STAY
+           =================================================================== -->
+      <section class="slide" id="slide-4">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">04 &middot; Neighbourhood Strategy &amp; 5-Night Hotels</span>
+            <h2 class="slide-title">Best Neighbourhoods &amp; Where to Stay</h2>
+            <p class="slide-lead">Outsmart Fashion Week pricing by sleeping on quiet residential edges, just 15 minutes from every gallery and bistro.</p>
+          </div>
+          <span class="header-badge">DODGE THE PFW SURGE</span>
+        </header>
+
+        <div class="slide-body">
+          <!-- Top Row: 3 Neighbourhoods -->
+          <div class="grid-3">
+            <div class="hood-card">
+              <div class="hood-card__top">
+                <span class="hood-card__name">Batignolles (17th)</span>
+                <span class="tag tag--good">Best Surge Shield</span>
+              </div>
+              <p class="hood-card__desc">Leafy village charm beside Montmartre with rapid M&eacute;tro 13 &amp; 14 &mdash; the smartest shield against PFW price spikes.</p>
+            </div>
+            <div class="hood-card">
+              <div class="hood-card__top">
+                <span class="hood-card__name">Gobelins Edge (13th)</span>
+                <span class="tag tag--accent">Left Bank Calm</span>
+              </div>
+              <p class="hood-card__desc">Quiet Haussmann streets bordering the Latin Quarter &amp; Butte-aux-Cailles; fully escapes the Marais fashion surge.</p>
+            </div>
+            <div class="hood-card">
+              <div class="hood-card__top">
+                <span class="hood-card__name">Canal Saint-Martin (10th)</span>
+                <span class="tag tag--warn">Moderate PFW Bump</span>
+              </div>
+              <p class="hood-card__desc">Indie coffee roasters and bakeries within walking distance of Haut-Marais energy, with a mid-tier PFW uplift.</p>
+            </div>
+          </div>
+
+          <!-- Bottom Row: 3 Verified Hotels -->
+          <div class="grid-3 flex-1">
+            <!-- Budget -->
+            <div class="hotel-card">
+              <div>
+                <div class="row-between">
+                  <span class="tag tag--neutral">Budget Pick</span>
+                  <span class="mono small-text">3&#9733; &middot; ~8.5/10</span>
+                </div>
+                <h3 class="hotel-card__name">H&ocirc;tel des Batignolles</h3>
+                <p class="hotel-card__meta">Batignolles, 17th Arrondissement</p>
+                <p class="hotel-card__why" style="margin-top: 10px;">
+                  Cosy historic townhouse on a peaceful village block minutes from Montmartre and fast M&eacute;tro links. <strong>Practical tip:</strong> request a lower floor as lift access is limited.
+                </p>
+              </div>
+              <div class="hotel-card__price">
+                <div>
+                  <span class="hotel-price-pp">&euro;302.65</span>
+                  <span class="small-text muted"> pp</span>
+                </div>
+                <div style="text-align: right;">
+                  <div class="hotel-price-total">5 nts: &euro;605.30 / couple</div>
+                  <div class="hotel-price-total">&euro;550 + &euro;55.30 tax</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sweet Spot -->
+            <div class="hotel-card hotel-card--sweet">
+              <div>
+                <div class="row-between">
+                  <span class="tag tag--solid">Couple Sweet Spot</span>
+                  <span class="mono small-text">3&#9733; Boutique &middot; ~8.9/10</span>
+                </div>
+                <h3 class="hotel-card__name">H&ocirc;tel Henriette</h3>
+                <p class="hotel-card__meta">Rue des Gobelins, 13th Arrondissement</p>
+                <p class="hotel-card__why" style="margin-top: 10px;">
+                  Whimsical, design-led rooms styled by Vanessa Scoffier on a quiet Left Bank lane. Deeply romantic post-move sanctuary completely insulated from Fashion Week hotel surges.
+                </p>
+              </div>
+              <div class="hotel-card__price">
+                <div>
+                  <span class="hotel-price-pp">&euro;415.15</span>
+                  <span class="small-text muted"> pp</span>
+                </div>
+                <div style="text-align: right;">
+                  <div class="hotel-price-total">5 nts: &euro;830.30 / couple</div>
+                  <div class="hotel-price-total">&euro;775 + &euro;55.30 tax</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Upgrade -->
+            <div class="hotel-card">
+              <div>
+                <div class="row-between">
+                  <span class="tag tag--warn">Luxury Upgrade</span>
+                  <span class="mono small-text">4&#9733; Boutique &middot; ~9.5/10</span>
+                </div>
+                <h3 class="hotel-card__name">H&ocirc;tel Providence</h3>
+                <p class="hotel-card__meta">10th Arrondissement (by Haut-Marais)</p>
+                <p class="hotel-card__why" style="margin-top: 10px;">
+                  Velvet cocktail bar, roaring lobby fireplace, and private in-room bar carts steps from Haut-Marais. High glamour &mdash; with full Fashion Week surge already baked into the rate.
+                </p>
+              </div>
+              <div class="hotel-card__price">
+                <div>
+                  <span class="hotel-price-pp">&euro;742.25</span>
+                  <span class="small-text muted"> pp</span>
+                </div>
+                <div style="text-align: right;">
+                  <div class="hotel-price-total">5 nts: &euro;1,484.50 / couple</div>
+                  <div class="hotel-price-total">&euro;1,400 + &euro;84.50 tax</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tax-footnote">
+            Mandatory Paris <em>taxe de s&eacute;jour</em> included above: 3&#9733; = &euro;5.53/pp/night (&euro;55.30/couple) &middot; 4&#9733; = &euro;8.45/pp/night (&euro;84.50/couple)
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SLIDE 5: FOOD, COFFEE & NIGHTLIFE
+           =================================================================== -->
+      <section class="slide" id="slide-5">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">05 &middot; Bistros, Bakeries &amp; Wine Bars</span>
+            <h2 class="slide-title">Food, Coffee &amp; Nightlife</h2>
+            <p class="slide-lead">Cold weather is Paris&rsquo;s culinary home turf: golden butter pastry, slow-braised classics, natural wine, and thick dark hot chocolate.</p>
+          </div>
+          <span class="header-badge">FOOD SCORE: 10 / 10</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-40-60 flex-1">
+            <div class="col">
+              <div class="photo-frame flex-1">
+                <img src="../assets/images/paris-food.png" alt="Classic Parisian winter bistro spread with pastries and coffee" />
+                <div class="photo-caption">
+                  <strong>Winter Classics to Order:</strong> Butter croissants, <em>soupe &agrave; l&rsquo;oignon</em>, <em>steak au poivre</em>, <em>b&oelig;uf bourguignon</em>, duck confit, natural wine &amp; thick <em>chocolat chaud</em>.
+                </div>
+              </div>
+
+              <div class="food-budget-bar">
+                <div class="food-budget-pill">
+                  <span class="food-budget-pill__label">Budget Food / Day</span>
+                  <span class="food-budget-pill__val">&euro;45 pp</span>
+                  <span class="food-budget-pill__sub">Bakeries + Bouillon + wine bar</span>
+                </div>
+                <div class="food-budget-pill">
+                  <span class="food-budget-pill__label">Comfort Food / Day</span>
+                  <span class="food-budget-pill__val">&euro;80 pp</span>
+                  <span class="food-budget-pill__sub">Candlelit bistros + cocktails</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col" style="justify-content: center;">
+              <div class="spot-list">
+                <div class="spot-row">
+                  <span class="spot-row__type">Bakery &amp; Coffee</span>
+                  <div>
+                    <div class="spot-row__name">Du Pain et des Id&eacute;es (10th) / Mamiche + KB Coffee (9th)</div>
+                    <div class="spot-row__desc">Pistachio-chocolate escargot (&euro;6.50, <strong>Mon&ndash;Fri only</strong>) or warm cinnamon roll + flat white (Mamiche closed Sun&ndash;Mon).</div>
+                  </div>
+                  <span class="spot-row__price">&euro;5&ndash;11 pp</span>
+                </div>
+
+                <div class="spot-row">
+                  <span class="spot-row__type">Casual Lunch</span>
+                  <div>
+                    <div class="spot-row__name">Bouillon Pigalle (9th / 18th)</div>
+                    <div class="spot-row__desc">Lively brass-rail classics: <em>&oelig;ufs mayo</em> &euro;2.70, <em>b&oelig;uf bourguignon</em> &euro;12.40, crisp duck confit &euro;12.80.</div>
+                  </div>
+                  <span class="spot-row__price">&euro;20&ndash;25 pp</span>
+                </div>
+
+                <div class="spot-row">
+                  <span class="spot-row__type">Classic Dinner</span>
+                  <div>
+                    <div class="spot-row__name">Le Bistrot Paul Bert (11th &middot; Tue&ndash;Sat)</div>
+                    <div class="spot-row__desc">The benchmark candlelit <em>steak au poivre</em> &amp; <em>&icirc;le flottante</em>. <strong>Phone booking ONLY</strong> weeks ahead!</div>
+                  </div>
+                  <span class="spot-row__price">&euro;50&ndash;80 pp</span>
+                </div>
+
+                <div class="spot-row">
+                  <span class="spot-row__type">Marais Dinner</span>
+                  <div>
+                    <div class="spot-row__name">Chez Janou (3rd &middot; Open Daily)</div>
+                    <div class="spot-row__desc">Bustling Proven&ccedil;al bistro famous for its huge communal bowl of dark chocolate mousse. Book early for Sunday.</div>
+                  </div>
+                  <span class="spot-row__price">&euro;40&ndash;60 pp</span>
+                </div>
+
+                <div class="spot-row">
+                  <span class="spot-row__type">Wine &amp; Drinks</span>
+                  <div>
+                    <div class="spot-row__name">Septime La Cave (11th) &amp; Bar Nouveau (3rd)</div>
+                    <div class="spot-row__desc">Intimate natural wine cellar (&euro;4.50&ndash;8/glass + small plates) &amp; Art Nouveau craft cocktails at just <strong>&euro;9&ndash;13</strong>.</div>
+                  </div>
+                  <span class="spot-row__price">&euro;18&ndash;28 pp</span>
+                </div>
+
+                <div class="spot-row">
+                  <span class="spot-row__type">Winter Warmer</span>
+                  <div>
+                    <div class="spot-row__name">Jacques Genin (3rd, Haut-Marais)</div>
+                    <div class="spot-row__desc">Silky, bitter-sweet <em>chocolat chaud traditionnel</em> poured at quiet marble tables &mdash; zero tourist queue.</div>
+                  </div>
+                  <span class="spot-row__price">&euro;7&ndash;9 pp</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SLIDE 6: MUST-DO & COUPLE EXPERIENCES
+           =================================================================== -->
+      <section class="slide" id="slide-6">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">06 &middot; Culture, Views &amp; Rain-Proof Walks</span>
+            <h2 class="slide-title">Must-Do &amp; Couple Experiences</h2>
+            <p class="slide-lead">Six high-reward pairings engineered around winter opening days, soft afternoon light, and zero museum burnout.</p>
+          </div>
+          <span class="header-badge">2026/27 EEA TICKET PRICES</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-58-42 flex-1">
+            <div class="exp-grid">
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <span class="exp-card__title">Mus&eacute;e d&rsquo;Orsay &amp; Tuileries</span>
+                    <span class="exp-card__cost">&euro;16 online</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top: 5px;">Impressionist rooms framed by giant Beaux-Arts clock windows, flowing into a brisk Tuileries walk.</p>
+                </div>
+                <div class="exp-card__tip"><strong>2&ndash;2.5h</strong> &middot; Closed <strong>Mondays</strong> &middot; Hit 09:30 opening Sun.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <span class="exp-card__title">Mus&eacute;e de l&rsquo;Orangerie &amp; Marais</span>
+                    <span class="exp-card__cost">&euro;12.50 online</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top: 5px;">Two quiet oval chambers purpose-built for Monet&rsquo;s wraparound <em>Water Lilies</em> &mdash; pure calm, zero fatigue.</p>
+                </div>
+                <div class="exp-card__tip"><strong>1.5h</strong> &middot; Closed <strong>Tuesdays</strong> &middot; Pair right after Orsay.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <span class="exp-card__title">Mus&eacute;e du Louvre</span>
+                    <span class="exp-card__cost">&euro;22 EEA</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top: 5px;">Pick two wings and savour moody twilight corridors without peak summer crowds (&euro;32 non-EEA).</p>
+                </div>
+                <div class="exp-card__tip"><strong>2.5&ndash;3h</strong> &middot; Closed <strong>Tuesdays</strong> &middot; Open late Wed &amp; Fri to 21:00.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <span class="exp-card__title">Sainte-Chapelle</span>
+                    <span class="exp-card__cost">&euro;16 EEA</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top: 5px;">Floor-to-ceiling 13th-century Gothic stained glass glowing like liquid jewels (&euro;22 non-EEA).</p>
+                </div>
+                <div class="exp-card__tip"><strong>1h</strong> &middot; Daily 09:00&ndash;17:00 &middot; Save for the clearest morning.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <span class="exp-card__title">Twilight Seine Cruise</span>
+                    <span class="exp-card__cost">&euro;13 / &euro;18</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top: 5px;">Drift past illuminated bridges at blue hour and catch the Eiffel Tower&rsquo;s five-minute hourly sparkle.</p>
+                </div>
+                <div class="exp-card__tip"><strong>1h</strong> &middot; Sail ~17:00 &middot; <em>Vedettes du Pont Neuf</em> &euro;13 web / <em>de Paris</em> &euro;18.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <span class="exp-card__title">Montmartre &amp; Covered Passages</span>
+                    <span class="exp-card__cost">Free</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top: 5px;">Quiet early Sacr&eacute;-C&oelig;ur overlook, then rain-proof 19th-century <em>Galerie Vivienne</em> &amp; <em>Passage des Panoramas</em>.</p>
+                </div>
+                <div class="exp-card__tip"><strong>2.5h</strong> &middot; Arrive 08:45 &middot; Optional swap: Versailles (&euro;22 EEA, closed Mon).</div>
+              </div>
+            </div>
+
+            <div class="photo-frame">
+              <img src="../assets/images/paris-highlight.png" alt="Gilded Belle Epoque lamps of Pont Alexandre III over the Seine" />
+              <div class="photo-caption">
+                <strong>Pont Alexandre III</strong> &mdash; Gilded Belle &Eacute;poque elegance at Pont Alexandre III over the Seine.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SLIDE 7: ITINERARY PART 1 (FRI JAN 22 -> SUN JAN 24)
+           =================================================================== -->
+      <section class="slide" id="slide-7">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">07 &middot; Day-by-Day Flow (Days 1&ndash;3)</span>
+            <h2 class="slide-title">Itinerary &mdash; Fri Jan 22 to Sun Jan 24</h2>
+            <p class="slide-lead">A gentle post-move arrival easing into classic hilltop views, Fashion Week street style, and Sunday Impressionists.</p>
+          </div>
+          <span class="header-badge">BAKERY &amp; MUSEUM HOURS VERIFIED</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Day 1 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 1 &middot; Fri Jan 22</span>
+                <h3 class="day-col__title">Soft Landing &amp; Warm Pastry</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Arrival</span>
+                  <p class="day-slot__text">Direct <strong>FRA &rarr; CDG</strong> (~1h 20m). Ride RER B (&euro;14.90) or fixed taxi (&euro;56/&euro;65), check in, and unpack without rushing.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Stroll Canal Saint-Martin while <strong>Du Pain et des Id&eacute;es</strong> is open (<strong>Mon&ndash;Fri only!</strong>) for warm pistachio-chocolate escargot.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Comforting classic dinner at <strong>Bouillon Pigalle</strong> (<em>b&oelig;uf bourguignon</em> &amp; duck confit), then an early restorative sleep.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Ultra-gentle</span>
+                <span class="mono">10th / 17th / 13th</span>
+              </div>
+            </article>
+
+            <!-- Day 2 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 2 &middot; Sat Jan 23</span>
+                <h3 class="day-col__title">Montmartre &amp; Classic Bistro</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Quiet <strong>08:45 Montmartre &amp; Sacr&eacute;-C&oelig;ur</strong> walk before tour groups arrive, then downhill to <strong>Mamiche</strong> (open Sat!) + <strong>KB Coffee</strong>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Rain-proof stroll through <strong>Galerie Vivienne &amp; Passage des Panoramas</strong>, then Palais-Royal for PFW street style &amp; <em>Soldes</em>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Signature candlelit <em>steak au poivre</em> &amp; <em>&icirc;le flottante</em> at <strong>Le Bistrot Paul Bert</strong> (phone-booked weeks ahead!).</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Classic</span>
+                <span class="mono">18th / 9th / 2nd / 11th</span>
+              </div>
+            </article>
+
+            <!-- Day 3 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 3 &middot; Sun Jan 24</span>
+                <h3 class="day-col__title">Impressionists &amp; Blue-Hour Seine</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text"><strong>Mus&eacute;e d&rsquo;Orsay</strong> right at 09:30 opening (&euro;16 online; closed Mondays!) for unhurried galleries and clock-face river views.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Walk the <strong>Tuileries</strong> during Menswear PFW finale straight into Monet&rsquo;s serene oval rooms at <strong>Mus&eacute;e de l&rsquo;Orangerie</strong> (&euro;12.50).</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text"><strong>17:00 Twilight Seine Cruise</strong> (&euro;13) for Eiffel Tower sparkle, then cosy Sunday dinner &amp; mousse at <strong>Chez Janou</strong> (open daily).</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Art &amp; Romance</span>
+                <span class="mono">7th / 1st / 3rd</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SLIDE 8: ITINERARY PART 2 (MON JAN 25 -> WED JAN 27)
+           =================================================================== -->
+      <section class="slide" id="slide-8">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">08 &middot; Day-by-Day Flow (Days 4&ndash;6)</span>
+            <h2 class="slide-title">Itinerary &mdash; Mon Jan 25 to Wed Jan 27</h2>
+            <p class="slide-lead">Closure-proof routing around Monday Orsay and Tuesday Louvre/Orangerie shutdowns, finishing with slow Left Bank lounging.</p>
+          </div>
+          <span class="header-badge">CLOSURE-PROOF ROUTING</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Day 4 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 4 &middot; Mon Jan 25 &middot; Orsay Closed</span>
+                <h3 class="day-col__title">Stained Glass &amp; Couture Buzz</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Catch crisp morning light inside <strong>Sainte-Chapelle</strong> (&euro;16 EEA), then stroll into Haut-Marais as <strong>Haute Couture Day 1</strong> kicks off.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Slow <em>Soldes</em> browsing, silky dark hot chocolate at <strong>Jacques Genin</strong>, and an optional late-afternoon <strong>Louvre</strong> visit (&euro;22).</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Clink glasses over natural wine (&euro;4.50&ndash;8) &amp; seasonal small plates at intimate <strong>Septime La Cave</strong> in the 11th.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Flexible</span>
+                <span class="mono">1st / 3rd / 11th</span>
+              </div>
+            </article>
+
+            <!-- Day 5 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 5 &middot; Tue Jan 26 &middot; Louvre/Orangerie Closed</span>
+                <h3 class="day-col__title">Left Bank Slow Day &amp; Farewell</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Leisurely morning pastry at <strong>Mamiche</strong> (reopens Tue!) or Du Pain, then wander <strong>Saint-Germain &amp; Luxembourg Gardens</strong>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Explore winter <em>Soldes</em> at <strong>Le Bon March&eacute;</strong>, then claim a warm corner table for a long café recharge with zero schedule.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Art Nouveau cocktails at <strong>Bar Nouveau</strong> (&euro;9&ndash;13), followed by a celebratory farewell neighbourhood bistro dinner.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Restorative</span>
+                <span class="mono">6th / 7th / 3rd</span>
+              </div>
+            </article>
+
+            <!-- Day 6 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 6 &middot; Wed Jan 27</span>
+                <h3 class="day-col__title">One Last Croissant &amp; Home</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Final local croissant &amp; espresso; optional <strong>09:00 Louvre</strong> slot if skipped Monday (reopens Wednesday).</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Midday</span>
+                  <p class="day-slot__text">Grab a baguette or salted caramels for the road, then take smooth <strong>RER B (&euro;14.90)</strong> or fixed taxi back to CDG.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Easy <strong>1h 20m</strong> direct flight <strong>CDG &rarr; FRA</strong> &mdash; home in Frankfurt unpacked well before dinner.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Easy</span>
+                <span class="mono">CDG &rarr; FRA</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SLIDE 9: FULL BUDGET BREAKDOWN (PER PERSON)
+           =================================================================== -->
+      <section class="slide" id="slide-9">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">09 &middot; Transparent 2027 Costing</span>
+            <h2 class="slide-title">Full Budget Breakdown &mdash; Per Person</h2>
+            <p class="slide-lead">Every euro verified &mdash; including mandatory Paris city tax, 2027 transit hikes, and honest Fashion Week hotel pricing.</p>
+          </div>
+          <span class="header-badge rose-badge">BUDGET &euro;789.45 &middot; COMFORT &euro;1,216.65</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-55-45 flex-1">
+            <!-- Left: Exact Table -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">5 Nights / 6 Days &middot; Per Person</span>
+                <span class="tag tag--neutral">All Taxes Included</span>
+              </div>
+
+              <table class="budget-table">
+                <thead>
+                  <tr>
+                    <th>Category</th>
+                    <th class="num-col">Budget</th>
+                    <th class="num-col">Comfort</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <strong>Direct Flight (FRA &harr; CDG)</strong>
+                      <span class="budget-note">Condor Eco Light / +&euro;60 Classic bag</span>
+                    </td>
+                    <td class="num-col">&euro;126.00</td>
+                    <td class="num-col">&euro;186.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Hotel (5 nights &divide; 2 incl. tax)</strong>
+                      <span class="budget-note">Des Batignolles 3&#9733; / H&ocirc;tel Henriette 3&#9733;</span>
+                    </td>
+                    <td class="num-col">&euro;302.65</td>
+                    <td class="num-col">&euro;415.15</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Food &amp; Drinks (5.5 days)</strong>
+                      <span class="budget-note">&euro;45/day Budget / &euro;80/day Comfort</span>
+                    </td>
+                    <td class="num-col">&euro;247.50</td>
+                    <td class="num-col">&euro;440.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>CDG Transfers + Paris Metro</strong>
+                      <span class="budget-note">RER B &euro;29.80 + 10&times;&euro;2.60 / Taxi &divide;2 &euro;65 + 10&times;&euro;2.60</span>
+                    </td>
+                    <td class="num-col">&euro;55.80</td>
+                    <td class="num-col">&euro;91.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Museums &amp; Experiences (EEA)</strong>
+                      <span class="budget-note">Orsay+Orangerie+Ste-Chap+Seine / +Louvre+Vedettes</span>
+                    </td>
+                    <td class="num-col">&euro;57.50</td>
+                    <td class="num-col">&euro;84.50</td>
+                  </tr>
+                  <tr class="total-row">
+                    <td>
+                      Total Per Person
+                      <span class="budget-note" style="font-weight: 400;">(&euro;811.45 Budget if adding the &euro;22 Louvre)</span>
+                    </td>
+                    <td class="num-col accent-val">&euro;789.45</td>
+                    <td class="num-col">&euro;1,216.65</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Right: Stacked Bar Chart + Verdict -->
+            <div class="col">
+              <div class="card flex-1">
+                <div class="row-between">
+                  <span class="card-kicker">Budget vs Comfort Against Targets</span>
+                  <span class="mono small-text muted">EUR / person</span>
+                </div>
+
+                <div class="svg-wrap">
+                  <svg viewBox="0 0 560 278" role="img" aria-label="Horizontal stacked bar chart comparing Budget €789.45 and Comfort €1216.65 against €700 target and €1000 stretch lines">
+                    <!-- Scale: €0 = x:24, €1300 = x:536 => width=512, px/€ = 0.393846 -->
+                    <!-- €700 => x = 299.7 | €1000 => x = 417.8 -->
+
+                    <!-- Reference Line: €700 Target -->
+                    <line x1="299.7" y1="32" x2="299.7" y2="196" stroke="#216E4E" stroke-width="1.6" stroke-dasharray="5 4" />
+                    <rect x="255.7" y="8" width="88" height="20" rx="10" fill="rgba(33,110,78,0.13)" />
+                    <text x="299.7" y="21.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#216E4E">&euro;700 TARGET</text>
+
+                    <!-- Reference Line: €1,000 Stretch -->
+                    <line x1="417.8" y1="32" x2="417.8" y2="196" stroke="#9E4352" stroke-width="1.6" stroke-dasharray="5 4" />
+                    <rect x="368.8" y="8" width="98" height="20" rx="10" fill="rgba(158,67,82,0.13)" />
+                    <text x="417.8" y="21.5" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#8E3645">&euro;1,000 STRETCH</text>
+
+                    <!-- Budget Row Label -->
+                    <text x="24" y="57" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#1B1917">BUDGET TIER</text>
+                    <text x="536" y="57" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="13.5" font-weight="700" fill="#2B3F5E">&euro;789.45 pp</text>
+
+                    <!-- Budget Bar Background & Stacked Segments (y=66, h=38) -->
+                    <rect x="24" y="66" width="512" height="38" rx="8" fill="#EFECE8" />
+                    <g>
+                      <!-- Flights €126.00 (49.6px) -->
+                      <rect x="24" y="66" width="49.6" height="38" rx="6" fill="#2B3F5E" />
+                      <rect x="65" y="66" width="8.6" height="38" fill="#2B3F5E" />
+                      <!-- Hotel €302.65 (119.2px) -->
+                      <rect x="73.6" y="66" width="119.2" height="38" fill="#537099" />
+                      <!-- Food €247.50 (97.5px) -->
+                      <rect x="192.8" y="66" width="97.5" height="38" fill="#9E4352" />
+                      <!-- Transport €55.80 (22.0px) -->
+                      <rect x="290.3" y="66" width="22.0" height="38" fill="#C98D56" />
+                      <!-- Activities €57.50 (22.6px) -->
+                      <rect x="312.3" y="66" width="22.6" height="38" rx="6" fill="#638A76" />
+                      <rect x="312.3" y="66" width="8" height="38" fill="#638A76" />
+                    </g>
+
+                    <!-- Comfort Row Label -->
+                    <text x="24" y="137" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#1B1917">COMFORT TIER</text>
+                    <text x="536" y="137" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="13.5" font-weight="700" fill="#9E4352">&euro;1,216.65 pp</text>
+
+                    <!-- Comfort Bar Background & Stacked Segments (y=146, h=38) -->
+                    <rect x="24" y="146" width="512" height="38" rx="8" fill="#EFECE8" />
+                    <g>
+                      <!-- Flights €186.00 (73.3px) -->
+                      <rect x="24" y="146" width="73.3" height="38" rx="6" fill="#2B3F5E" />
+                      <rect x="88" y="146" width="9.3" height="38" fill="#2B3F5E" />
+                      <!-- Hotel €415.15 (163.5px) -->
+                      <rect x="97.3" y="146" width="163.5" height="38" fill="#537099" />
+                      <!-- Food €440.00 (173.3px) -->
+                      <rect x="260.8" y="146" width="173.3" height="38" fill="#9E4352" />
+                      <!-- Transport €91.00 (35.8px) -->
+                      <rect x="434.1" y="146" width="35.8" height="38" fill="#C98D56" />
+                      <!-- Activities €84.50 (33.3px) -->
+                      <rect x="469.9" y="146" width="33.3" height="38" rx="6" fill="#638A76" />
+                      <rect x="469.9" y="146" width="8" height="38" fill="#638A76" />
+                    </g>
+
+                    <!-- Axis ticks -->
+                    <g font-family="JetBrains Mono, monospace" font-size="10.5" fill="#78716C">
+                      <text x="24" y="214">&euro;0</text>
+                      <text x="181.5" y="214" text-anchor="middle">&euro;400</text>
+                      <text x="299.7" y="214" text-anchor="middle" fill="#216E4E" font-weight="600">&euro;700</text>
+                      <text x="417.8" y="214" text-anchor="middle" fill="#8E3645" font-weight="600">&euro;1,000</text>
+                      <text x="536" y="214" text-anchor="end">&euro;1,300</text>
+                    </g>
+
+                    <!-- Legend -->
+                    <g font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" fill="#44403C">
+                      <rect x="24" y="246" width="11" height="11" rx="3" fill="#2B3F5E" />
+                      <text x="40" y="256">Flights</text>
+
+                      <rect x="108" y="246" width="11" height="11" rx="3" fill="#537099" />
+                      <text x="124" y="256">Hotel + Tax</text>
+
+                      <rect x="220" y="246" width="11" height="11" rx="3" fill="#9E4352" />
+                      <text x="236" y="256">Food &amp; Drinks</text>
+
+                      <rect x="346" y="246" width="11" height="11" rx="3" fill="#C98D56" />
+                      <text x="362" y="256">Transfers</text>
+
+                      <rect x="446" y="246" width="11" height="11" rx="3" fill="#638A76" />
+                      <text x="462" y="256">Museums</text>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="card card--accent">
+                <span class="card-kicker" style="color: var(--accent-2);">Honest Budget Verdict</span>
+                <p class="small-text">
+                  <strong>Paris cannot stay under &euro;700 during Fashion Week</strong> &mdash; lean Budget lands at <strong>&euro;789.45 pp</strong> (&euro;811.45 w/ Louvre). The <strong>smart ~&euro;950 pp mid-ground</strong> keeps boutique <em>H&ocirc;tel Henriette</em>, rides RER B (&euro;14.90), packs carry-on, and mixes Bouillons with two big bistro nights.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           SLIDE 10: CHEAT SHEET & SCOREBOARD
+           =================================================================== -->
+      <section class="slide" id="slide-10">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">10 &middot; Action Plan &amp; Final Verdict</span>
+            <h2 class="slide-title">Cheat Sheet &amp; Scoreboard</h2>
+            <p class="slide-lead">Lock your hotel and phone-only bistro early, pack for damp river wind, and let Paris do what it does best.</p>
+          </div>
+          <span class="header-badge">OVERALL AVERAGE: 7.8 / 10</span>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Col 1: Book Early -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">01 &middot; Book Early</span>
+                <span class="tag tag--warn">PFW Priority</span>
+              </div>
+              <h3 class="card-title">Lock These First</h3>
+              <ul class="check-list">
+                <li><strong>Free-Cancellation Hotel ASAP:</strong> Double Fashion Week spikes central rooms; secure Batignolles or Gobelins early.</li>
+                <li><strong>Le Bistrot Paul Bert:</strong> <strong>Phone reservation ONLY</strong>, weeks in advance &mdash; no online booking form exists.</li>
+                <li><strong>Chez Janou (Sunday):</strong> Reserve early before Marais fills with Menswear &amp; Couture crowds.</li>
+                <li><strong>Condor Flight + Bag Choice:</strong> &euro;126 Light allows 40&times;30&times;15 cm only; decide Classic (+&euro;60) upfront.</li>
+                <li><strong>Timed Museum Slots:</strong> Pre-book Orsay, Orangerie, Louvre &amp; Sainte-Chapelle online (EEA tariff).</li>
+                <li><strong>Bonjour RATP App:</strong> Install pre-flight for instant digital &euro;14.90 RER B &amp; &euro;2.60 Metro tickets.</li>
+              </ul>
+            </div>
+
+            <!-- Col 2: Packing Essentials -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">02 &middot; Packing List</span>
+                <span class="tag tag--accent">3&ndash;8&deg;C &amp; Drizzle</span>
+              </div>
+              <h3 class="card-title">Late-January Essentials</h3>
+              <ul class="check-list">
+                <li><strong>Waterproof Ankle Boots:</strong> Grippy soles for slick cobblestones across 14&ndash;15 drizzle days/month.</li>
+                <li><strong>Long Wool Coat + Sturdy Umbrella:</strong> Compact windproof brolly for passing Seine showers.</li>
+                <li><strong>Merino Thermal Base Layer:</strong> Invisible warmth under smart bistro layers in 0&ndash;4&deg;C river windchill.</li>
+                <li><strong>Thick Scarf, Beanie &amp; Gloves:</strong> Essential for the open-air 17:00 Twilight Seine Cruise.</li>
+                <li><strong>Compact Crossbody Tote:</strong> Hands-free for markets and sized to fit Condor Light&rsquo;s sizer.</li>
+                <li><strong>Slim Power Bank:</strong> Cold air drains batteries quickly while tapping digital transit tickets.</li>
+              </ul>
+            </div>
+
+            <!-- Col 3: Scoreboard -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">03 &middot; Final Ratings</span>
+                <span class="tag tag--solid">7.8 / 10 Avg</span>
+              </div>
+              <h3 class="card-title">Paris Scoreboard</h3>
+
+              <div class="score-list">
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Weather</span>
+                    <span class="score-row__val">5.0 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 50%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Food</span>
+                    <span class="score-row__val">10.0 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 100%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Romance</span>
+                    <span class="score-row__val">9.0 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 90%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Uniqueness</span>
+                    <span class="score-row__val">9.0 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 90%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Value</span>
+                    <span class="score-row__val">5.5 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 55%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Post-Move Chill</span>
+                    <span class="score-row__val">8.0 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 80%;"></div></div>
+                </div>
+              </div>
+
+              <div class="verdict-box">
+                <strong>Bottom Line:</strong> Unbeatable winter food, timeless romance, and effortless 1h 20m access from Frankfurt &mdash; just budget honestly for Fashion Week and pack for grey skies.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="../assets/deck.js"></script>
+</body>
+</html>

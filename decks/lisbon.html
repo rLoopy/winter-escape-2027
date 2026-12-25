@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lisbon · Winter Escape (Jan 22–27, 2027)</title>
+  <link rel="stylesheet" href="../assets/deck.css">
+  <style>
+    :root {
+      --bg: #FAF7F1;
+      --surface: #FFFFFF;
+      --surface-alt: #F1EBE0;
+      --accent: #B86B21;
+      --accent-2: #246A7A;
+      --accent-soft: rgba(184, 107, 33, 0.10);
+      --accent-soft-2: rgba(184, 107, 33, 0.20);
+    }
+
+    /* Small scoped helpers for crisp editorial alignment */
+    .viz-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .hood-card {
+      padding: 15px 18px;
+      gap: 7px;
+    }
+
+    .hood-card .card-title {
+      font-size: 19px;
+    }
+
+    .transit-metric {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      margin-top: 2px;
+    }
+
+    .transit-metric__val {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.05;
+    }
+
+    .transit-metric__sub {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--accent);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .food-budget-strip {
+      padding: 13px 18px;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+
+    .food-budget-pill {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .food-budget-pill__label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .food-budget-pill__val {
+      font-family: var(--font-serif);
+      font-size: 21px;
+      font-weight: 600;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .food-budget-pill__val span {
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .budget-footnote {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: var(--ink-muted);
+    }
+
+    .budget-footnote strong {
+      color: var(--ink);
+    }
+
+    .score-verdict {
+      margin-top: auto;
+      padding: 13px 15px;
+      border-radius: 12px;
+      background: #1D1B19;
+      color: #FAF7F1;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .score-verdict__top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+
+    .score-verdict__label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #E3A765;
+    }
+
+    .score-verdict__avg {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 600;
+      color: #FFFFFF;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .score-verdict__text {
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: rgba(250, 247, 241, 0.84);
+    }
+
+    /* Slight density tuning on Slide 5 & 6 so 6 rows/cards breathe cleanly */
+    .slide--food .spot-list { gap: 9px; }
+    .slide--food .spot-row { padding: 10px 14px; }
+    .slide--exp .exp-card { padding: 12px 14px; }
+  </style>
+</head>
+<body data-city="Lisbon">
+  <div class="deck-viewport">
+    <main class="deck-stage">
+
+      <!-- ==================================================================
+           SLIDE 1: COVER
+           ================================================================== -->
+      <section class="slide slide--cover is-active" aria-label="Lisbon Cover">
+        <img class="cover-media" src="../assets/images/lisbon-cover.png" alt="Lisbon terracotta rooftops and Tagus estuary in crisp January light">
+        <div class="cover-scrim"></div>
+        <div class="cover-content">
+          <div class="cover-top">
+            <div class="cover-kicker">
+              <span class="dot"></span>
+              WINTER ESCAPE &middot; JAN 22&ndash;27, 2027 &middot; DIRECT FROM FRA
+            </div>
+            <div class="cover-kicker" style="background: rgba(36, 106, 122, 0.45); border-color: rgba(255, 255, 255, 0.25);">
+              PORTUGAL &middot; ATLANTIC LIGHT
+            </div>
+          </div>
+
+          <div class="cover-bottom">
+            <div class="cover-title-group">
+              <div class="cover-region">TAGUS ESTUARY &middot; BAIXA, ALFAMA &amp; SINTRA</div>
+              <h1 class="cover-title">Lisbon</h1>
+              <p class="cover-hook">Tiled hillsides, 15&deg;C Atlantic light, oven-warm custard tarts and Fado sung inches from your table &mdash; an early-spring exhale without the summer queues.</p>
+            </div>
+
+            <div class="cover-pills">
+              <div class="cover-pill">
+                <span class="cover-pill__label">Dates &amp; Stay</span>
+                <span class="cover-pill__value">5 Nights / 6 Days</span>
+                <span class="cover-pill__sub">Fri Jan 22 &ndash; Wed Jan 27, 2027</span>
+              </div>
+              <div class="cover-pill">
+                <span class="cover-pill__label">Late-Jan Weather</span>
+                <span class="cover-pill__value">15&deg;C High &middot; 8&ndash;9&deg;C Low</span>
+                <span class="cover-pill__sub">~10h 12m daylight &middot; passing showers</span>
+              </div>
+              <div class="cover-pill">
+                <span class="cover-pill__label">Direct from FRA</span>
+                <span class="cover-pill__value">~3h 10m &middot; &euro;241 R/T</span>
+                <span class="cover-pill__sub">Lufthansa &amp; TAP &middot; 8 kg bag incl.</span>
+              </div>
+              <div class="cover-pill">
+                <span class="cover-pill__label">Est. Budget pp</span>
+                <span class="cover-pill__value">&euro;674 &ndash; &euro;961 pp</span>
+                <span class="cover-pill__sub">Lean under &euro;700 &middot; Comfort &euro;961</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 2: THE VIBE IN LATE JANUARY
+           ================================================================== -->
+      <section class="slide" aria-label="The Vibe in Late January">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">02 / Winter Climate &amp; Rhythm</span>
+            <h2 class="slide-title">The Vibe in Late January</h2>
+            <p class="slide-lead">Bright Atlantic air that feels like March after Frankfurt, annual-low boutique rates, and two practical caveats that are effortless to work around.</p>
+          </div>
+          <div class="header-badge">15&deg;C Afternoons &middot; ~10h 12m Daylight</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-55-45 flex-1">
+            <!-- Left: Pros & Caveats -->
+            <div class="col">
+              <div class="card">
+                <div class="row-between">
+                  <span class="card-kicker">Why Late January Works</span>
+                  <span class="tag tag--good">3 Genuine Wins</span>
+                </div>
+                <ul class="feature-list">
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--good">+</span>
+                    <span><strong>Early-spring sunshine after Frankfurt:</strong> Crisp ~15&deg;C afternoons in clear Atlantic light make waterfront walks and outdoor coffees genuinely pleasant between passing showers.</span>
+                  </li>
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--good">+</span>
+                    <span><strong>Quiet miradouros &amp; floor-level hotel rates:</strong> Viewpoints breathe, Sintra's palaces lose their summer queues, and central boutiques drop to their lowest prices of the year.</span>
+                  </li>
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--good">+</span>
+                    <span><strong>Peak cosy Lisbon season:</strong> Built for intimate Alfama Fado, steaming <em>bacalhau &agrave; Br&aacute;s</em>, full-bodied Douro reds and cinnamon-dusted <em>past&eacute;is de nata</em> straight from the oven.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card card--alt flex-1">
+                <div class="row-between">
+                  <span class="card-kicker">Honest Caveats &amp; Easy Fixes</span>
+                  <span class="tag tag--warn">Know Before Going</span>
+                </div>
+                <ul class="feature-list">
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--warn">!</span>
+                    <span><strong>Slick limestone <em>cal&ccedil;ada</em> cobbles:</strong> 11&ndash;14 rainy days/month (rarely all-day washouts) turn Lisbon's polished white pavements icy-slippery. <strong>Fix:</strong> pack grippy rubber-soled shoes.</span>
+                  </li>
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--warn">!</span>
+                    <span><strong>Brisk 8&ndash;9&deg;C nights &amp; historic lift closures:</strong> Legacy Gl&oacute;ria, Bica &amp; Lavra funiculars and the Santa Justa Lift remain closed after a 2025 safety review. <strong>Fix:</strong> ride the working <em>Funicular da Gra&ccedil;a</em> and take &euro;4.50&ndash;6.50 Bolt rides uphill.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Right: Stats + Daylight/Temp SVG + Timing Note -->
+            <div class="col">
+              <div class="grid-2">
+                <div class="stat-card">
+                  <span class="stat-card__label">Avg Temp (Day / Night)</span>
+                  <span class="stat-card__val">15&deg; / 8&ndash;9&deg;C</span>
+                  <span class="stat-card__note">Sintra is 2&ndash;3&deg;C cooler &amp; mistier</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-card__label">Sunrise &rarr; Sunset</span>
+                  <span class="stat-card__val">07:41 &rarr; 17:53</span>
+                  <span class="stat-card__note">Jan 22&ndash;27: 07:40&ndash;43 to 17:50&ndash;56</span>
+                </div>
+              </div>
+
+              <div class="card flex-1" style="justify-content: space-between;">
+                <div class="row-between">
+                  <span class="card-kicker">Late-Jan Daylight &amp; Temperature Curve</span>
+                  <span class="tag tag--accent">10h 12m Light</span>
+                </div>
+
+                <!-- Crisp Inline SVG Daylight Arc + Hourly Temp Profile -->
+                <svg class="viz-svg" viewBox="0 0 560 228" role="img" aria-label="Lisbon late January daylight arc and daily temperature curve from 8 to 15 degrees Celsius">
+                  <defs>
+                    <linearGradient id="sunFill" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#B86B21" stop-opacity="0.28"/>
+                      <stop offset="100%" stop-color="#B86B21" stop-opacity="0.02"/>
+                    </linearGradient>
+                    <linearGradient id="sunStroke" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#246A7A"/>
+                      <stop offset="50%" stop-color="#B86B21"/>
+                      <stop offset="100%" stop-color="#246A7A"/>
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Grid lines -->
+                  <line x1="42" y1="42" x2="532" y2="42" stroke="rgba(27,25,23,0.08)" stroke-dasharray="4 4"/>
+                  <line x1="42" y1="98" x2="532" y2="98" stroke="rgba(27,25,23,0.08)" stroke-dasharray="4 4"/>
+                  <line x1="42" y1="154" x2="532" y2="154" stroke="rgba(27,25,23,0.16)"/>
+
+                  <!-- Daylight window highlight -->
+                  <rect x="136" y="24" width="268" height="130" rx="8" fill="rgba(184,107,33,0.055)"/>
+
+                  <!-- Temperature area & curve -->
+                  <path d="M 42 138 C 90 144, 118 136, 152 120 C 204 94, 248 52, 314 48 C 362 46, 396 76, 434 106 C 470 130, 502 136, 532 140 L 532 154 L 42 154 Z" fill="url(#sunFill)"/>
+                  <path d="M 42 138 C 90 144, 118 136, 152 120 C 204 94, 248 52, 314 48 C 362 46, 396 76, 434 106 C 470 130, 502 136, 532 140" fill="none" stroke="url(#sunStroke)" stroke-width="3.2" stroke-linecap="round"/>
+
+                  <!-- Sunrise & Sunset vertical guides -->
+                  <line x1="136" y1="24" x2="136" y2="154" stroke="#B86B21" stroke-width="1.4" stroke-dasharray="3 3"/>
+                  <line x1="404" y1="24" x2="404" y2="154" stroke="#B86B21" stroke-width="1.4" stroke-dasharray="3 3"/>
+
+                  <!-- Key dots -->
+                  <circle cx="136" cy="126" r="5" fill="#FFFFFF" stroke="#246A7A" stroke-width="2.5"/>
+                  <circle cx="314" cy="48" r="6" fill="#B86B21" stroke="#FFFFFF" stroke-width="2.5"/>
+                  <circle cx="404" cy="83" r="5" fill="#FFFFFF" stroke="#B86B21" stroke-width="2.5"/>
+
+                  <!-- Y-axis labels -->
+                  <text x="34" y="46" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="#78716C">16&deg;</text>
+                  <text x="34" y="102" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="#78716C">11&deg;</text>
+                  <text x="34" y="158" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="#78716C">7&deg;</text>
+
+                  <!-- Annotations -->
+                  <rect x="255" y="14" width="118" height="23" rx="11.5" fill="#B86B21"/>
+                  <text x="314" y="29" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#FFFFFF">PEAK ~15&deg;C</text>
+
+                  <text x="136" y="176" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#246A7A">07:41 SUNRISE</text>
+                  <text x="270" y="176" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#78716C">13:00</text>
+                  <text x="404" y="176" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#B86B21">17:53 SUNSET</text>
+                  <text x="512" y="176" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#78716C">22:00</text>
+
+                  <!-- Bottom comparison pill -->
+                  <rect x="42" y="194" width="490" height="28" rx="8" fill="#F1EBE0"/>
+                  <text x="56" y="212" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="600" fill="#1B1917">Evening drop: 8&ndash;9&deg;C</text>
+                  <text x="218" y="212" font-family="Plus Jakarta Sans, sans-serif" font-size="12" fill="#44403C">&middot; Pack a scarf for sunset viewpoints &amp; Sintra mist</text>
+                </svg>
+              </div>
+
+              <div class="card card--accent" style="padding: 14px 18px; gap: 5px;">
+                <span class="card-kicker">Calendar Trap Check (Jan 22&ndash;27)</span>
+                <p class="small-text">No winter festivals disrupt transport, but watch <strong>Monday closures</strong>: Jer&oacute;nimos Monastery shuts on Mondays, while <strong>Pena Palace &amp; Quinta da Regaleira stay open</strong> &mdash; making Monday your prime Sintra day.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 3: GETTING THERE & GETTING AROUND
+           ================================================================== -->
+      <section class="slide" aria-label="Getting There and Getting Around">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">03 / Flights &amp; Local Transit</span>
+            <h2 class="slide-title">Getting There &amp; Getting Around</h2>
+            <p class="slide-lead">A direct 3h 10m flight from Frankfurt with proper cabin bags included, a 15-minute airport transfer, and effortless hill hacks.</p>
+          </div>
+          <div class="header-badge">FRA &harr; LIS Direct &middot; 3h 10m</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Col 1: Flights -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">Direct Flights</span>
+                <span class="tag tag--good">8 kg Bag Incl.</span>
+              </div>
+              <h3 class="card-title">Frankfurt (FRA) &harr; Lisbon (LIS)</h3>
+
+              <div class="transit-metric">
+                <div>
+                  <div class="transit-metric__val">&euro;241 R/T</div>
+                  <div class="small-text muted">Baseline per person</div>
+                </div>
+                <span class="transit-metric__sub">~3h 10m direct</span>
+              </div>
+
+              <ul class="feature-list" style="margin-top: 4px;">
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--accent">&rarr;</span>
+                  <span><strong>Airlines:</strong> Both <strong>Lufthansa</strong> and <strong>TAP Air Portugal</strong> run multiple daily non-stop flights, making civilised morning or midday departures easy.</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--good">&check;</span>
+                  <span><strong>Huge bag win:</strong> Both LH Economy Light and TAP Basic <strong>include an 8 kg overhead cabin bag + personal item</strong> &mdash; no sneaky carry-on surcharge.</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--accent">+</span>
+                  <span><strong>Checked bag option:</strong> Sharing one 23 kg checked suitcase adds ~<strong>&euro;40 pp</strong> if you want extra room for wine or ceramics.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Col 2: Airport Transfers -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">Airport to Centre</span>
+                <span class="tag tag--accent">Only 15&ndash;20 Min</span>
+              </div>
+              <h3 class="card-title">LIS &rarr; Central Lisbon</h3>
+
+              <div class="transit-metric">
+                <div>
+                  <div class="transit-metric__val">&euro;6&ndash;9 pp</div>
+                  <div class="small-text muted">Bolt / Uber door-to-door</div>
+                </div>
+                <span class="transit-metric__sub">15&ndash;20 min</span>
+              </div>
+
+              <ul class="feature-list" style="margin-top: 4px;">
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--good">1</span>
+                  <span><strong>Bolt / Uber (Best for 2):</strong> &euro;12&ndash;18 total (&euro;6&ndash;9 pp) straight to your hotel lobby in 15&ndash;20 min. Worth every cent after a house move.</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--accent">2</span>
+                  <span><strong>Metro Red Line (Budget pick):</strong> <strong>&euro;1.72 Zapping</strong> (+ &euro;0.50 rechargeable Navegante card). Takes 25&ndash;30 min into Baixa/Rossio.</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--warn">!</span>
+                  <span><strong>Skip looking for AeroBus:</strong> The airport shuttle bus is <strong>discontinued</strong> &mdash; head straight to the rideshare pick-up zone or Metro entrance.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Col 3: Local Getting Around -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">City &amp; Day Trips</span>
+                <span class="tag tag--neutral">2026 Fares</span>
+              </div>
+              <h3 class="card-title">Trams, Trains &amp; Hill Hacks</h3>
+
+              <div class="transit-metric">
+                <div>
+                  <div class="transit-metric__val">&euro;1.72</div>
+                  <div class="small-text muted">Zapping ride (vs &euro;1.92 tap)</div>
+                </div>
+                <span class="transit-metric__sub">24h pass &euro;7.25</span>
+              </div>
+
+              <ul class="feature-list" style="margin-top: 4px;">
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--accent">&bull;</span>
+                  <span><strong>24h Transit Passes:</strong> Carris/Metro <strong>&euro;7.25</strong>; Carris/Metro/CP Trains <strong>&euro;11.40</strong> (includes <strong>Sintra &amp; Cascais</strong>!). Single ticket &euro;1.90.</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--accent">&bull;</span>
+                  <span><strong>Day-Trip Trains:</strong> Rossio &rarr; Sintra <strong>&euro;5.10 R/T</strong>; Cais do Sodr&eacute; &rarr; Cascais <strong>&euro;4.60 R/T</strong>.</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--good">&check;</span>
+                  <span><strong>Beat the hills:</strong> Ride the working <strong>Funicular da Gra&ccedil;a</strong> (&euro;4.30 or on 24h pass) uphill, walk downhill, and split <strong>&euro;4.50&ndash;6.50 Bolt hops</strong> across town.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 4: BEST NEIGHBOURHOODS & WHERE TO STAY
+           ================================================================== -->
+      <section class="slide" aria-label="Best Neighbourhoods and Where to Stay">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">04 / Base &amp; Boutique Stays</span>
+            <h2 class="slide-title">Best Neighbourhoods &amp; Where to Stay</h2>
+            <p class="slide-lead">Sleep on Baixa's flat grid so tired post-move legs never face a late-night climb. All totals include Lisbon's &euro;4/pp/night city tax (&euro;40/couple).</p>
+          </div>
+          <div class="header-badge">5 Nights &middot; City Tax Included</div>
+        </header>
+
+        <div class="slide-body">
+          <!-- Top Row: 3 Neighbourhoods -->
+          <div class="grid-3">
+            <div class="card card--alt hood-card">
+              <div class="row-between">
+                <h3 class="card-title">Baixa / Chiado</h3>
+                <span class="tag tag--solid">Best Base</span>
+              </div>
+              <p class="small-text">Flat Pombaline grid &mdash; kind to tired legs &mdash; steps from Rossio's Sintra trains, warm custard tarts and Chiado wine bars.</p>
+            </div>
+
+            <div class="card card--alt hood-card">
+              <div class="row-between">
+                <h3 class="card-title">Pr&iacute;ncipe Real</h3>
+                <span class="tag tag--accent">Chic &amp; Calm</span>
+              </div>
+              <p class="small-text">Leafy 19th-century mansions, indie boutiques, natural wine spots and noticeably calmer, residential evenings.</p>
+            </div>
+
+            <div class="card card--alt hood-card">
+              <div class="row-between">
+                <h3 class="card-title">Alfama / Mouraria Edge</h3>
+                <span class="tag tag--neutral">Visit Downhill</span>
+              </div>
+              <p class="small-text">Storybook medieval Fado lanes &mdash; unforgettable to wander downhill, less fun when lugging cabin bags uphill every night.</p>
+            </div>
+          </div>
+
+          <!-- Bottom Row: 3 Verified Hotels -->
+          <div class="grid-3 flex-1">
+            <!-- Budget -->
+            <div class="hotel-card">
+              <div>
+                <div class="row-between">
+                  <span class="tag tag--good">Budget Pick</span>
+                  <span class="mono small-text muted">~8.7 / 10</span>
+                </div>
+                <h3 class="hotel-card__name">Hotel Gat Rossio</h3>
+                <div class="hotel-card__meta">Baixa / Rossio &middot; Design Budget</div>
+                <p class="hotel-card__why" style="margin-top: 10px;">Sleek minimalist rooms, a leafy courtyard lounge for afternoon pauses, and literally steps from Rossio station for Monday's Sintra train.</p>
+              </div>
+              <div>
+                <div class="small-text muted" style="margin-bottom: 8px;">Off-peak ~&euro;52/nt (&euro;260 + &euro;40 tax = &euro;300) &middot; Std &euro;340 (&euro;170 pp)</div>
+                <div class="hotel-card__price">
+                  <span class="hotel-price-pp">&euro;150 <span style="font-family:var(--font-sans);font-size:13px;font-weight:500;color:var(--ink-muted);">pp</span></span>
+                  <span class="hotel-price-total">&euro;300 couple &middot; 5 nts</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sweet Spot -->
+            <div class="hotel-card hotel-card--sweet">
+              <div>
+                <div class="row-between">
+                  <span class="tag tag--solid">Sweet Spot</span>
+                  <span class="mono small-text" style="color:var(--accent);font-weight:600;">4&#9733; &middot; ~9.0 (9.7 Loc)</span>
+                </div>
+                <h3 class="hotel-card__name">Browns Central Hotel</h3>
+                <div class="hotel-card__meta">Baixa / Chiado &middot; Retro-Chic Boutique</div>
+                <p class="hotel-card__why" style="margin-top: 10px;">Warm mid-century design with Smeg fridges, Nespresso machines, plush soundproofed beds and a dead-flat walk to Chiado dining and wine bars.</p>
+              </div>
+              <div>
+                <div class="small-text muted" style="margin-bottom: 8px;">&euro;490 room (&euro;98/nt) + &euro;40 Lisbon city tax included</div>
+                <div class="hotel-card__price">
+                  <span class="hotel-price-pp">&euro;265 <span style="font-family:var(--font-sans);font-size:13px;font-weight:500;color:var(--ink-muted);">pp</span></span>
+                  <span class="hotel-price-total">&euro;530 couple &middot; 5 nts</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Upgrade -->
+            <div class="hotel-card">
+              <div>
+                <div class="row-between">
+                  <span class="tag tag--accent">Upgrade</span>
+                  <span class="mono small-text muted">~9.2 / 10</span>
+                </div>
+                <h3 class="hotel-card__name">AlmaLusa Baixa/Chiado</h3>
+                <div class="hotel-card__meta">Pra&ccedil;a do Munic&iacute;pio &middot; Heritage Boutique</div>
+                <p class="hotel-card__why" style="margin-top: 10px;">Intimate 17th-century townhouse boutique set on a hushed riverfront square, pairing Portuguese craftsmanship with instant calm steps from the Tagus.</p>
+              </div>
+              <div>
+                <div class="small-text muted" style="margin-bottom: 8px;">&euro;725 room (&euro;145/nt) + &euro;40 Lisbon city tax included</div>
+                <div class="hotel-card__price">
+                  <span class="hotel-price-pp">&euro;382.50 <span style="font-family:var(--font-sans);font-size:13px;font-weight:500;color:var(--ink-muted);">pp</span></span>
+                  <span class="hotel-price-total">&euro;765 couple &middot; 5 nts</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 5: FOOD, COFFEE & NIGHTLIFE
+           ================================================================== -->
+      <section class="slide slide--food" aria-label="Food, Coffee and Nightlife">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">05 / Eat, Sip &amp; Unwind</span>
+            <h2 class="slide-title">Food, Coffee &amp; Nightlife</h2>
+            <p class="slide-lead">Warm custard tarts rung in by bell, garlicky <em>bifanas</em>, candlelit <em>petiscos</em>, Douro reds and tiled-chapel Fado.</p>
+          </div>
+          <div class="header-badge">9.5 / 10 Food City</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-42-58 flex-1">
+            <!-- Left: Editorial Food Photo + Daily Budget -->
+            <div class="col">
+              <div class="photo-frame flex-1">
+                <img src="../assets/images/lisbon-food.png" alt="Lisbon pastéis de nata, coffee, petiscos and Portuguese red wine">
+                <div class="photo-caption">
+                  <strong>Winter Table Classics:</strong> Warm <em>past&eacute;is de nata</em>, garlicky <em>bifana</em>, <em>bacalhau &agrave; Br&aacute;s</em>, grilled octopus, crisp <em>Vinho Verde</em>, Douro reds &amp; sour-cherry <em>ginjinha</em>.
+                </div>
+              </div>
+
+              <div class="card card--alt food-budget-strip">
+                <div class="food-budget-pill">
+                  <span class="food-budget-pill__label">Lean Daily Food pp</span>
+                  <span class="food-budget-pill__val">&euro;38 <span>/ day (&euro;209 total)</span></span>
+                </div>
+                <div style="width:1px;height:36px;background:var(--border-strong);"></div>
+                <div class="food-budget-pill">
+                  <span class="food-budget-pill__label">Comfort Daily Food pp</span>
+                  <span class="food-budget-pill__val" style="color:var(--accent);">&euro;56 <span>/ day (&euro;308 total)</span></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: 6 Verified Venues -->
+            <div class="spot-list" style="justify-content: space-between;">
+              <div class="spot-row">
+                <span class="spot-row__type">Coffee</span>
+                <div>
+                  <div class="spot-row__name">F&aacute;brica Coffee Roasters <span class="muted" style="font-weight:500;">&middot; Baixa &amp; Pr&iacute;ncipe Real</span></div>
+                  <div class="spot-row__desc">Lisbon's benchmark specialty roaster for crisp V60 pour-overs, flat whites &amp; morning pastries.</div>
+                </div>
+                <span class="spot-row__price">&euro;5&ndash;9 pp</span>
+              </div>
+
+              <div class="spot-row">
+                <span class="spot-row__type">Pastry</span>
+                <div>
+                  <div class="spot-row__name">Manteigaria &amp; Past&eacute;is de Bel&eacute;m <span class="muted" style="font-weight:500;">&middot; Chiado &amp; Bel&eacute;m</span></div>
+                  <div class="spot-row__desc">Bell-rung trays of blistered, cinnamon-dusted custard tarts &mdash; taste both and pick your winner.</div>
+                </div>
+                <span class="spot-row__price">&euro;1.40&ndash;1.60</span>
+              </div>
+
+              <div class="spot-row">
+                <span class="spot-row__type">Lunch</span>
+                <div>
+                  <div class="spot-row__name">Cantina LX <span class="muted" style="font-weight:500;">&middot; LX Factory, Alc&acirc;ntara</span></div>
+                  <div class="spot-row__desc">Atmospheric converted 19th-c. print-house serving wood-fired grilled fish &amp; carafe wine.</div>
+                </div>
+                <span class="spot-row__price">&euro;20&ndash;25 pp</span>
+              </div>
+
+              <div class="spot-row">
+                <span class="spot-row__type">Dinner 1</span>
+                <div>
+                  <div class="spot-row__name">Taberna da Rua das Flores <span class="muted" style="font-weight:500;">&middot; Chiado</span></div>
+                  <div class="spot-row__desc">Cult chalkboard <em>petiscos</em> tavern with zero pretension. No bookings &mdash; arrive right at opening.</div>
+                </div>
+                <span class="spot-row__price">&euro;25&ndash;45 pp</span>
+              </div>
+
+              <div class="spot-row">
+                <span class="spot-row__type">Dinner 2</span>
+                <div>
+                  <div class="spot-row__name">O Velho Eurico <span class="muted" style="font-weight:500;">&middot; Mouraria</span></div>
+                  <div class="spot-row__desc">Beloved neo-tasca famed for creamy <em>bacalhau &agrave; Br&aacute;s</em>, octopus <em>lagareiro</em> &amp; house red. Book early!</div>
+                </div>
+                <span class="spot-row__price">&euro;20&ndash;35 pp</span>
+              </div>
+
+              <div class="spot-row">
+                <span class="spot-row__type">Wine / Fado</span>
+                <div>
+                  <div class="spot-row__name">By The Wine &middot; PARK Bar &middot; Mesa de Frades</div>
+                  <div class="spot-row__desc">Vaulted Chiado wine bar (&euro;5&ndash;10/gl), Tagus rooftop sunset (&euro;10&ndash;14), <em>Cervejaria Ramiro</em> seafood (&euro;40&ndash;70+) or tiled-chapel Fado dinner (&euro;70 w/ drinks).</div>
+                </div>
+                <span class="spot-row__price">&euro;5&ndash;70+ pp</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 6: MUST-DO & COUPLE EXPERIENCES
+           ================================================================== -->
+      <section class="slide slide--exp" aria-label="Must-Do and Couple Experiences">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">06 / Signature Moments</span>
+            <h2 class="slide-title">Must-Do &amp; Couple Experiences</h2>
+            <p class="slide-lead">Six high-reward Lisbon &amp; Sintra highlights paced for winter light and sequenced cleanly around Monday closures.</p>
+          </div>
+          <div class="header-badge">2026 Verified Prices</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-35-65 flex-1">
+            <!-- Left: Editorial Highlight Photo -->
+            <div class="photo-frame">
+              <img src="../assets/images/lisbon-highlight.png" alt="Alfama terracotta rooftops and white domes under crisp January sun">
+              <div class="photo-caption">
+                <strong>Alfama Viewpoints:</strong> Alfama's terracotta rooftops and white domes under crisp January sun.
+              </div>
+            </div>
+
+            <!-- Right: 6 Experience Cards -->
+            <div class="exp-grid">
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <div class="exp-card__title">1. Sintra: Pena Palace &amp; Regaleira</div>
+                    <span class="exp-card__cost">&euro;20 + &euro;20 &middot; 7&ndash;8h</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top:5px;">Technicolour hilltop palace paired with Quinta da Regaleira's mossy grottos and inverted initiation tower.</p>
+                </div>
+                <div class="exp-card__tip"><strong>Tip:</strong> Both OPEN Mondays! Book timed slots online; split an &euro;8&ndash;10 Bolt uphill from Sintra station over the &euro;13.50 434 bus.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <div class="exp-card__title">2. Alfama, Gra&ccedil;a &amp; Miradouros</div>
+                    <span class="exp-card__cost">Free / Pass &middot; 3h</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top:5px;">Golden-hour Tagus panoramas at Santa Luzia &amp; Portas do Sol, plus optional S&atilde;o Jorge Castle (&euro;17).</p>
+                </div>
+                <div class="exp-card__tip"><strong>Tip:</strong> Ride the working Funicular da Gra&ccedil;a UP, then stroll effortlessly <em>downhill</em> for the 17:50 sunset.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <div class="exp-card__title">3. Bel&eacute;m Heritage &amp; LX Factory</div>
+                    <span class="exp-card__cost">&euro;18 / Free roof &middot; 4h</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top:5px;">Carved limestone cloisters at Jer&oacute;nimos Monastery (&euro;18), warm Past&eacute;is de Bel&eacute;m &amp; MAAT's wave-like roof (free; &euro;16 inside).</p>
+                </div>
+                <div class="exp-card__tip"><strong>Tip:</strong> Jer&oacute;nimos is CLOSED Mondays &mdash; pair it with LX Factory's lively Sunday vintage market instead.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <div class="exp-card__title">4. Intimate Fado in Alfama</div>
+                    <span class="exp-card__cost">&euro;60&ndash;80 / &euro;10&ndash;15 &middot; 3h</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top:5px;"><em>Mesa de Frades</em> hosts candlelit dinner &amp; raw acoustic Fado inside an 18th-c. azulejo chapel (budget tasca: &euro;10&ndash;15 drink min).</p>
+                </div>
+                <div class="exp-card__tip"><strong>Tip:</strong> Reserve Mesa de Frades 3&ndash;4 weeks ahead if you want a Friday or Saturday table.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <div class="exp-card__title">5. Pr&iacute;ncipe Real &amp; Ler Devagar</div>
+                    <span class="exp-card__cost">Free &middot; 2&ndash;3h</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top:5px;">Wander Embaixada's Neo-Moorish palace concept store, the leafy botanical garden square &amp; LX Factory's towering bookshop.</p>
+                </div>
+                <div class="exp-card__tip"><strong>Tip:</strong> Perfect shower-proof afternoon plan with specialty coffee and natural wine bars on every corner.</div>
+              </div>
+
+              <div class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <div class="exp-card__title">6. Tagus Sunset Sail or Cascais</div>
+                    <span class="exp-card__cost">&euro;30&ndash;50 / &euro;4.60 &middot; 2&ndash;4h</span>
+                  </div>
+                  <p class="exp-card__desc" style="margin-top:5px;">Shared 2h river sail with a glass of wine under the 25 de Abril bridge, or a breezy coastal train ride to Cascais (&euro;4.60 R/T).</p>
+                </div>
+                <div class="exp-card__tip"><strong>Tip:</strong> Keep Tuesday unscripted and pick the sail or coastal train using the 48-hour rain forecast.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 7: ITINERARY PART 1 (FRI JAN 22 -> SUN JAN 24)
+           ================================================================== -->
+      <section class="slide" aria-label="Itinerary Part 1: Friday to Sunday">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">07 / Day-by-Day &middot; Part 1</span>
+            <h2 class="slide-title">Fri Jan 22 &rarr; Sun Jan 24</h2>
+            <p class="slide-lead">A soft post-move landing in flat Baixa, a downhill Alfama Saturday crowned by Fado, and a sunny riverfront Sunday.</p>
+          </div>
+          <div class="header-badge">Days 1&ndash;3 &middot; City &amp; River</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Day 1 -->
+            <div class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 1 &middot; Fri Jan 22</span>
+                <h3 class="day-col__title">Gentle Post-Move Arrival</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Arrival</span>
+                  <p class="day-slot__text">Land at LIS and hop into a <strong>15-min Bolt (&euro;12&ndash;18 total)</strong> straight to your Baixa hotel. Zero uphill suitcase wrestling.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Late Afternoon</span>
+                  <p class="day-slot__text">Unpack, then take a dead-flat stroll to <strong>Manteigaria</strong> for oven-warm custard tarts and late-day light across <strong>Pra&ccedil;a do Com&eacute;rcio</strong>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Early <em>petiscos</em> at <strong>Taberna da Rua das Flores</strong> (arrive right at opening), followed by a slow Douro red at <strong>By The Wine</strong>.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Ultra-gentle</span>
+                <span class="mono">Baixa &amp; Chiado</span>
+              </div>
+            </div>
+
+            <!-- Day 2 -->
+            <div class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 2 &middot; Sat Jan 23</span>
+                <h3 class="day-col__title">Alfama Downhill &amp; Fado</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Flat white &amp; pastry at <strong>F&aacute;brica Coffee Roasters</strong>, then ride the working <strong>Funicular da Gra&ccedil;a</strong> uphill &mdash; zero sweaty climb.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Optional <strong>S&atilde;o Jorge Castle</strong> (&euro;17), then meander <em>downhill</em> through Alfama's tiled alleys to <strong>Santa Luzia</strong> &amp; <strong>Portas do Sol</strong> for 17:50 sunset.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Candlelit chapel Fado dinner at <strong>Mesa de Frades</strong> (pre-booked) &mdash; or neo-tasca comfort plates &amp; house red at <strong>O Velho Eurico</strong>.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Easy downhill</span>
+                <span class="mono">Gra&ccedil;a &amp; Alfama</span>
+              </div>
+            </div>
+
+            <!-- Day 3 -->
+            <div class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 3 &middot; Sun Jan 24</span>
+                <h3 class="day-col__title">Bel&eacute;m &amp; LX Sunday Market</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Head to Bel&eacute;m for <strong>Jer&oacute;nimos Monastery</strong> (open Sunday! &euro;18), paired with warm cinnamon-dusted tarts at <strong>Past&eacute;is de Bel&eacute;m</strong>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Stroll the free <strong>MAAT riverfront roof</strong>, browse <strong>LX Factory's Sunday vintage market</strong> &amp; <strong>Ler Devagar</strong>, then late wood-fired lunch at <strong>Cantina LX</strong>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Keep the night unhurried &mdash; optional golden-hour cocktail on <strong>PARK rooftop</strong> if skies are clear, then a casual bite close to bed.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Relaxed &amp; scenic</span>
+                <span class="mono">Bel&eacute;m &amp; Alc&acirc;ntara</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 8: ITINERARY PART 2 (MON JAN 25 -> WED JAN 27)
+           ================================================================== -->
+      <section class="slide" aria-label="Itinerary Part 2: Monday to Wednesday">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">08 / Day-by-Day &middot; Part 2</span>
+            <h2 class="slide-title">Mon Jan 25 &rarr; Wed Jan 27</h2>
+            <p class="slide-lead">A quieter Monday in misty Sintra while city museums rest, a weather-smart Tuesday finale, and a zero-rush Wednesday flight home.</p>
+          </div>
+          <div class="header-badge">Days 4&ndash;6 &middot; Sintra, Coast &amp; Home</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Day 4 -->
+            <div class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 4 &middot; Mon Jan 25</span>
+                <h3 class="day-col__title">Sintra Palaces (Quiet Monday)</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Direct CP train from <strong>Rossio (&euro;2.55)</strong>, then split an &euro;8&ndash;10 Bolt uphill to <strong>Pena Palace (&euro;20)</strong> &mdash; open Mondays &amp; far calmer than weekends.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Cosy village lunch plus a warm flaky <em>travesseiro</em> pastry, then wander the mossy grottoes and initiation well of <strong>Quinta da Regaleira (&euro;20)</strong>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Easy train ride straight back into Rossio; settle in for an effortless recovery supper near your hotel.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Signature day trip</span>
+                <span class="mono">Sintra (bring a layer)</span>
+              </div>
+            </div>
+
+            <!-- Day 5 -->
+            <div class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 5 &middot; Tue Jan 26</span>
+                <h3 class="day-col__title">Coast, Sail &amp; Farewell Feast</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning (Weather Call)</span>
+                  <p class="day-slot__text"><strong>Sunny?</strong> Hop the coastal train to <strong>Cascais (&euro;2.30)</strong> for sea air. <strong>Showery?</strong> Browse <strong>Pr&iacute;ncipe Real</strong> boutiques, Embaixada &amp; caf&eacute;s.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Late Afternoon</span>
+                  <p class="day-slot__text">Optional 16:00 <strong>Tagus sunset sail (&euro;35 pp)</strong> with a glass of wine as Atlantic light hits the 25 de Abril bridge.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Celebratory farewell seafood feast at <strong>Cervejaria Ramiro</strong> (or seasonal plates at <strong>Prado</strong>), capped by a cocktail at <strong>Red Frog</strong>.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Flexible &amp; romantic</span>
+                <span class="mono">Cascais / Pr&iacute;ncipe Real</span>
+              </div>
+            </div>
+
+            <!-- Day 6 -->
+            <div class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 6 &middot; Wed Jan 27</span>
+                <h3 class="day-col__title">Last Espresso &amp; Home to FRA</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Slow lie-in, pack your 8 kg cabin bags without rushing, and claim one final specialty espresso at <strong>F&aacute;brica Coffee Roasters</strong>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Pre-Airport Stop</span>
+                  <p class="day-slot__text">Grab a warm <strong>6-pack of Manteigaria custard tarts</strong> to tuck into your personal item for your first evening back in Frankfurt.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Departure</span>
+                  <p class="day-slot__text"><strong>15-min Bolt (&euro;12&ndash;18 total)</strong> or <strong>Metro Red Line (&euro;1.72)</strong> straight to LIS for your direct 3h 10m flight back to FRA.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Zero rush</span>
+                <span class="mono">Baixa &rarr; LIS &rarr; FRA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 9: FULL BUDGET BREAKDOWN (PER PERSON)
+           ================================================================== -->
+      <section class="slide" aria-label="Full Budget Breakdown Per Person">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">09 / Transparent Costing</span>
+            <h2 class="slide-title">Full Budget Breakdown &mdash; Per Person</h2>
+            <p class="slide-lead">Direct FRA flights with 8 kg carry-on, 5 nights + &euro;20 city tax, 5.5 days of dining, Sintra transit &amp; palaces &mdash; zero hidden extras.</p>
+          </div>
+          <div class="header-badge">Lean &euro;673.67 &middot; Comfort &euro;961.44</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-58-42 flex-1">
+            <!-- Left: Exact Math Table -->
+            <div class="card">
+              <table class="budget-table">
+                <thead>
+                  <tr>
+                    <th>Category (Per Person)</th>
+                    <th class="num-col">Lean Budget</th>
+                    <th class="num-col">Comfort</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <strong>Direct Flight FRA &harr; LIS</strong>
+                      <span class="budget-note">Lufthansa / TAP &middot; 8 kg carry-on incl. (+&euro;40 pp if sharing 1 checked bag)</span>
+                    </td>
+                    <td class="num-col">&euro;241.00</td>
+                    <td class="num-col">&euro;241.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Hotel (5 nights &divide; 2 + &euro;20 tax)</strong>
+                      <span class="budget-note">Lean: Gat Rossio off-peak &euro;52/nt &middot; Comfort: Browns Central &euro;98/nt</span>
+                    </td>
+                    <td class="num-col">&euro;150.00</td>
+                    <td class="num-col">&euro;265.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Food &amp; Drinks (5.5 days)</strong>
+                      <span class="budget-note">Lean: &euro;38/day &middot; Comfort: &euro;56/day (wine bars &amp; nicer dinners)</span>
+                    </td>
+                    <td class="num-col">&euro;209.00</td>
+                    <td class="num-col">&euro;308.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Transfers, Transit &amp; Shared Bolts</strong>
+                      <span class="budget-note">Lean: Metro, 24h, Sintra &amp; 2 Bolts &middot; Comfort: Airport/city Bolts + CP passes</span>
+                    </td>
+                    <td class="num-col">&euro;33.67</td>
+                    <td class="num-col">&euro;54.44</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Activities &amp; Palaces</strong>
+                      <span class="budget-note">Lean: Pena + Regaleira (+&euro;18 Jer&oacute;nimos) &middot; Comfort: + Jer&oacute;nimos + Sail</span>
+                    </td>
+                    <td class="num-col">&euro;40.00</td>
+                    <td class="num-col">&euro;93.00</td>
+                  </tr>
+                  <tr class="total-row">
+                    <td>Total Per Person</td>
+                    <td class="num-col accent-val">&euro;673.67</td>
+                    <td class="num-col">&euro;961.44</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="budget-footnote">
+                <strong>Note:</strong> Adding Jer&oacute;nimos Monastery (&euro;18) to Lean Budget brings it to <strong>&euro;691.67 pp</strong> &mdash; still comfortably under the &euro;700 mark. Standard Gat Rossio rate (&euro;170 pp) adds &euro;20 pp.
+              </div>
+            </div>
+
+            <!-- Right: Stacked SVG Bar Chart + Honest Verdict -->
+            <div class="col">
+              <div class="card flex-1" style="justify-content: space-between;">
+                <div class="row-between">
+                  <span class="card-kicker">Budget vs Comfort (&euro; pp)</span>
+                  <span class="tag tag--good">Hits &lt;&euro;700 Target</span>
+                </div>
+
+                <!-- Inline SVG Horizontal Stacked Bar Chart -->
+                <!-- Scale: x=20 to x=496 = 476px for €1,100 -> 0.432727 px per € -->
+                <!-- €700 = 20 + 302.9 = 322.9; €1,000 = 20 + 432.7 = 452.7 -->
+                <!-- Lean (673.67): Flight 104.3 | Hotel 64.9 | Food 90.4 | Transit 14.6 | Act 17.3 -> end 311.5 -->
+                <!-- Comfort (961.44): Flight 104.3 | Hotel 114.7 | Food 133.3 | Transit 23.6 | Act 40.2 -> end 436.1 -->
+                <svg class="viz-svg" viewBox="0 0 530 250" role="img" aria-label="Horizontal stacked bar chart comparing Lean Budget at 673.67 euros and Comfort at 961.44 euros against 700 euro target and 1000 euro stretch lines">
+                  <defs>
+                    <clipPath id="clipLean"><rect x="20" y="52" width="291.5" height="34" rx="7"/></clipPath>
+                    <clipPath id="clipComfort"><rect x="20" y="122" width="416.1" height="34" rx="7"/></clipPath>
+                  </defs>
+
+                  <!-- Target & Stretch vertical guide lines -->
+                  <line x1="323" y1="24" x2="323" y2="178" stroke="#216E4E" stroke-width="1.8" stroke-dasharray="4 3"/>
+                  <rect x="281" y="4" width="84" height="19" rx="9.5" fill="rgba(33,110,78,0.12)"/>
+                  <text x="323" y="17" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#216E4E">&euro;700 TARGET</text>
+
+                  <line x1="453" y1="24" x2="453" y2="178" stroke="#A65E15" stroke-width="1.5" stroke-dasharray="4 3"/>
+                  <rect x="408" y="4" width="90" height="19" rx="9.5" fill="rgba(166,94,21,0.12)"/>
+                  <text x="453" y="17" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#A65E15">&euro;1,000 STRETCH</text>
+
+                  <!-- Baseline grid -->
+                  <line x1="20" y1="178" x2="508" y2="178" stroke="rgba(27,25,23,0.14)"/>
+
+                  <!-- BAR 1: LEAN BUDGET -->
+                  <text x="20" y="44" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#1B1917">Lean Budget</text>
+                  <text x="311" y="44" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#216E4E">&euro;673.67</text>
+                  <rect x="20" y="52" width="476" height="34" rx="7" fill="#F1EBE0"/>
+                  <g clip-path="url(#clipLean)">
+                    <rect x="20" y="52" width="104.3" height="34" fill="#246A7A"/>
+                    <rect x="124.3" y="52" width="64.9" height="34" fill="#B86B21"/>
+                    <rect x="189.2" y="52" width="90.4" height="34" fill="#D89B54"/>
+                    <rect x="279.6" y="52" width="14.6" height="34" fill="#6B8E9B"/>
+                    <rect x="294.2" y="52" width="17.3" height="34" fill="#4E4742"/>
+                  </g>
+
+                  <!-- BAR 2: COMFORT -->
+                  <text x="20" y="114" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#1B1917">Comfort Tier</text>
+                  <text x="436" y="114" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#1B1917">&euro;961.44</text>
+                  <rect x="20" y="122" width="476" height="34" rx="7" fill="#F1EBE0"/>
+                  <g clip-path="url(#clipComfort)">
+                    <rect x="20" y="122" width="104.3" height="34" fill="#246A7A"/>
+                    <rect x="124.3" y="122" width="114.7" height="34" fill="#B86B21"/>
+                    <rect x="239.0" y="122" width="133.3" height="34" fill="#D89B54"/>
+                    <rect x="372.3" y="122" width="23.6" height="34" fill="#6B8E9B"/>
+                    <rect x="395.9" y="122" width="40.2" height="34" fill="#4E4742"/>
+                  </g>
+
+                  <!-- X-axis ticks -->
+                  <text x="20" y="195" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#78716C">&euro;0</text>
+                  <text x="150" y="195" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#78716C">&euro;300</text>
+                  <text x="236" y="195" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#78716C">&euro;500</text>
+                  <text x="323" y="195" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#216E4E">&euro;700</text>
+                  <text x="453" y="195" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" fill="#A65E15">&euro;1,000</text>
+
+                  <!-- Legend -->
+                  <g transform="translate(20, 218)">
+                    <rect x="0" y="0" width="11" height="11" rx="3" fill="#246A7A"/>
+                    <text x="16" y="10" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" fill="#44403C">Flights</text>
+
+                    <rect x="74" y="0" width="11" height="11" rx="3" fill="#B86B21"/>
+                    <text x="90" y="10" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" fill="#44403C">Hotel + Tax</text>
+
+                    <rect x="176" y="0" width="11" height="11" rx="3" fill="#D89B54"/>
+                    <text x="192" y="10" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" fill="#44403C">Food &amp; Wine</text>
+
+                    <rect x="288" y="0" width="11" height="11" rx="3" fill="#6B8E9B"/>
+                    <text x="304" y="10" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" fill="#44403C">Transit</text>
+
+                    <rect x="366" y="0" width="11" height="11" rx="3" fill="#4E4742"/>
+                    <text x="382" y="10" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" fill="#44403C">Activities</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="card card--accent" style="padding: 15px 18px; gap: 6px;">
+                <span class="card-kicker">Honest Budget Verdict</span>
+                <p class="small-text"><strong>Lean clears &euro;700 cleanly (&euro;673.67 pp)</strong> without skimping on Sintra or proper meals, largely because FRA&ndash;LIS fares include 8 kg cabin bags. Stepping up to <strong>Comfort (&euro;961.44 pp)</strong> stays under &euro;1,000 while unlocking Browns Central, door-to-door Bolts and a Tagus sunset sail.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SLIDE 10: CHEAT SHEET & SCOREBOARD
+           ================================================================== -->
+      <section class="slide" aria-label="Cheat Sheet and Scoreboard">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">10 / Decision Summary</span>
+            <h2 class="slide-title">Cheat Sheet &amp; Scoreboard</h2>
+            <p class="slide-lead">What to reserve before you fly, what earns space in your 8 kg cabin bag, and how Lisbon scores for late January.</p>
+          </div>
+          <div class="header-badge">Overall Average &middot; 8.4 / 10</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Col 1: Book Early -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">1. Book Early</span>
+                <span class="tag tag--accent">Lock In Slots</span>
+              </div>
+              <h3 class="card-title">Reserve Before Flying</h3>
+              <ul class="check-list" style="margin-top: 4px;">
+                <li><strong>Pena Palace timed entry:</strong> Book a Monday morning slot online to skip the hilltop ticket queue.</li>
+                <li><strong>Quinta da Regaleira:</strong> Timed online ticket pairs seamlessly with your afternoon Sintra loop.</li>
+                <li><strong>Jer&oacute;nimos Monastery:</strong> Reserve Sunday morning &mdash; remember it is <strong>closed Mondays</strong>.</li>
+                <li><strong>Mesa de Frades Fado:</strong> Book 3&ndash;4 weeks out for Friday or Saturday tiled-chapel seating.</li>
+                <li><strong>O Velho Eurico &amp; Red Frog:</strong> Reserve dinner &amp; cocktail slots early (Taberna da Rua das Flores is walk-in only).</li>
+              </ul>
+            </div>
+
+            <!-- Col 2: Packing Essentials -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">2. Late-Jan Packing</span>
+                <span class="tag tag--good">8 kg Cabin Bag</span>
+              </div>
+              <h3 class="card-title">Lisbon Winter Essentials</h3>
+              <ul class="check-list" style="margin-top: 4px;">
+                <li><strong>Grippy rubber-soled shoes:</strong> Non-negotiable &mdash; wet white <em>cal&ccedil;ada</em> limestone turns genuinely slick.</li>
+                <li><strong>Packable rain shell &amp; compact umbrella:</strong> Passing Atlantic showers blow through fast; leave heavy coats at home.</li>
+                <li><strong>Layered knitwear + warm scarf:</strong> 15&deg;C sunlit afternoons dip to 8&ndash;9&deg;C after sunset (and cooler in Sintra).</li>
+                <li><strong>Crossbody zip bag:</strong> Easy, secure carry for trams, Rossio station and crowded viewpoints.</li>
+                <li><strong>Sunglasses + Bolt &amp; Uber apps:</strong> Low winter Atlantic glare is bright; pre-install both apps for &euro;4.50&ndash;6.50 hill hops.</li>
+              </ul>
+            </div>
+
+            <!-- Col 3: Scoreboard -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">3. Scorecard</span>
+                <span class="tag tag--solid">8.4 / 10 Avg</span>
+              </div>
+              <h3 class="card-title">Late-January Ratings</h3>
+
+              <div class="score-list" style="margin-top: 2px;">
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Weather</span>
+                    <span class="score-row__val">7.5 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 75%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Food</span>
+                    <span class="score-row__val">9.5 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 95%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Romance</span>
+                    <span class="score-row__val">9.0 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 90%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Uniqueness</span>
+                    <span class="score-row__val">9.0 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 90%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Value</span>
+                    <span class="score-row__val">7.5 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 75%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Post-Move Chill</span>
+                    <span class="score-row__val">8.0 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 80%;"></div></div>
+                </div>
+              </div>
+
+              <div class="score-verdict">
+                <div class="score-verdict__top">
+                  <span class="score-verdict__label">Bottom Line</span>
+                  <span class="score-verdict__avg">8.4 / 10</span>
+                </div>
+                <p class="score-verdict__text">Elite food and romance in mild Atlantic light &mdash; flat Baixa stays and cheap Bolts tame the hills without effort.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="../assets/deck.js"></script>
+</body>
+</html>

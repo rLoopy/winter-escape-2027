@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iceland (Reykjavik) — Winter Escape · Jan 22–27, 2027</title>
+  <link rel="stylesheet" href="../assets/deck.css">
+  <style>
+    :root {
+      --bg: #F4F8FA;
+      --surface: #FFFFFF;
+      --surface-alt: #E6EFF3;
+      --accent: #166573;
+      --accent-2: #2B8A6E;
+      --accent-soft: rgba(22, 101, 115, 0.10);
+      --accent-soft-2: rgba(22, 101, 115, 0.20);
+    }
+
+    /* Scoped micro-helpers for crisp alignment inside the 1600x900 canvas */
+    .transfer-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .transfer-row {
+      background: var(--surface-alt);
+      border-radius: 11px;
+      padding: 11px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .transfer-row--best {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-soft-2);
+    }
+
+    .transfer-row__top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .transfer-row__name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .transfer-row__price {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .transfer-row__note {
+      font-size: 12.5px;
+      line-height: 1.38;
+      color: var(--ink-soft);
+    }
+
+    .hood-card {
+      padding: 14px 18px;
+      gap: 6px;
+    }
+
+    .hood-card .card-title {
+      font-size: 18px;
+    }
+
+    .mini-budget-bar {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .mini-budget-pill {
+      background: var(--surface-alt);
+      border-radius: 12px;
+      padding: 10px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .mini-budget-pill--accent {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-soft-2);
+    }
+
+    .mini-budget-pill__label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .mini-budget-pill__val {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .mini-budget-pill__sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .budget-footnote {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: var(--ink-soft);
+    }
+
+    .verdict-box {
+      margin-top: auto;
+      background: #13282E;
+      color: #F4F8FA;
+      border-radius: 13px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .verdict-box__kicker {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #7AD6B7;
+    }
+
+    .verdict-box__text {
+      font-size: 13px;
+      line-height: 1.42;
+      color: rgba(244, 248, 250, 0.90);
+    }
+
+    .svg-wrap {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .svg-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .score-bar__fill--warn {
+      background: linear-gradient(90deg, #A65E15 0%, #D48C46 100%);
+    }
+  </style>
+</head>
+<body data-city="Iceland · Reykjavik">
+  <div class="deck-viewport">
+    <main class="deck-stage">
+
+      <!-- ================================================================
+           SLIDE 1 — COVER
+           ================================================================ -->
+      <section class="slide slide--cover is-active" aria-label="Cover: Iceland (Reykjavik)">
+        <img class="cover-media" src="../assets/images/iceland-cover.png" alt="Reykjavik winter skyline and Aurora over snow-dusted mountains">
+        <div class="cover-scrim"></div>
+        <div class="cover-content">
+          <div class="cover-top">
+            <div class="cover-kicker">
+              <span class="dot"></span>
+              WINTER ESCAPE &middot; JAN 22&ndash;27, 2027 &middot; DIRECT FROM FRA
+            </div>
+          </div>
+
+          <div class="cover-bottom">
+            <div class="cover-title-group">
+              <div class="cover-region">NORTH ATLANTIC &middot; 64&deg;N &middot; REYKJAVIK &amp; SOUTH COAST</div>
+              <h1 class="cover-title">Iceland</h1>
+              <p class="cover-hook">Six hours of rose-gold Arctic twilight, steaming Atlantic-edge lagoons, and 17.5-hour dark skies primed for the Northern Lights&mdash;zero winter driving required.</p>
+            </div>
+
+            <div class="cover-pills">
+              <div class="cover-pill">
+                <span class="cover-pill__label">Dates &amp; Nights</span>
+                <span class="cover-pill__value">Jan 22&ndash;27, 2027</span>
+                <span class="cover-pill__sub">5 nights / 6 days &middot; Fri&ndash;Wed</span>
+              </div>
+              <div class="cover-pill">
+                <span class="cover-pill__label">Late-Jan Weather</span>
+                <span class="cover-pill__value">~3&deg;C / &minus;2&deg;C</span>
+                <span class="cover-pill__sub">6h 04m &rarr; 6h 41m daylight</span>
+              </div>
+              <div class="cover-pill">
+                <span class="cover-pill__label">Direct from FRA</span>
+                <span class="cover-pill__value">3h 50m &middot; &euro;337</span>
+                <span class="cover-pill__sub">Icelandair Light incl. 10 kg bag</span>
+              </div>
+              <div class="cover-pill">
+                <span class="cover-pill__label">Est. Budget pp</span>
+                <span class="cover-pill__value">&euro;1,082&ndash;&euro;1,868</span>
+                <span class="cover-pill__sub">Sweet Spot ~&euro;1,508 pp</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 2 — THE VIBE IN LATE JANUARY
+           ================================================================ -->
+      <section class="slide" aria-label="The Vibe in Late January">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">02 &middot; LATE-JANUARY CLIMATE &amp; MOOD</span>
+            <h2 class="slide-title">The Vibe in Late January</h2>
+            <p class="slide-lead">Reykjavik's coldest month trades long daylight for pink Arctic skies, dark Aurora hours and steaming 39&deg;C mineral pools.</p>
+          </div>
+          <div class="header-badge">FX BASIS: &euro;1 &asymp; 136 ISK</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-55-45 flex-1">
+            <!-- Left: 3 Pros + 2 Honest Caveats -->
+            <div class="col">
+              <div class="card">
+                <div class="row-between">
+                  <span class="card-kicker">Why Late January Works</span>
+                  <span class="tag tag--good">3 Genuine Pros</span>
+                </div>
+                <ul class="feature-list">
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--good">+</span>
+                    <span><strong>Prime dark-sky Aurora window:</strong> ~17.5 hours of darkness each night; Solar Cycle 25's declining phase still fires strong coronal-hole geomagnetic storms (cloud cover matters most).</span>
+                  </li>
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--good">+</span>
+                    <span><strong>Six hours of rose-gold twilight:</strong> Snow-dusted waterfalls, black basalt beaches and low-horizon pink light without summer's wall-to-wall tour crowds.</span>
+                  </li>
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--good">+</span>
+                    <span><strong>Geothermal contrast therapy:</strong> Sinking into 38&ndash;40&deg;C outdoor lagoons in crisp sub-zero air is an unrivalled post-move physical reset.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="card card--alt flex-1">
+                <div class="row-between">
+                  <span class="card-kicker">Two Honest Caveats</span>
+                  <span class="tag tag--warn">Read Before Booking</span>
+                </div>
+                <ul class="feature-list">
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--warn">!</span>
+                    <span><strong>Severe price reality:</strong> A strong kr&oacute;na (&euro;1 &asymp; 136 ISK) pushes even a lean Budget trip past &euro;1,000 pp&mdash;Iceland is the clear splurge outlier.</span>
+                  </li>
+                  <li class="feature-item">
+                    <span class="feature-icon feature-icon--warn">!</span>
+                    <span><strong>Volatile storms &amp; tight light:</strong> Shifting snow, sleet, wind chill and black ice mean guided small-group tours beat winter self-driving hands down.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Right: Climate Stats + Inline SVG Daylight & Temp Visual -->
+            <div class="col">
+              <div class="grid-2">
+                <div class="stat-card">
+                  <span class="stat-card__label">Avg High / Low</span>
+                  <span class="stat-card__val">~3&deg;C / &minus;2&deg;C</span>
+                  <span class="stat-card__note">Down to &minus;3&deg;C at night; brisk Atlantic wind chill</span>
+                </div>
+                <div class="stat-card">
+                  <span class="stat-card__label">Dark-Sky Window</span>
+                  <span class="stat-card__val">~17.5 hrs</span>
+                  <span class="stat-card__note">Daylight grows +37 min across your 5 nights</span>
+                </div>
+              </div>
+
+              <div class="card flex-1" style="justify-content: space-between;">
+                <div class="row-between">
+                  <span class="card-kicker">24-Hour Arctic Light &amp; Thermal Contrast</span>
+                  <span class="tag tag--accent">Jan 22 &rarr; Jan 27</span>
+                </div>
+
+                <div class="svg-wrap">
+                  <svg viewBox="0 0 560 228" role="img" aria-label="Reykjavik late-January daylight arc from 10:37 to 16:41 on Jan 22 expanding to 10:22 to 17:01 on Jan 27, with temperature contrast bar">
+                    <defs>
+                      <linearGradient id="skyBand" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#10252C"/>
+                        <stop offset="37%" stop-color="#173842"/>
+                        <stop offset="44%" stop-color="#C98A7A"/>
+                        <stop offset="56%" stop-color="#F2C88E"/>
+                        <stop offset="69%" stop-color="#C98A7A"/>
+                        <stop offset="76%" stop-color="#173842"/>
+                        <stop offset="100%" stop-color="#10252C"/>
+                      </linearGradient>
+                      <linearGradient id="auroraGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#2B8A6E" stop-opacity="0.15"/>
+                        <stop offset="50%" stop-color="#5CE1A8" stop-opacity="0.55"/>
+                        <stop offset="100%" stop-color="#2B8A6E" stop-opacity="0.15"/>
+                      </linearGradient>
+                      <linearGradient id="sunArcFill" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#F6B86C" stop-opacity="0.55"/>
+                        <stop offset="100%" stop-color="#F6B86C" stop-opacity="0.06"/>
+                      </linearGradient>
+                    </defs>
+
+                    <!-- Sky card backdrop -->
+                    <rect x="10" y="8" width="540" height="126" rx="14" fill="url(#skyBand)"/>
+
+                    <!-- Subtle aurora ribbons in night zones -->
+                    <path d="M 24 44 Q 76 22, 134 40 T 208 32" fill="none" stroke="url(#auroraGlow)" stroke-width="5" stroke-linecap="round"/>
+                    <path d="M 418 36 Q 464 20, 502 38 T 538 28" fill="none" stroke="url(#auroraGlow)" stroke-width="5" stroke-linecap="round"/>
+
+                    <!-- Horizon line -->
+                    <line x1="22" y1="106" x2="538" y2="106" stroke="rgba(255,255,255,0.32)" stroke-width="1" stroke-dasharray="4 4"/>
+
+                    <!-- Sun arc: 24h mapped from x=22 (00:00) to x=538 (24:00), 21.5px/hr -->
+                    <!-- Jan 22: 10:37 (x=250) to 16:41 (x=380) -->
+                    <!-- Jan 27: 10:22 (x=245) to 17:01 (x=388) -->
+                    <path d="M 245 106 Q 316 38, 388 106 Z" fill="url(#sunArcFill)"/>
+                    <path d="M 245 106 Q 316 38, 388 106" fill="none" stroke="#F8D294" stroke-width="2.6" stroke-linecap="round"/>
+                    <circle cx="316" cy="72" r="7" fill="#FFE6B3" stroke="#E89C4E" stroke-width="2"/>
+
+                    <!-- Night labels -->
+                    <text x="115" y="70" fill="#B8F0DA" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" text-anchor="middle">AURORA DARK SKY</text>
+                    <text x="115" y="85" fill="rgba(255,255,255,0.72)" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" text-anchor="middle">00:00 &ndash; 10:22</text>
+
+                    <text x="466" y="70" fill="#B8F0DA" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" text-anchor="middle">AURORA SKY</text>
+                    <text x="466" y="85" fill="rgba(255,255,255,0.72)" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" text-anchor="middle">17:01 &ndash; 24:00</text>
+
+                    <!-- Daylight label -->
+                    <text x="316" y="30" fill="#FFF7E6" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" text-anchor="middle">6h 04m &rarr; 6h 41m LIGHT</text>
+
+                    <!-- Sunrise / Sunset ticks -->
+                    <circle cx="245" cy="106" r="4" fill="#FFE6B3"/>
+                    <circle cx="388" cy="106" r="4" fill="#FFE6B3"/>
+                    <text x="245" y="124" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" text-anchor="middle">10:37&rarr;10:22</text>
+                    <text x="388" y="124" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" text-anchor="middle">16:41&rarr;17:01</text>
+                    <text x="26" y="124" fill="rgba(255,255,255,0.65)" font-family="JetBrains Mono, monospace" font-size="9.5">00:00</text>
+                    <text x="534" y="124" fill="rgba(255,255,255,0.65)" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="end">24:00</text>
+
+                    <!-- Thermal contrast strip -->
+                    <text x="12" y="158" fill="#166573" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600">AIR VS GEOTHERMAL CONTRAST</text>
+                    <rect x="12" y="168" width="536" height="24" rx="12" fill="#E6EFF3"/>
+                    <!-- Air range (-3C to +3C) -->
+                    <rect x="44" y="168" width="118" height="24" rx="12" fill="#166573"/>
+                    <text x="103" y="184" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" text-anchor="middle">AIR: &minus;3&deg;C to +3&deg;C</text>
+                    <!-- Arrow -->
+                    <line x1="176" y1="180" x2="364" y2="180" stroke="#166573" stroke-width="1.5" stroke-dasharray="4 4"/>
+                    <text x="270" y="176" fill="#44403C" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">+40&deg;C thermal jump</text>
+                    <!-- Lagoon pill (38-40C) -->
+                    <rect x="378" y="168" width="170" height="24" rx="12" fill="#2B8A6E"/>
+                    <text x="463" y="184" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600" text-anchor="middle">LAGOONS: 38&ndash;40&deg;C</text>
+
+                    <text x="12" y="214" fill="#78716C" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Jan 22: 10:37&ndash;16:41 (6h 04m) &nbsp;&middot;&nbsp; Jan 27: 10:22&ndash;17:01 (6h 41m) &nbsp;&middot;&nbsp; Check vedur.is &amp; road.is daily.</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 3 — GETTING THERE & GETTING AROUND
+           ================================================================ -->
+      <section class="slide" aria-label="Getting There and Getting Around">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">03 &middot; LOGISTICS &amp; MOBILITY</span>
+            <h2 class="slide-title">Getting There &amp; Getting Around</h2>
+            <p class="slide-lead">A direct 3h 50m hop from Frankfurt, dependable airport coaches, and zero reason to wrestle black ice in a hire car.</p>
+          </div>
+          <div class="header-badge">FRA &harr; KEF &middot; 3h 50m DIRECT</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Column 1: Direct Flights -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">Direct Flights</span>
+                <span class="tag tag--accent">Icelandair</span>
+              </div>
+              <h3 class="card-title">FRA &harr; KEF Non-Stop</h3>
+              <p class="body-text"><strong>Icelandair</strong> anchors the winter route (~3h 50m) at a baseline of <strong>&euro;337 R/T pp</strong> on Economy Light.</p>
+
+              <ul class="feature-list" style="margin-top: 4px;">
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--good">&check;</span>
+                  <span><strong>Cabin bag included:</strong> Economy Light already covers a <strong>10 kg carry-on + personal item</strong>&mdash;rare among winter fares.</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--accent">+</span>
+                  <span><strong>Checked hold bag:</strong> 23 kg costs ~&euro;55 one-way (&euro;110 R/T). Share one winter case between you for <strong>+&euro;55 pp</strong> in Comfort.</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--warn">!</span>
+                  <span><strong>Market note:</strong> Lufthansa / Discover fly seasonally. <strong>PLAY Airlines ceased operations in Sept 2025</strong>, removing ultra-cheap competition.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Column 2: Airport Transfers -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">KEF &rarr; Reykjavik (50 km)</span>
+                <span class="tag tag--neutral">45&ndash;55 Min</span>
+              </div>
+              <h3 class="card-title">Airport Transfers</h3>
+              <p class="small-text muted">Coaches depart in sync with every flight arrival, so delays never strand you.</p>
+
+              <div class="transfer-list" style="margin-top: 4px;">
+                <div class="transfer-row">
+                  <div class="transfer-row__top">
+                    <span class="transfer-row__name">Flybus Standard</span>
+                    <span class="transfer-row__price">~&euro;29.40 OW / &euro;60 R/T</span>
+                  </div>
+                  <p class="transfer-row__note">Drops at BS&Iacute; Bus Terminal; 10&ndash;15 min walk into 101 Downtown.</p>
+                </div>
+
+                <div class="transfer-row transfer-row--best">
+                  <div class="transfer-row__top">
+                    <span class="transfer-row__name">Flybus+ (Post-Move Pick)</span>
+                    <span class="transfer-row__price">~&euro;39 OW / &euro;78 R/T</span>
+                  </div>
+                  <p class="transfer-row__note">Transfers straight to your hotel or nearest downtown bus stop&mdash;worth every euro with heavy coats.</p>
+                </div>
+
+                <div class="transfer-row">
+                  <div class="transfer-row__top">
+                    <span class="transfer-row__name">Airport Taxi (Avoid)</span>
+                    <span class="transfer-row__price">&euro;125&ndash;165+ one-way</span>
+                  </div>
+                  <p class="transfer-row__note">Painfully steep even split two ways; save that spend for Sky Lagoon.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Column 3: Local Transit vs Rental -->
+            <div class="card card--highlight">
+              <div class="row-between">
+                <span class="card-kicker">Local Mobility Verdict</span>
+                <span class="tag tag--solid">Tours Beat 4&times;4</span>
+              </div>
+              <h3 class="card-title">Walk 101 + Guided Minibuses</h3>
+              <p class="body-text">Downtown 101 is compact and walkable in 15 minutes; outer rides on <strong>Str&aelig;t&oacute;</strong> buses cost <strong>&euro;5.10</strong> a ticket.</p>
+
+              <ul class="feature-list" style="margin-top: 4px;">
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--good">&check;</span>
+                  <span><strong>Zero black-ice stress:</strong> After moving house, skip sudden whiteouts, gale-force car-door risks and steep insurance excesses.</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--good">&check;</span>
+                  <span><strong>Similar real cost:</strong> Guided Golden Circle + South Coast + Aurora (~&euro;320&ndash;400 pp) rivals a properly insured winter 4&times;4 + mandatory per-km road tax + fuel.</span>
+                </li>
+                <li class="feature-item">
+                  <span class="feature-icon feature-icon--accent">&rarr;</span>
+                  <span><strong>Nap between stops:</strong> Warm minibuses collect you from downtown bus stops and handle icy closures seamlessly.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 4 — BEST NEIGHBOURHOODS & WHERE TO STAY
+           ================================================================ -->
+      <section class="slide" aria-label="Best Neighbourhoods and Where to Stay">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">04 &middot; BASES &amp; ACCOMMODATION</span>
+            <h2 class="slide-title">Best Neighbourhoods &amp; Where to Stay</h2>
+            <p class="slide-lead">Base yourselves in compact 101 so morning tour pickups, bakeries and steaming pools stay five minutes from your door.</p>
+          </div>
+          <div class="header-badge">5 NIGHTS &middot; PER-PERSON = TOTAL &divide; 2</div>
+        </header>
+
+        <div class="slide-body">
+          <!-- Top Row: 3 Couple Neighbourhoods -->
+          <div class="grid-3">
+            <div class="card card--alt hood-card">
+              <div class="row-between">
+                <h3 class="card-title">101 Downtown / Laugavegur</h3>
+                <span class="tag tag--accent">Top Base</span>
+              </div>
+              <p class="small-text">Caf&eacute;s, Sundh&ouml;llin pool, Hallgr&iacute;mskirkja and tour bus stops on your doorstep&mdash;the easiest car-free winter base.</p>
+            </div>
+            <div class="card card--alt hood-card">
+              <div class="row-between">
+                <h3 class="card-title">Old Harbour / Grandi</h3>
+                <span class="tag tag--neutral">Waterfront</span>
+              </div>
+              <p class="small-text">Moody harbour views, great seafood spots and quieter nights, still just a 5&ndash;10 minute walk into central 101.</p>
+            </div>
+            <div class="card card--alt hood-card">
+              <div class="row-between">
+                <h3 class="card-title">Hlemmur / East 101</h3>
+                <span class="tag tag--neutral">Calm Edge</span>
+              </div>
+              <p class="small-text">Quieter eastern stretch by Hlemmur Math&ouml;ll food hall with quick tour-stop access and easy strolls downtown.</p>
+            </div>
+          </div>
+
+          <!-- Bottom Row: 3 Verified Hotels -->
+          <div class="grid-3 flex-1">
+            <!-- Budget -->
+            <article class="hotel-card">
+              <div>
+                <div class="row-between">
+                  <span class="tag tag--neutral">Budget Pick</span>
+                  <span class="mono small-text">~8.6 / 10</span>
+                </div>
+                <h3 class="hotel-card__name">Guesthouse Sunna</h3>
+                <div class="hotel-card__meta">3&#9733; &middot; 101 by Hallgr&iacute;mskirkja</div>
+              </div>
+              <p class="hotel-card__why">Directly across from the church with a <strong>communal kitchen</strong>&mdash;the biggest single budget lever for B&oacute;nus breakfasts and hot lunches. <em>(Private-bath rooms run &euro;550&ndash;700 total.)</em></p>
+              <div class="hotel-card__price">
+                <div>
+                  <span class="hotel-price-pp">&euro;240 pp</span>
+                  <div class="hotel-price-total">Shared bath &middot; &euro;480 / 5 nights</div>
+                </div>
+                <span class="tag tag--good">Kitchen Saver</span>
+              </div>
+            </article>
+
+            <!-- Sweet Spot -->
+            <article class="hotel-card hotel-card--sweet">
+              <div>
+                <div class="row-between">
+                  <span class="tag tag--solid">&#9733; Sweet Spot</span>
+                  <span class="mono small-text">~8.8 / 10</span>
+                </div>
+                <h3 class="hotel-card__name">Alda Hotel Reykjav&iacute;k</h3>
+                <div class="hotel-card__meta">4&#9733; &middot; Laugavegur 66&ndash;68 (101)</div>
+              </div>
+              <p class="hotel-card__why">Modern, quiet Nordic rooms right on Reykjavik's main strip plus an <strong>on-site outdoor hot tub and sauna</strong>&mdash;pure gold after wind-swept South Coast tours.</p>
+              <div class="hotel-card__price">
+                <div>
+                  <span class="hotel-price-pp">&euro;438 pp</span>
+                  <div class="hotel-price-total">5 nights total: &euro;875 (&divide; 2)</div>
+                </div>
+                <span class="tag tag--accent">Hot Tub + Sauna</span>
+              </div>
+            </article>
+
+            <!-- Upgrade -->
+            <article class="hotel-card">
+              <div>
+                <div class="row-between">
+                  <span class="tag tag--neutral">Boutique Upgrade</span>
+                  <span class="mono small-text">~8.9 / 10</span>
+                </div>
+                <h3 class="hotel-card__name">Sand Hotel by Keahotels</h3>
+                <div class="hotel-card__meta">4&#9733; Boutique &middot; Laugavegur 34 (101)</div>
+              </div>
+              <p class="hotel-card__why">Design-forward historic rooms, Molton Brown toiletries, and <strong>included breakfast from Sandholt Bakery</strong> downstairs&mdash;an indulgent couple splurge.</p>
+              <div class="hotel-card__price">
+                <div>
+                  <span class="hotel-price-pp">&euro;538 pp</span>
+                  <div class="hotel-price-total">5 nights total: &euro;1,075 (&divide; 2)</div>
+                </div>
+                <span class="tag tag--neutral">Bakery Bfast</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 5 — FOOD, COFFEE & NIGHTLIFE
+           ================================================================ -->
+      <section class="slide" aria-label="Food, Coffee and Nightlife">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">05 &middot; EAT, DRINK &amp; WARM UP</span>
+            <h2 class="slide-title">Food, Coffee &amp; Nightlife</h2>
+            <p class="slide-lead">Cardamom-scented bakeries, cast-iron Arctic char and free glacier tap water&mdash;balanced cleverly with B&oacute;nus runs and Happy Hour.</p>
+          </div>
+          <div class="header-badge">GLACIER TAP WATER IS FREE EVERYWHERE</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-40-60 flex-1">
+            <!-- Left: Full-Height Editorial Food Photo -->
+            <div class="photo-frame">
+              <img src="../assets/images/iceland-food.png" alt="Icelandic winter comfort food: warm cinnamon buns, lamb soup and Nordic coffee">
+              <div class="photo-caption">
+                <strong>Winter Staples:</strong> Warm <em>kanilsn&uacute;&eth;ur</em> cinnamon buns, <em>kj&ouml;ts&uacute;pa</em> lamb soup, butter-seared Arctic char or cod, <em>pylsur</em> lamb hot dogs &amp; sweet dark rye bread.
+              </div>
+            </div>
+
+            <!-- Right: 6 Verified Venues + Daily Food Budget -->
+            <div class="col" style="justify-content: space-between; gap: 14px;">
+              <div class="spot-list">
+                <div class="spot-row">
+                  <span class="spot-row__type">Coffee &amp; Bun</span>
+                  <div>
+                    <div class="spot-row__name">Brau&eth; &amp; Co + Reykjav&iacute;k Roasters (101)</div>
+                    <div class="spot-row__desc">Fresh-from-the-oven <em>kanilsn&uacute;&eth;ur</em> (&euro;6.50&ndash;8.50) paired with a crisp flat white (&euro;4.50&ndash;5.70).</div>
+                  </div>
+                  <span class="spot-row__price">&euro;11&ndash;14 pp</span>
+                </div>
+
+                <div class="spot-row">
+                  <span class="spot-row__type">Quick Bite</span>
+                  <div>
+                    <div class="spot-row__name">B&aelig;jarins Beztu Pylsur (Old Harbour)</div>
+                    <div class="spot-row__desc">Order <em>eina me&eth; &ouml;llu</em>&mdash;the classic Icelandic lamb hot dog with crispy onions &amp; remoulade.</div>
+                  </div>
+                  <span class="spot-row__price">&euro;6.50&ndash;10</span>
+                </div>
+
+                <div class="spot-row">
+                  <span class="spot-row__type">Lunch Bowl</span>
+                  <div>
+                    <div class="spot-row__name">Svarta Kaffi&eth; (Laugavegur 54)</div>
+                    <div class="spot-row__desc">Steaming meat or vegetarian soup ladled straight into a hollowed crusty bread bowl.</div>
+                  </div>
+                  <span class="spot-row__price">&euro;15&ndash;29 pp</span>
+                </div>
+
+                <div class="spot-row">
+                  <span class="spot-row__type">Dinner 1</span>
+                  <div>
+                    <div class="spot-row__name">Messinn (L&aelig;kjargata 6)</div>
+                    <div class="spot-row__desc">Sizzling cast-iron fish pans of Arctic char or cod in butter &amp; potatoes. Book well ahead!</div>
+                  </div>
+                  <span class="spot-row__price">&euro;30&ndash;45 main</span>
+                </div>
+
+                <div class="spot-row">
+                  <span class="spot-row__type">Dinner 2</span>
+                  <div>
+                    <div class="spot-row__name">S&aelig;ta Sv&iacute;ni&eth; Gastropub (101)</div>
+                    <div class="spot-row__desc">Warm, lively 101 gastropub for slow-cooked Icelandic lamb and comforting sharing plates.</div>
+                  </div>
+                  <span class="spot-row__price">&euro;26&ndash;48 pp</span>
+                </div>
+
+                <div class="spot-row">
+                  <span class="spot-row__type">Bars &amp; Hack</span>
+                  <div>
+                    <div class="spot-row__name">Kaldi Bar / Kaffibarinn + B&oacute;nus Supermarket</div>
+                    <div class="spot-row__desc">Happy Hour pints &euro;7.40&ndash;8.80 (reg &euro;11&ndash;15); hit pink-pig B&oacute;nus for skyr &amp; breakfast savings.</div>
+                  </div>
+                  <span class="spot-row__price">&euro;7.40&ndash;8.80 HH</span>
+                </div>
+              </div>
+
+              <div class="mini-budget-bar">
+                <div class="mini-budget-pill">
+                  <span class="mini-budget-pill__label">Budget Daily Food</span>
+                  <span class="mini-budget-pill__val">&euro;30 / day pp</span>
+                  <span class="mini-budget-pill__sub">&euro;165 (5.5d) &middot; B&oacute;nus kitchen + hot dogs &amp; 1 bun</span>
+                </div>
+                <div class="mini-budget-pill mini-budget-pill--accent">
+                  <span class="mini-budget-pill__label">Comfort Daily Food</span>
+                  <span class="mini-budget-pill__val">&euro;75 / day pp</span>
+                  <span class="mini-budget-pill__sub">&euro;413 (5.5d) &middot; Caf&eacute;s, soups, Messinn/pub &amp; HH</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 6 — MUST-DO & COUPLE EXPERIENCES
+           ================================================================ -->
+      <section class="slide" aria-label="Must-Do and Couple Experiences">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">06 &middot; SIGNATURE EXPERIENCES</span>
+            <h2 class="slide-title">Must-Do &amp; Couple Experiences</h2>
+            <p class="slide-lead">Six high-impact outings choreographed around Reykjavik's brief pink daylight&mdash;with zero winter self-driving hassle.</p>
+          </div>
+          <div class="header-badge">PRICES VERIFIED AT 136 ISK/&euro;</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-40-60 flex-1">
+            <!-- Left: Hero Highlight Photo -->
+            <div class="photo-frame">
+              <img src="../assets/images/iceland-highlight.png" alt="Steaming geothermal lagoon waters glowing under low golden Arctic sunrise">
+              <div class="photo-caption">
+                <strong>Sky Lagoon &middot; 7-Step Skj&oacute;l Ritual:</strong> Steaming geothermal lagoon waters glowing under low golden Arctic sunrise.
+              </div>
+            </div>
+
+            <!-- Right: 6 Experience Cards -->
+            <div class="exp-grid flex-1">
+              <article class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <h3 class="exp-card__title">Sky Lagoon &mdash; 7-Step Ritual</h3>
+                    <span class="exp-card__cost">&euro;110&ndash;125</span>
+                  </div>
+                  <p class="exp-card__desc">Atlantic-edge geothermal infinity pool, panoramic glass sauna &amp; cold plunge (~&euro;118 avg; 2.5&ndash;3h).</p>
+                </div>
+                <div class="exp-card__tip">Book ~15:30 for the 16:50 sunset. Safer winter pick than Blue Lagoon&mdash;zero seismic-pause anxiety.</div>
+              </article>
+
+              <article class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <h3 class="exp-card__title">Golden Circle (+ Add-On)</h3>
+                    <span class="exp-card__cost">&euro;90&ndash;140</span>
+                  </div>
+                  <p class="exp-card__desc">Small-group loop: &THORN;ingvellir pink dawn, erupting Geysir &amp; frozen Gullfoss (7&ndash;8h; coach GC+Aurora combo &euro;149).</p>
+                </div>
+                <div class="exp-card__tip">Optional stops: Fri&eth;heimar greenhouse tomato soup (&euro;27.50) or Secret Lagoon (&euro;25).</div>
+              </article>
+
+              <article class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <h3 class="exp-card__title">South Coast &amp; Reynisfjara</h3>
+                    <span class="exp-card__cost">&euro;110&ndash;160</span>
+                  </div>
+                  <p class="exp-card__desc">Small-group full day to Seljalandsfoss, mighty Sk&oacute;gafoss &amp; jet-black volcanic beach (9&ndash;10h).</p>
+                </div>
+                <div class="exp-card__tip">Wear waterproof trousers + microspikes; stay well back from Reynisfjara's sneaker waves.</div>
+              </article>
+
+              <article class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <h3 class="exp-card__title">Northern Lights Hunt</h3>
+                    <span class="exp-card__cost">&euro;80&ndash;130</span>
+                  </div>
+                  <p class="exp-card__desc">Small-group chase away from city glow into clear cloud pockets, with free retries if overcast (3&ndash;4h).</p>
+                </div>
+                <div class="exp-card__tip">Book Night 2 (Sat) so Sun&ndash;Tue remain open as free weather-retry backups.</div>
+              </article>
+
+              <article class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <h3 class="exp-card__title">Sundh&ouml;llin Local Pool</h3>
+                    <span class="exp-card__cost">&euro;11</span>
+                  </div>
+                  <p class="exp-card__desc">Authentic 101 neighbourhood outdoor hot tubs, cold plunge &amp; sauna (1,500 ISK; 1.5&ndash;2h).</p>
+                </div>
+                <div class="exp-card__tip">Essential local etiquette: shower naked with soap before changing into swimwear.</div>
+              </article>
+
+              <article class="exp-card">
+                <div>
+                  <div class="exp-card__head">
+                    <h3 class="exp-card__title">Hallgr&iacute;mskirkja &amp; Harbour</h3>
+                    <span class="exp-card__cost">&euro;11</span>
+                  </div>
+                  <p class="exp-card__desc">Lift up the church tower for snowy colourful rooftops + Harpa's faceted glass waterfront (2h).</p>
+                </div>
+                <div class="exp-card__tip">Stormy-day swap: Perlan indoor ice cave (&euro;49) or winter whale watching (&euro;107).</div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 7 — ITINERARY PART 1 (FRI JAN 22 -> SUN JAN 24)
+           ================================================================ -->
+      <section class="slide" aria-label="Itinerary Part 1: Friday to Sunday">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">07 &middot; DAY-BY-DAY PLAN (PART 1 OF 2)</span>
+            <h2 class="slide-title">Arrival, Golden Circle &amp; Slow Reykjavik</h2>
+            <p class="slide-lead">Paced for post-move recovery and 10:30&ndash;16:50 daylight, with Aurora booked early to maximise clear-sky odds.</p>
+          </div>
+          <div class="header-badge">FRI JAN 22 &rarr; SUN JAN 24</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Day 1 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 1 &middot; Fri Jan 22</span>
+                <h3 class="day-col__title">Gentle Landing &amp; First Soak</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Arrival</span>
+                  <p class="day-slot__text">Direct <strong>Icelandair FRA&rarr;KEF</strong> (3h 50m). Ride Flybus / Flybus+ into 101 Downtown and check in without rushing.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Late Afternoon</span>
+                  <p class="day-slot__text">Quick <strong>B&oacute;nus</strong> supply run for skyr &amp; snacks, followed by a celebratory <em>eina me&eth; &ouml;llu</em> hot dog at <strong>B&aelig;jarins Beztu</strong>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Melt away moving-week stiffness in <strong>Sundh&ouml;llin's</strong> steaming outdoor tubs (&euro;11), then bread-bowl soup at <strong>Svarta Kaffi&eth;</strong>.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Easy recovery</span>
+                <span class="mono">101 Downtown</span>
+              </div>
+            </article>
+
+            <!-- Day 2 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 2 &middot; Sat Jan 23</span>
+                <h3 class="day-col__title">Golden Circle &amp; Aurora #1</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning (08:30)</span>
+                  <p class="day-slot__text">Guided small-group pickup before dawn&mdash;arrive at <strong>&THORN;ingvellir</strong> right as 10:37 pink twilight breaks across the rift valley.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Watch Strokkur erupt at <strong>Geysir</strong> and admire half-frozen <strong>Gullfoss</strong>; optional stop at Fri&eth;heimar (&euro;27.50) or Secret Lagoon (&euro;25).</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Depart on your <strong>Northern Lights hunt</strong>&mdash;scheduled on Night 2 so Sun&ndash;Tue stay open as free weather-retry nights.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Signature day</span>
+                <span class="mono">Light 10:37&ndash;16:41</span>
+              </div>
+            </article>
+
+            <!-- Day 3 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 3 &middot; Sun Jan 24</span>
+                <h3 class="day-col__title">Bakeries, Tower &amp; Fish Pans</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Unhurried lie-in after Aurora chasing. Flat white at <strong>Reykjav&iacute;k Roasters</strong> and warm <em>kanilsn&uacute;&eth;ur</em> from <strong>Brau&eth; &amp; Co</strong>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Lift up <strong>Hallgr&iacute;mskirkja tower</strong> (&euro;11), wander to <strong>Harpa</strong> and the Old Harbour <em>(swap to Perlan &euro;49 if stormy)</em>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Happy Hour pint at <strong>Kaldi Bar</strong> (&euro;7.40&ndash;8.80), then sizzling butter-pan Arctic char at <strong>Messinn</strong> (book ahead).</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Slow &amp; cosy</span>
+                <span class="mono">101 &amp; Harbour</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 8 — ITINERARY PART 2 (MON JAN 25 -> WED JAN 27)
+           ================================================================ -->
+      <section class="slide" aria-label="Itinerary Part 2: Monday to Wednesday">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">08 &middot; DAY-BY-DAY PLAN (PART 2 OF 2)</span>
+            <h2 class="slide-title">Black Sand, Sunset Lagoon &amp; Home</h2>
+            <p class="slide-lead">Dramatic South Coast waterfalls on Monday, ocean-edge thermal bliss on Tuesday, and an unhurried direct flight home.</p>
+          </div>
+          <div class="header-badge">MON JAN 25 &rarr; WED JAN 27</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Day 4 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 4 &middot; Mon Jan 25</span>
+                <h3 class="day-col__title">Guided South Coast Epic</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Full-day guided minibus east past snow-draped valleys to icy <strong>Seljalandsfoss</strong> and thundering <strong>Sk&oacute;gafoss</strong>.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Walk <strong>Reynisfjara</strong> black sand beach and basalt columns in low golden-hour light (stay well clear of sneaker waves).</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Warm up over slow-cooked lamb at <strong>S&aelig;ta Sv&iacute;ni&eth;</strong>&mdash;or use your free Aurora retry if Saturday was clouded out.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Big scenic day (9&ndash;10h)</span>
+                <span class="mono">Zero driving</span>
+              </div>
+            </article>
+
+            <!-- Day 5 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 5 &middot; Tue Jan 26</span>
+                <h3 class="day-col__title">Slow 101 &amp; Sky Lagoon Finale</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">Sleep late, browse Icelandic wool shops and independent bookshops along Laugavegur, and take your time over coffee.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon (15:00)</span>
+                  <p class="day-slot__text">Sink into <strong>Sky Lagoon's 7-Step Skj&oacute;l Ritual</strong>&mdash;soaking at the infinity edge as the ~16:55 pink sunset fades over the Atlantic.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Evening</span>
+                  <p class="day-slot__text">Drift back to 101 for a relaxed farewell drink at <strong>Kaffibarinn</strong> and a final warm night before departure.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Pure couple reset</span>
+                <span class="mono">Sunset ~16:55</span>
+              </div>
+            </article>
+
+            <!-- Day 6 -->
+            <article class="day-col">
+              <div class="day-col__head">
+                <span class="day-col__date">Day 6 &middot; Wed Jan 27</span>
+                <h3 class="day-col__title">Pastry Goodbye &amp; Direct Home</h3>
+              </div>
+              <div class="day-slots">
+                <div class="day-slot">
+                  <span class="day-slot__time">Morning</span>
+                  <p class="day-slot__text">One final warm cinnamon bun and flat white from <strong>Brau&eth; &amp; Co</strong> &amp; <strong>Reykjav&iacute;k Roasters</strong>; leisurely checkout.</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Midday</span>
+                  <p class="day-slot__text">Board <strong>Flybus</strong> to Keflav&iacute;k Airport (aim to arrive 3 hours prior to departure for bag drop &amp; security).</p>
+                </div>
+                <div class="day-slot">
+                  <span class="day-slot__time">Afternoon</span>
+                  <p class="day-slot__text">Direct 3h 50m <strong>Icelandair</strong> flight home to Frankfurt&mdash;stepping off restored, salt-aired and thoroughly thawed.</p>
+                </div>
+              </div>
+              <div class="day-col__foot">
+                <span>Pace: Smooth exit</span>
+                <span class="mono">KEF &rarr; FRA 3h 50m</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 9 — FULL BUDGET BREAKDOWN — PER PERSON
+           ================================================================ -->
+      <section class="slide" aria-label="Full Budget Breakdown Per Person">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">09 &middot; HONEST COST ANALYSIS</span>
+            <h2 class="slide-title">Full Budget Breakdown &mdash; Per Person</h2>
+            <p class="slide-lead">Verified at &euro;1 &asymp; 136 ISK. Even a lean Budget build exceeds &euro;1,000 pp&mdash;treat Iceland as a deliberate splurge pick.</p>
+          </div>
+          <div class="header-badge">TARGET &euro;700 &middot; STRETCH &euro;1,000</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="split-55-45 flex-1">
+            <!-- Left: Exact Math Table -->
+            <div class="card">
+              <table class="budget-table">
+                <thead>
+                  <tr>
+                    <th>Category (Per Person)</th>
+                    <th class="num-col">Budget</th>
+                    <th class="num-col">Comfort</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <strong>Direct Flight (FRA&harr;KEF)</strong>
+                      <span class="budget-note">Icelandair Light 10 kg carry-on / +&euro;55 half shared 23 kg bag</span>
+                    </td>
+                    <td class="num-col">&euro;337.00</td>
+                    <td class="num-col">&euro;392.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Hotel (5 nights &divide; 2)</strong>
+                      <span class="budget-note">Guesthouse Sunna shared bath / Alda Hotel 4&#9733; w/ hot tub</span>
+                    </td>
+                    <td class="num-col">&euro;240.00</td>
+                    <td class="num-col">&euro;438.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Food &amp; Drinks (5.5 days)</strong>
+                      <span class="budget-note">&euro;30/d B&oacute;nus kitchen &amp; hot dogs / &euro;75/d sit-down &amp; HH</span>
+                    </td>
+                    <td class="num-col">&euro;165.00</td>
+                    <td class="num-col">&euro;413.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>KEF Flybus R/T &amp; Local Transit</strong>
+                      <span class="budget-note">Flybus Std &euro;60 + Str&aelig;t&oacute; &euro;10 / Flybus+ &euro;78 + Sky Lagoon &euro;22</span>
+                    </td>
+                    <td class="num-col">&euro;70.00</td>
+                    <td class="num-col">&euro;100.00</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Activities, Lagoons &amp; Tours</strong>
+                      <span class="budget-note">GC+Aurora &euro;149 + SC &euro;110 + Sundh&ouml;llin &euro;11 / Full tours + Sky Lagoon</span>
+                    </td>
+                    <td class="num-col">&euro;270.00</td>
+                    <td class="num-col">&euro;525.00</td>
+                  </tr>
+                  <tr class="total-row">
+                    <td>TOTAL PER PERSON</td>
+                    <td class="num-col">&euro;1,082.00</td>
+                    <td class="num-col accent-val">&euro;1,868.00</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="budget-footnote">
+                <div><strong>Balanced Sweet Spot (~&euro;1,508 pp):</strong> Alda Hotel + Sky Lagoon + guided tours, mixing B&oacute;nus breakfasts with key dinners.</div>
+                <div><strong>Bare-bones (&euro;972 pp):</strong> Budget build <em>skipping</em> South Coast (&minus;&euro;110) and Sky Lagoon&mdash;only sub-&euro;1,000 route.</div>
+              </div>
+            </div>
+
+            <!-- Right: Inline SVG Stacked Horizontal Bar Chart + Verdict -->
+            <div class="col">
+              <div class="card flex-1" style="justify-content: space-between;">
+                <div class="row-between">
+                  <span class="card-kicker">Budget vs Comfort Against Benchmarks</span>
+                  <span class="tag tag--bad">Above Stretch</span>
+                </div>
+
+                <div class="svg-wrap">
+                  <svg viewBox="0 0 540 282" role="img" aria-label="Horizontal stacked bar chart comparing Iceland Budget at 1082 EUR, Sweet Spot at 1508 EUR, and Comfort at 1868 EUR against the 700 EUR target and 1000 EUR stretch lines">
+                    <!-- Coordinate system: x=18 (0 EUR) to x=478 (2000 EUR) => 0.23 px per EUR -->
+                    <!-- Gridlines -->
+                    <line x1="18" y1="34" x2="18" y2="216" stroke="rgba(27,25,23,0.16)" stroke-width="1"/>
+                    <line x1="133" y1="34" x2="133" y2="216" stroke="rgba(27,25,23,0.06)" stroke-width="1"/>
+                    <line x1="363" y1="34" x2="363" y2="216" stroke="rgba(27,25,23,0.06)" stroke-width="1"/>
+                    <line x1="478" y1="34" x2="478" y2="216" stroke="rgba(27,25,23,0.06)" stroke-width="1"/>
+
+                    <!-- Target line: €700 => x = 18 + 161 = 179 (pill positioned left of line) -->
+                    <line x1="179" y1="24" x2="179" y2="218" stroke="#216E4E" stroke-width="1.8" stroke-dasharray="5 4"/>
+                    <rect x="86" y="5" width="90" height="18" rx="9" fill="rgba(33,110,78,0.13)"/>
+                    <text x="131" y="17.5" fill="#216E4E" font-family="JetBrains Mono, monospace" font-size="9.8" font-weight="600" text-anchor="middle">&euro;700 TARGET</text>
+
+                    <!-- Stretch line: €1,000 => x = 18 + 230 = 248 (pill positioned right of line) -->
+                    <line x1="248" y1="24" x2="248" y2="218" stroke="#A65E15" stroke-width="1.8" stroke-dasharray="5 4"/>
+                    <rect x="251" y="5" width="94" height="18" rx="9" fill="rgba(166,94,21,0.13)"/>
+                    <text x="298" y="17.5" fill="#A65E15" font-family="JetBrains Mono, monospace" font-size="9.8" font-weight="600" text-anchor="middle">&euro;1k STRETCH</text>
+
+                    <!-- BAR 1: BUDGET (€1,082 => 248.86px, end 266.86) -->
+                    <text x="18" y="53" fill="#1B1917" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">Budget (Sunna + B&oacute;nus + Guided Combos)</text>
+                    <!-- Flight 337 (77.51), Hotel 240 (55.20), Food 165 (37.95), Transit 70 (16.10), Tours 270 (62.10) -->
+                    <rect x="18" y="60" width="77.51" height="28" rx="4" fill="#166573"/>
+                    <rect x="95.51" y="60" width="55.20" height="28" fill="#2B8A6E"/>
+                    <rect x="150.71" y="60" width="37.95" height="28" fill="#63A8B5"/>
+                    <rect x="188.66" y="60" width="16.10" height="28" fill="#9AC4CC"/>
+                    <rect x="204.76" y="60" width="62.10" height="28" rx="4" fill="#1D3F4A"/>
+                    <text x="275" y="78.5" fill="#1B1917" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">&euro;1,082</text>
+
+                    <!-- BAR 2: SWEET SPOT REFERENCE (€1,508 => 346.84px, end 364.84) -->
+                    <text x="18" y="113" fill="#166573" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">Balanced Sweet Spot (Alda 4&#9733; + Sky Lagoon)</text>
+                    <rect x="18" y="120" width="346.84" height="26" rx="6" fill="rgba(22,101,115,0.14)" stroke="#166573" stroke-width="1.6" stroke-dasharray="4 3"/>
+                    <text x="191" y="137" fill="#166573" font-family="Plus Jakarta Sans, sans-serif" font-size="10.8" font-weight="600" text-anchor="middle">Realistic couple target w/ hot-tub hotel &amp; Sky Lagoon</text>
+                    <text x="373" y="137.5" fill="#166573" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">&euro;1,508</text>
+
+                    <!-- BAR 3: COMFORT (€1,868 => 429.64px, end 447.64) -->
+                    <text x="18" y="171" fill="#1B1917" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">Comfort (Alda 4&#9733; + Sit-Down Dining + All Tours)</text>
+                    <!-- Flight 392 (90.16), Hotel 438 (100.74), Food 413 (94.99), Transit 100 (23.00), Tours 525 (120.75) -->
+                    <rect x="18" y="178" width="90.16" height="28" rx="4" fill="#166573"/>
+                    <rect x="108.16" y="178" width="100.74" height="28" fill="#2B8A6E"/>
+                    <rect x="208.90" y="178" width="94.99" height="28" fill="#63A8B5"/>
+                    <rect x="303.89" y="178" width="23.00" height="28" fill="#9AC4CC"/>
+                    <rect x="326.89" y="178" width="120.75" height="28" rx="4" fill="#1D3F4A"/>
+                    <text x="456" y="196.5" fill="#166573" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">&euro;1,868</text>
+
+                    <!-- X-axis ticks -->
+                    <text x="18" y="232" fill="#78716C" font-family="JetBrains Mono, monospace" font-size="10">&euro;0</text>
+                    <text x="133" y="232" fill="#78716C" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">&euro;500</text>
+                    <text x="248" y="232" fill="#78716C" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">&euro;1,000</text>
+                    <text x="363" y="232" fill="#78716C" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">&euro;1,500</text>
+                    <text x="478" y="232" fill="#78716C" font-family="JetBrains Mono, monospace" font-size="10" text-anchor="middle">&euro;2,000</text>
+
+                    <!-- Legend -->
+                    <rect x="18" y="254" width="11" height="11" rx="3" fill="#166573"/>
+                    <text x="34" y="263.5" fill="#44403C" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Flight</text>
+
+                    <rect x="92" y="254" width="11" height="11" rx="3" fill="#2B8A6E"/>
+                    <text x="108" y="263.5" fill="#44403C" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Hotel</text>
+
+                    <rect x="166" y="254" width="11" height="11" rx="3" fill="#63A8B5"/>
+                    <text x="182" y="263.5" fill="#44403C" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Food</text>
+
+                    <rect x="238" y="254" width="11" height="11" rx="3" fill="#9AC4CC"/>
+                    <text x="254" y="263.5" fill="#44403C" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Transit</text>
+
+                    <rect x="322" y="254" width="11" height="11" rx="3" fill="#1D3F4A"/>
+                    <text x="338" y="263.5" fill="#44403C" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Lagoons &amp; Tours</text>
+                  </svg>
+                </div>
+              </div>
+
+              <div class="card card--accent">
+                <span class="card-kicker">Honest Verdict</span>
+                <p class="body-text"><strong>No sugar-coating:</strong> Iceland cannot hit the &euro;700 target. Choose it only if you are happily green-lighting a <strong>~&euro;1,500+ pp splurge</strong> for bucket-list Arctic lagoons and Northern Lights.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           SLIDE 10 — CHEAT SHEET & SCOREBOARD
+           ================================================================ -->
+      <section class="slide" aria-label="Cheat Sheet and Scoreboard">
+        <header class="slide-header">
+          <div class="slide-header__left">
+            <span class="eyebrow">10 &middot; PRACTICAL SUMMARY &amp; VERDICT</span>
+            <h2 class="slide-title">Cheat Sheet &amp; Scoreboard</h2>
+            <p class="slide-lead">Lock in sunset lagoons and Aurora slots early, pack properly for 64&deg;N wind chill, and weigh drama against budget.</p>
+          </div>
+          <div class="header-badge">OVERALL AVG: 7.1 / 10</div>
+        </header>
+
+        <div class="slide-body">
+          <div class="grid-3 flex-1">
+            <!-- Col 1: Book Early -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">Before You Fly</span>
+                <span class="tag tag--accent">Book Early</span>
+              </div>
+              <h3 class="card-title">Priority Reservations</h3>
+              <ul class="check-list" style="margin-top: 4px;">
+                <li><strong>Icelandair FRA&ndash;KEF seats:</strong> Lock the &euro;337 Light baseline early before late-Jan weekends climb.</li>
+                <li><strong>Sky Lagoon ~15:30 slot:</strong> Sunset Saman passes sell out well ahead for 16:50 twilight views.</li>
+                <li><strong>Night 2 (Sat) Aurora hunt:</strong> Keeps Sun, Mon &amp; Tue open for free cloudy-sky retries.</li>
+                <li><strong>South Coast small-group minibus:</strong> Better pace and stops than 50-seat winter coaches.</li>
+                <li><strong>Messinn &amp; Fri&eth;heimar tables:</strong> Reserve 2&ndash;3 weeks ahead for fish pans and greenhouse tomato soup.</li>
+                <li><strong>101 Hotel (Alda / Sunna / Sand):</strong> Secure walkable downtown rooms near tour stops.</li>
+              </ul>
+            </div>
+
+            <!-- Col 2: Packing Essentials -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">64&deg;N Winter Kit</span>
+                <span class="tag tag--neutral">No Cotton!</span>
+              </div>
+              <h3 class="card-title">Packing Essentials</h3>
+              <ul class="check-list" style="margin-top: 4px;">
+                <li><strong>Waterproof shell jacket &amp; trousers:</strong> Essential against horizontal sleet and icy waterfall spray.</li>
+                <li><strong>Merino wool base + down mid-layer:</strong> Warmth without bulk; never wear cotton next to skin.</li>
+                <li><strong>Waterproof boots + packable microspikes:</strong> City pavements and waterfall trails turn to sheet ice.</li>
+                <li><strong>Swimwear + flip-flops:</strong> For Sky Lagoon, Sundh&ouml;llin and Alda's outdoor hot tub.</li>
+                <li><strong>Thermal hat, neck buff &amp; touchscreen gloves:</strong> Wind chill bites fast during late-night Aurora waits.</li>
+                <li><strong>Lip balm, reusable bottle &amp; bookmarks:</strong> Save <strong>vedur.is</strong> (weather/Aurora) and <strong>road.is</strong> (roads).</li>
+              </ul>
+            </div>
+
+            <!-- Col 3: Scoreboard -->
+            <div class="card">
+              <div class="row-between">
+                <span class="card-kicker">Destination Scorecard</span>
+                <span class="tag tag--solid">7.1 / 10</span>
+              </div>
+              <h3 class="card-title">Iceland Ratings</h3>
+
+              <div class="score-list" style="margin-top: 2px;">
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Weather</span>
+                    <span class="score-row__val">4.5 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill score-bar__fill--warn" style="width: 45%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Food</span>
+                    <span class="score-row__val">7.5 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 75%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Romance</span>
+                    <span class="score-row__val">9.0 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 90%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Uniqueness</span>
+                    <span class="score-row__val">9.5 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 95%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Value</span>
+                    <span class="score-row__val">4.0 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill score-bar__fill--warn" style="width: 40%;"></div></div>
+                </div>
+
+                <div class="score-row">
+                  <div class="score-row__top">
+                    <span class="score-row__label">Post-Move Chill</span>
+                    <span class="score-row__val">8.0 / 10</span>
+                  </div>
+                  <div class="score-bar"><div class="score-bar__fill" style="width: 80%;"></div></div>
+                </div>
+              </div>
+
+              <div class="verdict-box">
+                <span class="verdict-box__kicker">Bottom Line</span>
+                <p class="verdict-box__text">Highest uniqueness and geothermal romance of the seven&mdash;worth it if you consciously sign off on the ~&euro;1,508+ splurge and Arctic wind.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+  <script src="../assets/deck.js"></script>
+</body>
+</html>

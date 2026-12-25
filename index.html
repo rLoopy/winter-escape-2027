@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Winter Escape 2027 — Seven Direct Getaways from Frankfurt</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --surface-alt: #F2ECE2;
+      --ink: #1B1917;
+      --ink-soft: #44403C;
+      --ink-muted: #78716C;
+      --border: rgba(27, 25, 23, 0.10);
+      --border-strong: rgba(27, 25, 23, 0.18);
+      --accent: #B34B2E;
+      --accent-soft: rgba(179, 75, 46, 0.10);
+      --good: #1F6E4E;
+      --good-soft: rgba(31, 110, 78, 0.11);
+      --warn: #A65E15;
+      --warn-soft: rgba(166, 94, 21, 0.12);
+      --bad: #A93026;
+      --bad-soft: rgba(169, 48, 38, 0.10);
+      --font-serif: 'Fraunces', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Accent Bar */
+    .top-stripe {
+      height: 5px;
+      background: linear-gradient(90deg, #C0562B 0%, #A53F2B 18%, #1C5A8A 36%, #8A2B3D 54%, #B86B21 72%, #2B3F5E 86%, #166573 100%);
+    }
+
+    .wrap {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Editorial Hero */
+    .hero {
+      padding: 52px 0 38px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(38px, 4.6vw, 60px);
+      font-weight: 500;
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      max-width: 820px;
+    }
+
+    .hero-sub {
+      margin-top: 14px;
+      font-size: 17px;
+      color: var(--ink-soft);
+      max-width: 740px;
+    }
+
+    .trip-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .trip-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-soft);
+    }
+
+    .trip-pill strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .hero-note {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      max-width: 340px;
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      box-shadow: 0 4px 16px rgba(20, 16, 12, 0.04);
+    }
+
+    .hero-note__label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    /* Controls Bar */
+    .controls-bar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+      margin-bottom: 32px;
+    }
+
+    .controls-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .chip {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-soft);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .chip:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .chip.is-active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .right-controls {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .tier-toggle {
+      display: inline-flex;
+      background: var(--surface-alt);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .tier-btn {
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: none;
+      background: transparent;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tier-btn.is-active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .sort-select {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Destination Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin-bottom: 56px;
+    }
+
+    @media (max-width: 1120px) {
+      .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      .wrap { padding: 0 18px; }
+    }
+
+    .dest-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 18px rgba(20, 16, 12, 0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .dest-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(20, 16, 12, 0.11);
+    }
+
+    .dest-card__media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #1C1917;
+    }
+
+    .dest-card__media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .dest-card:hover .dest-card__media img {
+      transform: scale(1.04);
+    }
+
+    .dest-card__scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(14,12,10,0.45) 0%, rgba(14,12,10,0.05) 45%, rgba(14,12,10,0.78) 100%);
+    }
+
+    .dest-card__top-badges {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      right: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .route-badge {
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(15, 13, 11, 0.62);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      backdrop-filter: blur(8px);
+    }
+
+    .verdict-pill {
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .verdict-pill--good { background: #1E6B4B; color: #FFFFFF; }
+    .verdict-pill--warn { background: #A85D14; color: #FFFFFF; }
+    .verdict-pill--stretch { background: #2B3F5E; color: #FFFFFF; }
+
+    .dest-card__title-overlay {
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      bottom: 14px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      color: #FFFFFF;
+    }
+
+    .dest-card__name {
+      font-family: var(--font-serif);
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1.05;
+      text-shadow: 0 2px 12px rgba(0,0,0,0.4);
+    }
+
+    .dest-card__country {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.80);
+    }
+
+    .dest-card__price-tag {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .dest-card__price-num {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 600;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .dest-card__price-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    .dest-card__body {
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+    }
+
+    .dest-card__hook {
+      font-size: 14px;
+      color: var(--ink-soft);
+      line-height: 1.45;
+    }
+
+    .mini-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      padding: 11px 12px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    .mini-stat__lbl {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+    }
+
+    .mini-stat__val {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      margin-top: 2px;
+    }
+
+    .pros-cons {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12.8px;
+      color: var(--ink-soft);
+    }
+
+    .pros-cons div {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    .dot-good { color: var(--good); font-weight: 800; }
+    .dot-warn { color: var(--warn); font-weight: 800; }
+
+    .dest-card__cta {
+      margin-top: auto;
+      padding-top: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .cta-btn {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 16px;
+      border-radius: 12px;
+      background: var(--city-accent, var(--ink));
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: filter 0.15s ease, transform 0.12s ease;
+    }
+
+    .cta-btn:hover {
+      filter: brightness(1.09);
+      transform: translateY(-1px);
+    }
+
+    .avg-score-pill {
+      padding: 9px 12px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    /* Comparison Visual & Table Section */
+    .section {
+      margin-bottom: 56px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 34px;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .section-sub {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 26px;
+      box-shadow: 0 4px 18px rgba(20, 16, 12, 0.04);
+    }
+
+    /* Budget Bar Chart */
+    .chart-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    /* Comparison Table */
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table.compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    table.compare-table th {
+      text-align: left;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding: 12px 12px;
+      border-bottom: 1.5px solid var(--border-strong);
+      white-space: nowrap;
+    }
+
+    table.compare-table th.num,
+    table.compare-table td.num {
+      text-align: right;
+      font-family: var(--font-mono);
+    }
+
+    table.compare-table td {
+      padding: 13px 12px;
+      border-bottom: 1px solid var(--border);
+      color: var(--ink-soft);
+      vertical-align: middle;
+    }
+
+    table.compare-table tbody tr:hover {
+      background: rgba(242, 236, 226, 0.45);
+    }
+
+    .city-cell {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .city-swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .score-chip {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--surface-alt);
+      color: var(--ink);
+    }
+
+    .score-chip--hi { background: var(--good-soft); color: var(--good); }
+    .score-chip--lo { background: var(--warn-soft); color: var(--warn); }
+
+    .table-link {
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      border-bottom: 1.5px solid var(--border-strong);
+      padding-bottom: 1px;
+    }
+
+    .table-link:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Quick Picks Grid */
+    .picks-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    @media (max-width: 1020px) {
+      .picks-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .picks-grid { grid-template-columns: 1fr; }
+    }
+
+    .pick-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .pick-card__tag {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .pick-card__title {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .pick-card__text {
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      line-height: 1.45;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 44px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="top-stripe"></div>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <div>
+          <div class="kicker">Couple's Winter Shortlist &middot; 2027 Collection</div>
+          <h1>Where Should We Escape This January?</h1>
+          <p class="hero-sub">
+            Seven direct-from-Frankfurt getaways researched down to the euro — real 2027 transit fares, verified hotels, neighbourhood food spots, and relaxed itineraries built for unwinding right after two days of moving house.
+          </p>
+          <div class="trip-pills">
+            <span class="trip-pill"><strong>Dates:</strong> Fri Jan 22 &rarr; Wed Jan 27, 2027 (5 nights)</span>
+            <span class="trip-pill"><strong>Origin:</strong> Direct R/T from Frankfurt (FRA)</span>
+            <span class="trip-pill"><strong>Target:</strong> &euro;600&ndash;700 pp (&euro;1,000 stretch)</span>
+          </div>
+        </div>
+        <div class="hero-note">
+          <div class="hero-note__label">How to Use This Guide</div>
+          Filter or sort the 7 cities below, switch between <strong>Budget</strong> and <strong>Comfort</strong> pricing, then open any destination's full <strong>10-slide 16:9 presentation</strong> (use &larr;/&rarr; keys, <strong>G</strong> for grid view, or <strong>F</strong> for fullscreen).
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="controls-bar">
+    <div class="wrap controls-inner">
+      <div class="filter-group" role="group" aria-label="Filter destinations">
+        <button class="chip is-active" data-filter="all">All 7 Cities</button>
+        <button class="chip" data-filter="mild">Mild &amp; Sunny (13&ndash;21&deg;C)</button>
+        <button class="chip" data-filter="winter">Cosy Winter &amp; Thermal</button>
+        <button class="chip" data-filter="under700">Hits &le;&euro;700 Budget</button>
+        <button class="chip" data-filter="chill">Top Post-Move Chill (8.5+)</button>
+      </div>
+      <div class="right-controls">
+        <div class="tier-toggle" role="group" aria-label="Budget tier">
+          <button class="tier-btn is-active" data-tier="budget">Budget Tier</button>
+          <button class="tier-btn" data-tier="comfort">Comfort Tier</button>
+        </div>
+        <select class="sort-select" id="sortSelect" aria-label="Sort destinations">
+          <option value="recommended">Sort: Editorial Order</option>
+          <option value="price">Sort: Lowest Price First</option>
+          <option value="temp">Sort: Warmest Weather</option>
+          <option value="flight">Sort: Shortest Flight</option>
+          <option value="score">Sort: Highest Overall Score</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <!-- 7 Illustrated Cards -->
+    <section aria-label="Destination cards">
+      <div class="cards-grid" id="cardsGrid"></div>
+    </section>
+
+    <!-- Visual Budget Chart -->
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="kicker" style="margin-bottom:4px;">At a Glance &middot; All-In Per Person</div>
+          <h2 class="section-title">Budget vs. Comfort Cost Comparison</h2>
+          <p class="section-sub">Every total includes direct FRA flights, half a hotel room (5 nights + local city taxes), 5.5 days of food &amp; drinks, airport/local transit, and signature sights.</p>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="chart-wrap" id="budgetChart"></div>
+      </div>
+    </section>
+
+    <!-- Full Side-by-Side Table -->
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="kicker" style="margin-bottom:4px;">Side-by-Side Scorecard</div>
+          <h2 class="section-title">All 7 Cities Compared</h2>
+          <p class="section-sub">Honest scores out of 10 across Weather, Food, Romance, Uniqueness, Value, and Post-Move Chill.</p>
+        </div>
+      </div>
+      <div class="panel table-wrap">
+        <table class="compare-table" id="compareTable">
+          <thead>
+            <tr>
+              <th>Destination</th>
+              <th>Direct Flight (FRA)</th>
+              <th>Late-Jan Weather</th>
+              <th class="num">Budget pp</th>
+              <th class="num">Comfort pp</th>
+              <th class="num">Wthr</th>
+              <th class="num">Food</th>
+              <th class="num">Rom.</th>
+              <th class="num">Uniq.</th>
+              <th class="num">Val.</th>
+              <th class="num">Chill</th>
+              <th>Honest Catch</th>
+              <th>Deck</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Quick Couple Decision Picks -->
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <div class="kicker" style="margin-bottom:4px;">Shortlist Shortcuts</div>
+          <h2 class="section-title">Four Ways to Decide Tonight</h2>
+        </div>
+      </div>
+      <div class="picks-grid">
+        <div class="pick-card">
+          <span class="pick-card__tag">Best Overall Value</span>
+          <div class="pick-card__title">Athens &amp; Rome</div>
+          <p class="pick-card__text"><strong>Athens (&euro;611)</strong> is our lowest all-in price with a warm 22&ndash;29&deg;C thermal lake; <strong>Rome (&euro;688)</strong> is unbeatable for food, romance, and a 1h50m hop.</p>
+        </div>
+        <div class="pick-card">
+          <span class="pick-card__tag">Real Winter Sun</span>
+          <div class="pick-card__title">Gran Canaria</div>
+          <p class="pick-card__text">The only genuinely warm destination (~20&deg;C south, 19&deg;C sea, almond blossoms) that still lands cleanly under &euro;700 (&euro;673 Budget).</p>
+        </div>
+        <div class="pick-card">
+          <span class="pick-card__tag">Peak Post-Move Chill</span>
+          <div class="pick-card__title">Budapest</div>
+          <p class="pick-card__text">Scores 9.5/10 for recovery: steaming 38&deg;C outdoor baths at Sz&eacute;chenyi &amp; Rudas, grand caf&eacute;s, and a 1h35m flight (&euro;698 Budget).</p>
+        </div>
+        <div class="pick-card">
+          <span class="pick-card__tag">Wildcard Bucket List</span>
+          <div class="pick-card__title">Iceland</div>
+          <p class="pick-card__text">Northern Lights, Sky Lagoon sunset &amp; snowy waterfalls — genuinely unforgettable (9.5/10 uniqueness), but truthfully a &euro;1,082&ndash;1,868 splurge.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div>Winter Escape 2027 &middot; Verified late-January 2027 flight, transit, hotel &amp; ticket estimates from Frankfurt (FRA).</div>
+    <div>Tip: Open any presentation and press <strong>G</strong> for the 10-slide grid or <strong>Ctrl/Cmd+P</strong> for clean 16:9 PDF export.</div>
+  </footer>
+
+  <script>
+    const DESTINATIONS = [
+      {
+        id: 'gran-canaria',
+        name: 'Gran Canaria',
+        country: 'Spain · Canary Islands',
+        code: 'LPA',
+        href: 'decks/gran-canaria.html',
+        img: 'assets/images/gran-canaria-cover.png',
+        accent: '#C0562B',
+        carrier: 'Condor',
+        flightPrice: 232,
+        flightMins: 285,
+        flightLabel: '4h 45m',
+        tempHigh: 20,
+        tempRange: '18–21°C / 14°C',
+        daylight: '10h 22m',
+        budgetTotal: 672.50,
+        comfortTotal: 1061.30,
+        comfortNote: '€985 carry-on',
+        vibe: ['mild', 'under700', 'chill'],
+        verdictType: 'good',
+        verdictText: 'Fits €700 Target',
+        hook: 'Sahara-style dunes, pine peaks above the clouds, Europe’s only coffee farm & 20°C terrace lunches.',
+        pro: 'True winter warmth + Las Palmas Carnival Opening Night (Jan 22) & early Tejeda almond blossoms.',
+        con: 'Morning north clouds (panza de burro) & chilly 6–10°C mountain peaks; longest flight (4h45m).',
+        catch: 'Longest flight (4h45m) & cool evenings',
+        scores: { weather: 8.0, food: 8.5, romance: 8.0, uniqueness: 8.5, value: 9.5, chill: 8.5 }
+      },
+      {
+        id: 'rome',
+        name: 'Rome',
+        country: 'Italy · Lazio',
+        code: 'FCO',
+        href: 'decks/rome.html',
+        img: 'assets/images/rome-cover.png',
+        accent: '#A53F2B',
+        carrier: 'easyJet',
+        flightPrice: 82,
+        flightMins: 110,
+        flightLabel: '1h 50m',
+        tempHigh: 13,
+        tempRange: '12–13°C / 3–7°C',
+        daylight: '9h 44m',
+        budgetTotal: 688.00,
+        comfortTotal: 992.50,
+        vibe: ['mild', 'under700', 'chill'],
+        verdictType: 'good',
+        verdictText: 'Fits €700 Target',
+        hook: 'Freshly restored post-Jubilee Rome with thin winter crowds, saldi sales, fried artichokes & golden sunsets.',
+        pro: 'Cheapest flight (€82), 1h50m hop, peak artichoke/pasta season & 9.5/10 romance.',
+        con: 'Chilly 3–7°C nights; Vatican, Testaccio Market & top trattorias closed Sun Jan 24.',
+        catch: 'Sun Jan 24 & Mon Borghese closures',
+        scores: { weather: 6.5, food: 9.5, romance: 9.5, uniqueness: 9.0, value: 8.5, chill: 8.5 }
+      },
+      {
+        id: 'athens',
+        name: 'Athens',
+        country: 'Greece · Attica',
+        code: 'ATH',
+        href: 'decks/athens.html',
+        img: 'assets/images/athens-cover.png',
+        accent: '#1C5A8A',
+        carrier: 'Lufthansa',
+        flightPrice: 145,
+        flightMins: 170,
+        flightLabel: '2h 50m',
+        tempHigh: 13,
+        tempRange: '13–15°C / 6–7°C',
+        daylight: '10h 02m',
+        budgetTotal: 610.65,
+        comfortTotal: 861.15,
+        vibe: ['mild', 'under700', 'chill'],
+        verdictType: 'good',
+        verdictText: 'Lowest All-In',
+        hook: 'Bright Mediterranean light, crowd-free Acropolis mornings, natural-wine tavernas & a 22–29°C thermal lake.',
+        pro: 'Cheapest overall (€611 Budget / €861 Comfort) + outdoor swimming at Lake Vouliagmeni in January.',
+        con: 'Greece abolished its 50% winter ticket discount (Acropolis €30); breezy hilltops after 4 PM.',
+        catch: 'No winter 50% site discount; windy peaks',
+        scores: { weather: 7.5, food: 9.5, romance: 8.5, uniqueness: 9.0, value: 8.5, chill: 9.0 }
+      },
+      {
+        id: 'budapest',
+        name: 'Budapest',
+        country: 'Hungary · Danube',
+        code: 'BUD',
+        href: 'decks/budapest.html',
+        img: 'assets/images/budapest-cover.png',
+        accent: '#8A2B3D',
+        carrier: 'Lufthansa',
+        flightPrice: 233,
+        flightMins: 95,
+        flightLabel: '1h 35m',
+        tempHigh: 4,
+        tempRange: '3–4°C / -2°C',
+        daylight: '9h 05m',
+        budgetTotal: 697.85,
+        comfortTotal: 1003.09,
+        vibe: ['winter', 'under700', 'chill'],
+        verdictType: 'good',
+        verdictText: 'Fits €700 Target',
+        hook: 'Steaming 38°C outdoor thermal pools in freezing twilight, grand coffeehouses & floodlit Danube reflections.',
+        pro: '9.5/10 post-move decompression, tiny 1h35m flight & half-price luxury winter hotels.',
+        con: 'Cold ~3°C grey days; Gellért Baths closed for restoration until 2028 (use Széchenyi & Rudas).',
+        catch: 'Cold ~3°C & Gellért Baths closed till 2028',
+        scores: { weather: 5.0, food: 8.5, romance: 9.0, uniqueness: 9.0, value: 8.0, chill: 9.5 }
+      },
+      {
+        id: 'lisbon',
+        name: 'Lisbon',
+        country: 'Portugal · Tagus',
+        code: 'LIS',
+        href: 'decks/lisbon.html',
+        img: 'assets/images/lisbon-cover.png',
+        accent: '#B86B21',
+        carrier: 'Lufthansa',
+        flightPrice: 241,
+        flightMins: 190,
+        flightLabel: '3h 10m',
+        tempHigh: 15,
+        tempRange: '15°C / 8–9°C',
+        daylight: '10h 12m',
+        budgetTotal: 673.67,
+        comfortTotal: 961.44,
+        vibe: ['mild', 'under700'],
+        verdictType: 'good',
+        verdictText: 'Fits €700 Lean',
+        hook: '15°C Atlantic light, misty Sintra palaces, golden river miradouros, warm custard tarts & candlelit Fado.',
+        pro: '8 kg carry-on included on LH/TAP, 15-min airport ride, €5 Bolt hill-hops & 9.5/10 food.',
+        con: 'Slick wet cobblestones + legacy Glória/Bica funiculars & Santa Justa Lift remain closed (use Graça!).',
+        catch: 'Steep hills, rain risk & €4/nt tourist tax',
+        scores: { weather: 7.5, food: 9.5, romance: 9.0, uniqueness: 9.0, value: 7.5, chill: 8.0 }
+      },
+      {
+        id: 'paris',
+        name: 'Paris',
+        country: 'France · Île-de-France',
+        code: 'CDG',
+        href: 'decks/paris.html',
+        img: 'assets/images/paris-cover.png',
+        accent: '#2B3F5E',
+        carrier: 'Condor',
+        flightPrice: 126,
+        flightMins: 80,
+        flightLabel: '1h 20m',
+        tempHigh: 7,
+        tempRange: '7–8°C / 3°C',
+        daylight: '9h 10m',
+        budgetTotal: 789.45,
+        comfortTotal: 1216.65,
+        vibe: ['winter'],
+        verdictType: 'warn',
+        verdictText: 'PFW Surge (>€700)',
+        hook: 'Candlelit bistros, 5-week winter soldes & double Paris Fashion Week buzz just 1h20m from Frankfurt.',
+        pro: '10/10 food, shortest flight (1h20m) & electric Men’s + Haute Couture Week street style.',
+        con: '100% Fashion Week overlap spikes hotel rates 1.5–2.5×; damp 3–7°C drizzle & €14.90 RER B.',
+        catch: '100% Fashion Week overlap spikes hotels',
+        scores: { weather: 5.0, food: 10.0, romance: 9.0, uniqueness: 9.0, value: 5.5, chill: 8.0 }
+      },
+      {
+        id: 'iceland',
+        name: 'Iceland · Reykjavik',
+        country: 'Iceland · North Atlantic',
+        code: 'KEF',
+        href: 'decks/iceland.html',
+        img: 'assets/images/iceland-cover.png',
+        accent: '#166573',
+        carrier: 'Icelandair',
+        flightPrice: 337,
+        flightMins: 230,
+        flightLabel: '3h 50m',
+        tempHigh: 3,
+        tempRange: '3°C / -2°C',
+        daylight: '6h 15m',
+        budgetTotal: 1082.00,
+        comfortTotal: 1868.00,
+        vibe: ['winter'],
+        verdictType: 'stretch',
+        verdictText: 'Above €1k Stretch',
+        hook: 'Prime Northern Lights, frozen South Coast waterfalls & pink-sunset soaking at Sky Lagoon.',
+        pro: '9.5/10 once-in-a-lifetime magic; guided small-group tours mean zero icy-road stress.',
+        con: 'Strong ISK (136/€) blows past €700 — even bare-bones Budget is €1,082 (€1,508+ w/ Sky Lagoon).',
+        catch: 'Genuinely pricey (€1,082–1,868) & 6h light',
+        scores: { weather: 4.5, food: 7.5, romance: 9.0, uniqueness: 9.5, value: 4.0, chill: 8.0 }
+      }
+    ];
+
+    DESTINATIONS.forEach(d => {
+      const vals = Object.values(d.scores);
+      d.avgScore = +(vals.reduce((a, b) => a + b, 0) / vals.length).toFixed(1);
+    });
+
+    let activeFilter = 'all';
+    let activeTier = 'budget';
+    let activeSort = 'recommended';
+
+    const fmtEur = (n) => '€' + Math.round(n).toLocaleString('en-IE');
+    const fmtEurExact = (n) => '€' + n.toLocaleString('en-IE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+    function getFilteredSorted() {
+      let list = DESTINATIONS.filter(d => activeFilter === 'all' || d.vibe.includes(activeFilter));
+      list = [...list];
+      if (activeSort === 'price') {
+        list.sort((a, b) => (activeTier === 'budget' ? a.budgetTotal - b.budgetTotal : a.comfortTotal - b.comfortTotal));
+      } else if (activeSort === 'temp') {
+        list.sort((a, b) => b.tempHigh - a.tempHigh);
+      } else if (activeSort === 'flight') {
+        list.sort((a, b) => a.flightMins - b.flightMins);
+      } else if (activeSort === 'score') {
+        list.sort((a, b) => b.avgScore - a.avgScore);
+      }
+      return list;
+    }
+
+    function renderCards() {
+      const grid = document.getElementById('cardsGrid');
+      const items = getFilteredSorted();
+
+      if (items.length === 0) {
+        grid.innerHTML = '<div class="panel" style="grid-column:1/-1;text-align:center;color:var(--ink-muted);">No destinations match this filter.</div>';
+        return;
+      }
+
+      grid.innerHTML = items.map(d => {
+        const price = activeTier === 'budget' ? d.budgetTotal : d.comfortTotal;
+        const tierLbl = activeTier === 'budget' ? 'Budget all-in pp' : 'Comfort all-in pp';
+        const badgeClass = d.verdictType === 'good' ? 'verdict-pill--good' : (d.verdictType === 'warn' ? 'verdict-pill--warn' : 'verdict-pill--stretch');
+
+        return `
+          <article class="dest-card" style="--city-accent:${d.accent}">
+            <div class="dest-card__media">
+              <img src="${d.img}" alt="${d.name} in late January" loading="lazy" />
+              <div class="dest-card__scrim"></div>
+              <div class="dest-card__top-badges">
+                <span class="route-badge">FRA &rarr; ${d.code} &middot; ${d.flightLabel}</span>
+                <span class="verdict-pill ${badgeClass}">${d.verdictText}</span>
+              </div>
+              <div class="dest-card__title-overlay">
+                <div>
+                  <div class="dest-card__country">${d.country}</div>
+                  <h2 class="dest-card__name">${d.name}</h2>
+                </div>
+                <div class="dest-card__price-tag">
+                  <div class="dest-card__price-num">${fmtEur(price)}</div>
+                  <div class="dest-card__price-label">${tierLbl}</div>
+                </div>
+              </div>
+            </div>
+            <div class="dest-card__body">
+              <p class="dest-card__hook">${d.hook}</p>
+              <div class="mini-stats">
+                <div>
+                  <div class="mini-stat__lbl">Direct Flight</div>
+                  <div class="mini-stat__val">&euro;${d.flightPrice} ${d.carrier}</div>
+                </div>
+                <div>
+                  <div class="mini-stat__lbl">Late-Jan Temp</div>
+                  <div class="mini-stat__val">${d.tempRange}</div>
+                </div>
+                <div>
+                  <div class="mini-stat__lbl">Post-Move Chill</div>
+                  <div class="mini-stat__val">${d.scores.chill.toFixed(1)} / 10</div>
+                </div>
+              </div>
+              <div class="pros-cons">
+                <div><span class="dot-good">+</span><span>${d.pro}</span></div>
+                <div><span class="dot-warn">!</span><span>${d.con}</span></div>
+              </div>
+              <div class="dest-card__cta">
+                <a class="cta-btn" href="${d.href}">Open 10-Slide Deck &rarr;</a>
+                <span class="avg-score-pill" title="Average across 6 scoreboard metrics">${d.avgScore}/10</span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderBudgetChart() {
+      const container = document.getElementById('budgetChart');
+      const sorted = [...DESTINATIONS].sort((a, b) => a.budgetTotal - b.budgetTotal);
+      const maxVal = 2000;
+      const W = 1220;
+      const leftPad = 175;
+      const rightPad = 90;
+      const chartW = W - leftPad - rightPad;
+      const rowH = 52;
+      const topPad = 42;
+      const H = topPad + sorted.length * rowH + 34;
+
+      const xOf = (val) => leftPad + (val / maxVal) * chartW;
+      const x700 = xOf(700);
+      const x1000 = xOf(1000);
+
+      let rows = '';
+      sorted.forEach((d, idx) => {
+        const y = topPad + idx * rowH;
+        const wBud = (d.budgetTotal / maxVal) * chartW;
+        const wComf = (d.comfortTotal / maxVal) * chartW;
+        const budOpacity = activeTier === 'budget' ? 1 : 0.42;
+        const comfOpacity = activeTier === 'comfort' ? 1 : 0.42;
+
+        rows += `
+          <g>
+            <text x="${leftPad - 14}" y="${y + 23}" text-anchor="end" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#1B1917">${d.name}</text>
+            <rect x="${leftPad}" y="${y + 4}" width="${wBud.toFixed(1)}" height="16" rx="5" fill="${d.accent}" opacity="${budOpacity}" />
+            <text x="${(leftPad + wBud + 8).toFixed(1)}" y="${y + 16}" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#1B1917" paint-order="stroke" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round">${fmtEur(d.budgetTotal)} Budget</text>
+
+            <rect x="${leftPad}" y="${y + 23}" width="${wComf.toFixed(1)}" height="14" rx="5" fill="${d.accent}" opacity="${(comfOpacity * 0.55).toFixed(2)}" />
+            <text x="${(leftPad + wComf + 8).toFixed(1)}" y="${y + 34}" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="500" fill="#57534E" paint-order="stroke" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round">${fmtEur(d.comfortTotal)} Comfort</text>
+          </g>
+        `;
+      });
+
+      const ticks = [0, 500, 700, 1000, 1500, 2000];
+      const gridLines = ticks.map(t => {
+        const x = xOf(t);
+        const isTarget = t === 700 || t === 1000;
+        return `
+          <line x1="${x.toFixed(1)}" y1="${topPad - 8}" x2="${x.toFixed(1)}" y2="${H - 26}"
+                stroke="${t === 700 ? '#1F6E4E' : (t === 1000 ? '#A65E15' : 'rgba(27,25,23,0.08)')}"
+                stroke-width="${isTarget ? '1.8' : '1'}"
+                stroke-dasharray="${isTarget ? '6 4' : 'none'}" />
+          <text x="${x.toFixed(1)}" y="${H - 8}" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="${isTarget ? '700' : '500'}" fill="${t === 700 ? '#1F6E4E' : (t === 1000 ? '#A65E15' : '#78716C')}">&euro;${t.toLocaleString()}</text>
+        `;
+      }).join('');
+
+      container.innerHTML = `
+        <svg viewBox="0 0 ${W} ${H}" width="100%" style="min-width:740px;display:block;" role="img" aria-label="Budget vs Comfort total cost per person across all 7 destinations">
+          ${gridLines}
+          <rect x="${(x700 - 66).toFixed(1)}" y="4" width="132" height="22" rx="11" fill="rgba(31,110,78,0.12)" />
+          <text x="${x700.toFixed(1)}" y="19" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#1F6E4E">&euro;700 TARGET</text>
+
+          <rect x="${(x1000 - 74).toFixed(1)}" y="4" width="148" height="22" rx="11" fill="rgba(166,94,21,0.12)" />
+          <text x="${x1000.toFixed(1)}" y="19" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#A65E15">&euro;1,000 STRETCH CAP</text>
+          ${rows}
+        </svg>
+      `;
+    }
+
+    function scoreChip(val) {
+      const cls = val >= 9.0 ? 'score-chip--hi' : (val <= 5.5 ? 'score-chip--lo' : '');
+      return `<span class="score-chip ${cls}">${val.toFixed(1)}</span>`;
+    }
+
+    function renderTable() {
+      const tbody = document.getElementById('tableBody');
+      const items = getFilteredSorted();
+      tbody.innerHTML = items.map(d => `
+        <tr>
+          <td>
+            <div class="city-cell">
+              <span class="city-swatch" style="background:${d.accent}"></span>
+              ${d.name}
+            </div>
+          </td>
+          <td><strong>&euro;${d.flightPrice}</strong> &middot; ${d.carrier} (${d.flightLabel})</td>
+          <td>${d.tempRange} &middot; ${d.daylight}</td>
+          <td class="num" style="${activeTier === 'budget' ? 'font-weight:700;color:var(--ink);' : ''}">${fmtEurExact(d.budgetTotal)}</td>
+          <td class="num" style="${activeTier === 'comfort' ? 'font-weight:700;color:var(--ink);' : ''}">${fmtEurExact(d.comfortTotal)}</td>
+          <td class="num">${scoreChip(d.scores.weather)}</td>
+          <td class="num">${scoreChip(d.scores.food)}</td>
+          <td class="num">${scoreChip(d.scores.romance)}</td>
+          <td class="num">${scoreChip(d.scores.uniqueness)}</td>
+          <td class="num">${scoreChip(d.scores.value)}</td>
+          <td class="num">${scoreChip(d.scores.chill)}</td>
+          <td style="font-size:12.5px;color:var(--ink-muted);">${d.catch}</td>
+          <td><a class="table-link" href="${d.href}">View &rarr;</a></td>
+        </tr>
+      `).join('');
+    }
+
+    function renderAll() {
+      renderCards();
+      renderBudgetChart();
+      renderTable();
+    }
+
+    document.querySelectorAll('.chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.chip').forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        activeFilter = btn.dataset.filter;
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll('.tier-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tier-btn').forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        activeTier = btn.dataset.tier;
+        renderAll();
+      });
+    });
+
+    document.getElementById('sortSelect').addEventListener('change', (e) => {
+      activeSort = e.target.value;
+      renderAll();
+    });
+
+    renderAll();
+  </script>
+</body>
+</html>
